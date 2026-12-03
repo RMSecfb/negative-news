@@ -1,11 +1,33 @@
 {
   "id": "daily-2026-12-03",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-02T08:20:00+08:00",
   "end": "2026-12-03T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-03T08:24:35.963283+08:00"
+  "started_at": "2026-12-03T08:24:35.963283+08:00",
+  "finished_at": "2026-12-03T09:08:01.880802+08:00",
+  "llm_calls": 100,
+  "cache_reused": 0,
+  "prefiltered": 1089,
+  "pending": 2803,
+  "review": 151,
+  "major": 13,
+  "selected_company_count": 503,
+  "collected": 4030,
+  "rows": 3992,
+  "errors": [
+    "Google News 批次 PH, PAYX, PYPL, PNR, PEP：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22PH%22+OR+%22Parker+Hannifin%22+OR+%22PAYX%22+OR+%22Paychex%22+OR+%22PYPL%22+OR+%22PayPal%22+OR+%22PNR%22+OR+%22Pentair%22+OR+%22PEP%22+OR+%22PepsiCo%22%29+after%3A2026-12-02+before%3A2026-12-04&hl=en-US&gl=US&ceid=US%3Aen"
+  ],
+  "stages": [
+    "方法一 224 筆",
+    "方法二 3808 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 3 筆",
+    "FinBERT 完成 4030 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 3992,
+  "重複合併": 38
 }
