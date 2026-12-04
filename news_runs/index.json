@@ -1,6 +1,39 @@
 {
   "runs": [
     {
+      "id": "daily-2026-12-04",
+      "type": "schedule",
+      "status": "success",
+      "start": "2026-12-03T08:20:00+08:00",
+      "end": "2026-12-04T08:20:00+08:00",
+      "market": "US",
+      "methods": "方法一|方法二",
+      "ai": true,
+      "started_at": "2026-12-04T08:24:33.450500+08:00",
+      "finished_at": "2026-12-04T09:07:23.987570+08:00",
+      "llm_calls": 100,
+      "cache_reused": 1,
+      "prefiltered": 1224,
+      "pending": 2768,
+      "review": 135,
+      "major": 15,
+      "selected_company_count": 503,
+      "collected": 4133,
+      "rows": 4091,
+      "errors": [
+        "Google News 批次 ADSK, ADP, AZO, AVB, AVY：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22ADSK%22+OR+%22Autodesk%22+OR+%22ADP%22+OR+%22Automatic+Data+Processing%22+OR+%22AZO%22+OR+%22AutoZone%22+OR+%22AVB%22+OR+%22AvalonBay+Communities%22+OR+%22AVY%22+OR+%22Avery+Dennison%22%29+after%3A2026-12-03+before%3A2026-12-05&hl=en-US&gl=US&ceid=US%3Aen"
+      ],
+      "stages": [
+        "方法一 252 筆",
+        "方法二 3849 筆；公司 503 家（非輪替）",
+        "市場事件搜尋 35 筆",
+        "FinBERT 完成 4133 筆"
+      ],
+      "quota_reserved": 100,
+      "新增": 4091,
+      "重複合併": 42
+    },
+    {
       "id": "daily-2026-12-03",
       "type": "schedule",
       "status": "success",
