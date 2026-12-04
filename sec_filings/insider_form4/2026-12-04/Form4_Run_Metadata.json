@@ -1,17 +1,17 @@
 {
   "source_repo": "RMSecfb/negative-news",
-  "execution_commit": "972ef2c0a03f8048ce0e7f80bc7cc0cd1bd67fe6",
+  "execution_commit": "d3e09b6a6ddead18dc22253409c8cd2b5e877eaf",
   "source_sha256": "6bcbae100f964896f435c825f8a528b4b51aceb7d0cc23c265a02a49aeaeab60",
   "edgartools": "5.62.1",
   "pandas": "3.1.0",
-  "started_at": "2026-12-04T05:16:29.516898+08:00",
-  "finished_at": "2026-12-04T05:19:49.237582+08:00",
+  "started_at": "2026-12-04T18:53:02.543103+08:00",
+  "finished_at": "2026-12-04T18:56:18.420053+08:00",
   "timezone": "Asia/Taipei",
   "analysis_start": "2026-11-05",
   "analysis_end": "2026-12-04",
   "tickers": 30,
-  "ps_transactions": 171,
-  "excluded_transactions": 367,
+  "ps_transactions": 174,
+  "excluded_transactions": 380,
   "status_counts": {
     "OK": 30
   },
