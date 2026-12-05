@@ -4965,5 +4965,1275 @@
       "requires_review": true,
       "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅報導股價下跌與營收預測調整。"
     }
+  },
+  "d69b5a9ded3a29a4d430a05d87f253dfe764cb1684a7ff48a0d598cc132e4c9f": {
+    "answer": {
+      "company_mentioned": "甲骨文",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "美股異動| 甲骨文(ORCL.US)跌逾7%，CDS利差與2031年期債券收益率雙雙創歷史新高",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "甲骨文股價下跌逾7%，其信用違約掉期（CDS）利差及2031年期債券收益率同時創下歷史新高，顯示市場對其信用風險的擔憂升高。"
+    }
+  },
+  "fced166b8110411aebf32238de988e02c08328a52113496df77d959622220b81": {
+    "answer": {
+      "company_mentioned": "Oracle",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "Oracle’s five-year credit default swaps widen to a record 384.87 basis points",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Oracle 的五年期信用違約掉期利差擴大至創紀錄的 384.87 個基點，顯示市場對其信用風險的擔憂升高。"
+    }
+  },
+  "072b2b82efb3b4ff5e5a4d412d5912c7fb00236066122881258d6744b1df4405": {
+    "answer": {
+      "company_mentioned": "Oracle",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Oracle 的五年期 CDS 利差擴大至新高，債券收益率創下歷史新高，顯示市場對其信用風險的擔憂上升。"
+    }
+  },
+  "25ce89367dcb8b3795ff44a74ee09cccbc9532594ed28cb4bd4e58b1b34738ab": {
+    "answer": {
+      "company_mentioned": "輝達",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "RUMORED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "輝達延後遞交10-Q報告，導致美股開盤暴跌逾7％，AI股普遍下跌。"
+    }
+  },
+  "957050900f3b3eaafc8b6b6e6ed3b1790354c163c74417f85e15a905720e7aaf": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Salesforce 股價因第四季指引低於預期而大幅下跌。"
+    }
+  },
+  "68050aff9521920bd9c9357555954e6dfd9bf75cd61a54a5be81d9e71b499682": {
+    "answer": {
+      "company_mentioned": "無",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及美股個股跌幅，未提及任何公司債務違約、CDS利差擴大或其他信用風險事件。"
+    }
+  },
+  "18743dc8c6fc71353bc4265fc03a84aa1742a436a60c49a33bc23f7f409d13fe": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRODUCT_RECALL"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "13,000 High Chairs Sold on Amazon Recalled for Serious Defect",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "亞馬遜因高危缺陷召回13,000把高腳椅。"
+    }
+  },
+  "22998f9f5646098444458ec9e9bbe16e4ac13b4ad557b7d0a8c61e0728a4d73c": {
+    "answer": {
+      "company_mentioned": "Dexcom",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Dexcom 與 Abbott 股價因美國醫療保險計畫威脅連續監測裝置覆蓋而大幅下跌。"
+    }
+  },
+  "fd406eebce3456de45a05837dfc7d9627c15f48b5cb218266485eb9e943b7b31": {
+    "answer": {
+      "company_mentioned": "Smarter Web Company",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供足夠證據顯示 Smarter Web Company 之信用風險事件，僅提及股價跌幅與比特幣走勢。"
+    }
+  },
+  "855bcd2cae4b0edb51bd32b8a49988689a3a9e22053eeef6354834592037661a": {
+    "answer": {
+      "company_mentioned": "DoorDash",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK",
+        "DATA_BREACH",
+        "PRIVACY_INCIDENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "DoorDash 確認因 AI 驅動的網路攻擊導致資料外洩，客戶及承包商資訊被洩露。"
+    }
+  },
+  "b7bccaa2852c09e703e1dc93a73c8847b9a17211141b8a456f75caa0a4ced494": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "EARNINGS_WARNING"
+      ],
+      "event_status": "RUMORED",
+      "evidence": "Nvidia shares plunge 7% premarket after report says company may delay 10-Q filing",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 可能延遲提交 10-Q 財報，導致股價下跌 7% 的市場報導。"
+    }
+  },
+  "08a2ffee5bbb24beb2a605d1017a78e4aef3e6abb68d7e7214faf4981f32057c": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 股價因公司將延後公布財報而下跌 8%。"
+    }
+  },
+  "6b755fc33c56a5beff7b875a48a386cb7a07e593bc277e1bcb622f757892732c": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 股價大幅下跌，市場情緒持續低迷。"
+    }
+  },
+  "6151d8077d60b11788838edec3da5ebabc56a1750362c7051cf5a6d7c1286e99": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及亞馬遜銷售的高腳椅召回，並未提及任何信用風險或債務違約訊息。"
+    }
+  },
+  "95a07a6bc37064f9bb3af56bd311862bc14f56e8c45bfc2ecac3adb67129db95": {
+    "answer": {
+      "company_mentioned": "Freedom Holding",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_PENALTY",
+        "EXECUTIVE_MISCONDUCT",
+        "ACCOUNTING_FRAUD",
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Freedom Holding shares plunge as SEC charges company and CEO with fraud",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "自由控股公司因美國證券交易委員會（SEC）對公司及其CEO提出欺詐指控，股價大幅下跌。"
+    }
+  },
+  "e6ff264c43985bc3bdcbf14ce597f0bed279398720f3732db8d107053a4ab4b1": {
+    "answer": {
+      "company_mentioned": "eBay Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 eBay Inc. 發生任何信用風險事件。"
+    }
+  },
+  "90334bc161a3d17109652deb2a8d442ee2e8241b60cab02ac9cce8958e2916cf": {
+    "answer": {
+      "company_mentioned": "Humana",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊來判斷是否存在任何信用風險事件。"
+    }
+  },
+  "3b8822f513dd05e0c0341a5458203660bff7ce1f4179e9ad1cf5c836b6fff5cf": {
+    "answer": {
+      "company_mentioned": "Microsoft",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊來判斷是否存在任何信用風險事件。"
+    }
+  },
+  "eda62b786f6462be761fffb513b0609641e987834a7572d128237a446d361010": {
+    "answer": {
+      "company_mentioned": "DoorDash",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK",
+        "DATA_BREACH"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "DoorDash 確認因 AI 驅動的網路攻擊導致客戶資料外洩。"
+    }
+  },
+  "7d6db90295bb63dded2d4d8d93612798f5ea42100871cf415fcf8462c70a3cd6": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何公司債務違約、信用事件或相關市場信號，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "3cf6ecfc57bbba0e85b398113540cf1e769f24d38a2f0af5569682f60e3c117d": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "d02c2a49c6a5c7f898bd2e17a8233b993ae6153757f555e544fec75605bcd87e": {
+    "answer": {
+      "company_mentioned": "Boston Scientific",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK",
+        "DATA_BREACH"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "Boston Scientific says May cyberattack exposed personal, health data of more than 100,000",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "波士頓科學公司於五月遭受網路攻擊，導致超過10萬名個人健康資料外洩。"
+    }
+  },
+  "89f29f86847fb55ddc7f9b57d0d60dde9593b63cb4b97db949832b7d95dba518": {
+    "answer": {
+      "company_mentioned": "DoorDash",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "DoorDash impacted by an AI cyberattack: Here’s what to know",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "DoorDash 受到 AI 資安攻擊，事件已被確認發生。"
+    }
+  },
+  "ff0db411a5ad98cf2a49752463f4e40562f7548c25e0de72d31b753d869905aa": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "DoorDash",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "6208803bf1c31ce69c43fee2935d9d75d1abb5efdf2a2fc98464e5069c2fbfe2": {
+    "answer": {
+      "company_mentioned": "DoorDash",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "DoorDash creates dedicated help page in response to AI cyberattack",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "DoorDash 為應對 AI 資安攻擊，建立專門協助頁面，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "a4c90f1b8152f915b90848fd2c9b59a44881f9efacffa3cea0fd72834da7253e": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及亞馬遜售出的高腳椅被召回，並未涉及任何信用風險事件。"
+    }
+  },
+  "97e6396f32863a1d0fee6773fa6e60dbbfd945e60c341b8f0e403e7daad757fa": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Amazon",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及產品召回，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "925b0fa3f64c70bda1aec5a53842731caba0544582b5d7be7adf52144f9f715a": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Amazon",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及產品召回，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "ed1984698f8721c805868dbbd9e99898e7c455870b1750dd329381dfa3405c20": {
+    "answer": {
+      "company_mentioned": "Intuit",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何信用風險事件，僅報導 Intuit 與 OpenAI 合作推出新產品。"
+    }
+  },
+  "eb5ba65f91cefb77d5d2a66afdee9e8a8edf4a6758139fd398cf1b0b44e2c12c": {
+    "answer": {
+      "company_mentioned": "AppLovin",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 AppLovin 進行了債務違約或其他信用風險事件。"
+    }
+  },
+  "542fa50ed5e17034609e55386bf6a4ef2a2d100db49d347b8b5bedefa5abeb52": {
+    "answer": {
+      "company_mentioned": "Boeing",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRODUCTION_DELAY"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "波音公司因737工廠延遲，盈利路徑受到威脅，表明生產延遲風險。"
+    }
+  },
+  "0a6c37c80c11d655ee8ce9074fa49e79f02eee7af18f81494e658337c41c4c7d": {
+    "answer": {
+      "company_mentioned": "Wells Fargo",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊顯示有任何信用風險事件。"
+    }
+  },
+  "b8adfef09ac8a0bdf5a73ad73ba8550af4c864af80d4b82236902ba8bdf29e33": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION",
+        "EXECUTIVE_MISCONDUCT"
+      ],
+      "event_status": "RUMORED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 受董事會調查，CEO 黃先生涉嫌出口管制問題，尚未確認任何違約或信用事件。"
+    }
+  },
+  "8c4cbc262ea12c0632ff522f7f1f1930d5282877d927b0e310a8ca7324508842": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "eBay Inc.",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "eBay 取消了對 GameStop 的 1 億美元拍賣，並未涉及任何違約或信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "c5a952cdef40601b2b81d56dda11edf181cd950423ea4d459b2bb86524dc74eb": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 延遲提交季度 10-Q 報告。"
+    }
+  },
+  "9f620cbbdbd0a6eb82a95edcc2e929f591cd400cab216f620c4590f121b7624e": {
+    "answer": {
+      "company_mentioned": "Caterpillar Inc.",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "卡特彼勒股價被削半，市場反應顯示股價下跌。"
+    }
+  },
+  "f8fd509ac19eafbe7c3e8ec329452b2e68a34650d150c8ab3f218b54a392898c": {
+    "answer": {
+      "company_mentioned": "McDonald's",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認任何信用風險事件。"
+    }
+  },
+  "4f4201870a3f49e8f170326921a5d492d3cc6ff79c980cce048b1caec9584c29": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": false,
+      "summary_zh": "本新聞未提及任何與Nvidia相關的信用風險事件，僅提及股價下跌與財報延遲。"
+    }
+  },
+  "f01116206aa530cb31cfb359dfe4f1011df1da40af919a0677e5ab97d8a4ae96": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": false,
+      "summary_zh": "本新聞未提及任何關於 Nvidia 的債務違約、信用風險升高或其他財務危機事件，僅提及市場對 AI 擔憂的反應。"
+    }
+  },
+  "73dc6ad11719b4c1a9fa576ab93db83fb937986592a45570755072bbbf38699f": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Nvidia to Delay SEC Report in Wake of Jensen Huang Scandal",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 由於 Jensen Huang 事件，將延遲提交 SEC 報告。"
+    }
+  },
+  "24d816d501a944302863a6eafc2dd987e2ac3842b0e6fea254775001c1330dd0": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與Nvidia相關的信用風險事件，無法判斷是否存在違約、破產或其他風險訊號。"
+    }
+  },
+  "a8d74323b627555edb3d4cfaa31f528a2318e0ce3fa781aa2dafa3d3ea5f1170": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Salesforce 近期沒有任何明確的違約或信用風險升高訊號，僅為一般公司更新。"
+    }
+  },
+  "6025f401a74bf6d192ec2c611ee8e18f2834bbc52dd3f2f01902639023c578fa": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅為美參議員對 Nvidia CEO 與中國關係的評論，未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "d67d35050cf278eac2c7878d279922b78f5bf2296169e4fe8bfe49ab542fdeb1": {
+    "answer": {
+      "company_mentioned": "eBay Inc.",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "eBay 針對聊天機器人玩具的銷售禁令並未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "7c52cb1175392727c6956a640ddd05822e22003680da2fd31f04aa2a384c930c": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進行了任何違約或其他重大財務風險事件。"
+    }
+  },
+  "17e197ee5c648dbd58e073c20b34c7f3cb3e7239c70918fc86ee1cc0e701c21f": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Nvidia 延遲提交 10-Q 報告，並調查前銷售主管與客戶的關係，但未提及任何違約或信用風險事件。"
+    }
+  },
+  "42458aaf93a1968909bc92e285ae22ec3763a646be992d3337a4432075bf76ff": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠資訊判斷是否有信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "07e1d87c4615daa31c72a3db2aeda8907bfe1d5808e75712437c1ce2a7219b7e": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進入違約或其他信用風險事件。"
+    }
+  },
+  "d4006a0948999d9b5a46ad551a9b153c7cdec680fbab79ec79dcf65d9781df1d": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Broadcom",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示 Broadcom 相關信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "67ebc3de92dceaffecefa68edd947b880e495c675d7b613e083926d72522eea2": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與債務違約、CDS利差擴大或其他信用風險相關的事件，僅說明Nvidia聘請律師以應對證券集體訴訟。"
+    }
+  },
+  "3c4e7340996f448505ea8e5f9a89038ce30b6f4138f9b5b2746225c5ad9b4494": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於Coinbase違約、破產或其他信用風險事件的具體訊息，僅提及CEO對加密警告的回應，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "cd8c5e8dc022a58d9ee48f2f83867d219b06bea4b6076510f8803f7868a16ea3": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "BlackRock",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "3f653e8ece8c3d728446437ff52a9de4f5df49a0678cefb2b26ddae05a8489dd": {
+    "answer": {
+      "company_mentioned": "KKR & Co.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何可確認的違約、破產或其他信用風險事件，僅討論公司治理模式。"
+    }
+  },
+  "5b480cd60a263d5e446865a4eb77b24ddab54c83012ef0e5a2d6755947493a24": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示 Nvidia 近期發生任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "07d249f54c189d94d95710ef941b72863a8ff0949f8e5d438cb7306d9b99ae7a": {
+    "answer": {
+      "company_mentioned": "AbbVie",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅說明AbbVie與Genmab延遲美國申請癌症藥物擴大使用。"
+    }
+  },
+  "912a941b0dcde23870594c01e36854fe7b9f3c42b480b7c46280b2011bfd4128": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與Nvidia信用風險相關的事件，無法判斷是否存在違約、信用擴張或其他風險指標。"
+    }
+  },
+  "f1d1d4aa9990a4d665864f5241852735834702a1ed7093719f2169f046bdf1d9": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "INVESTIGATING",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia董事會正在調查前銷售領導人黃先生及前銷售主管Puri涉嫌違規行為，並未涉及任何債務違約或信用風險升高的訊息。"
+    }
+  },
+  "3c5935b19aab6f45639ac951db89348702b8a79b784b18e1bdb926ebcae137e1": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Nvidia 可能發生違約或其他信用風險事件。"
+    }
+  },
+  "f7e3c957f888f7782ff77592b43db524d2ea30312d5e4269aac1d8e1516a44fe": {
+    "answer": {
+      "company_mentioned": "Huntington Ingalls Industries",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "c1b9c3d07b81bc380db2f6f8b204648678571ff0f664a1c0741584efea04817b": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與Nvidia信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "0df884a91f78f48c05740f9d68cede29eb9ad6fe29941c129509cfbf66f6c25b": {
+    "answer": {
+      "company_mentioned": "Constellation Energy",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "4dfb711f40ea54362241feccb1977dd90ba021996aec2badfbb61d7335c18171": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Electronic Arts",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "18327e1feb6a314849a5fbc5e8ab6f7fa5d9a663b829fb3a8f6a7d5347432641": {
+    "answer": {
+      "company_mentioned": "IBM",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認 IBM 是否存在任何信用風險事件。"
+    }
+  },
+  "8eae5911a27930f16d94db7870e6903ec6bc5a1491613a76d10f792c9e9417bf": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Goldman Sachs",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅為投資建議，未提及任何違約或信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "5be667c22a173c73a42ff0e045b5c050e6943aad2eaf0e26272fdf7515d375dc": {
+    "answer": {
+      "company_mentioned": "RTX Corporation",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "RTX 公司的 CEO 於近期談及國防預算，但未提供任何關於公司財務風險或違約的具體訊息。"
+    }
+  },
+  "540fcd7a99a6f3589a7f762bfea680218ebcd5951d6418ad096ca973695b3449": {
+    "answer": {
+      "company_mentioned": "Electronic Arts",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "fc2e9231a947a93face0db40814e5bba363add34ef150a84d2e52e1e0a647895": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞僅提及 Nvidia 的高雄將於下週向國會情報委員會簡報，並未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "d68ed72562ea1cc52f0b5d482a7dd905e80bb434b9ef87d335d659a1885da0ad": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本篇文章主要介紹好市多在台中開設第三家店的背景與關鍵因素，並未提及任何財務違約、信用風險升高或其他負面事件。"
+    }
+  },
+  "95422de538430d5f043e0ea9239b304cd221d7cb5d9ba1ff23edb4ecf96d3a1e": {
+    "answer": {
+      "company_mentioned": "MSCI Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 MSCI Inc. 之信用風險事件。"
+    }
+  },
+  "cf2160d6e259d6293ee9e50ccda16d0d523bdcfa262da8629770943bc9e3ad89": {
+    "answer": {
+      "company_mentioned": "Intel",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於Intel違約、破產或其他信用風險事件的具體訊息，僅提及Nvidia CEO將在聽證會上作證。"
+    }
+  },
+  "fa6b59cc787b00e0c7c75535b8f83a4e812f8ebdc6aa5ae9e5724a74f2b98df2": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於 Nvidia 可能違約、破產或其他財務風險的具體訊息，僅提及 CEO 參與聽證，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "106f669e02d7999b65efcfdad144f8c60c534c5cc4469e096199c849fb652a70": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與Nvidia相關的信用風險事件，僅涉及政治人物對高層證詞的評論。"
+    }
+  },
+  "e02b26f46fefb1dde8924f4660fa45fbd7079799c3a10dbfcef99a000ca73ff8": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞僅提及Nvidia高層將於12月10日出席美國國會情報委員會，並未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "195183b4417de1db6fe191df21d9c1a5163a4ad8cb03ec110b6f27660ece665d": {
+    "answer": {
+      "company_mentioned": "Lockheed Martin",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊以判斷是否存在任何信用風險事件。"
+    }
+  },
+  "a5d87eebad7b1ac935ebeabe9f83cd587524dbe4bf55c2941578f9ae3a86c13f": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認亞馬遜是否存在任何信用風險事件。"
+    }
+  },
+  "85bdeadedfcd3e06e416e4fce2b2a1d13bce3dfa99030ce85cd00738ce5b2d37": {
+    "answer": {
+      "company_mentioned": "MSCI Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "8697f3c37a47787dea2c44f52a1a24070ad3cf10320035f41fff9d97e4ce388c": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Salesforce 相關的信用風險事件。"
+    }
+  },
+  "ccab368d4a5ae683c536443d08cface5671a7f09ca34d558b5c8819c5d0fea61": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，無法判斷是否存在違約或其他信用事件。"
+    }
+  },
+  "eca302df12568cdf132be723853879f7959954a395757b5f0f317b0f3b861386": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅談及 CEO 可能離職的可能性。"
+    }
+  },
+  "9f246bc465ed3efd8fcaa3806c8a59dc92244104cfe05fc0c1d6813fcaec1d30": {
+    "answer": {
+      "company_mentioned": "Cadence Design Systems",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Cadence Design Systems 宣布已籌集 750 億印度盧比，並計畫至 2027 財年達 1.53 兆印度盧比的資金目標，為公司財務更新資訊。"
+    }
+  },
+  "91a89e22d284473b52bc137a53b299ab1014770dbd69b8612bc32a451c13ab8d": {
+    "answer": {
+      "company_mentioned": "KKR & Co.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示KKR & Co.發生任何信用風險事件，需進一步調查。"
+    }
+  },
+  "44e1b3fd28a0fb45baabe1a70935db8f8fe3f4a01791d2af7a814c790cc707ff": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅討論股價變動與市場觀點。"
+    }
+  },
+  "b1f9e239f913ecf04a81273c7f7aedeafcd6bfce5c4c91be1061ee22999eca36": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "General Mills",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": false,
+      "summary_zh": "本新聞僅提及通用麥克斯（General Mills）股價下跌，未提及任何信用風險或違約訊息。"
+    }
+  },
+  "97028f634a67dbc7f4f10ed65beb6462742d2dd0fa60e90160146fb170fc5abc": {
+    "answer": {
+      "company_mentioned": "Tesla, Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊來判斷是否存在任何信用風險事件。"
+    }
+  },
+  "311a8b32e733a87e2a8558448d25b71131f8ca9a69130056680efcb034d100ac": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Broadcom",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示有信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "0ccb585829564432db13988bbe50a0e86991263e5ac98d5513e56ccc9a6040a8": {
+    "answer": {
+      "company_mentioned": "Intel",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何關於英特爾的債務違約、信用事件或市場信用風險升高的具體訊息，僅報導股價下跌與OpenAI營收未達預期。"
+    }
+  },
+  "e6096cd0ee450c1b4beada576e37f7ed7a46f33c764edefeb85904f6edee24cc": {
+    "answer": {
+      "company_mentioned": "Advanced Micro Devices",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何關於 AMD 的債務違約、信用事件或市場信用風險升高的具體訊息，僅報導股價波動與 OpenAI 營收目標。"
+    }
+  },
+  "2131ac60ebc8ce88bf863521d3863e46861f56f5bf90398398e159f7668c8b1b": {
+    "answer": {
+      "company_mentioned": "Corning Inc.",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "康寧公司股價因光通信概念集體下跌而下跌超過7%。"
+    }
+  },
+  "1734c082bd8b646dd7d2a4e475a15ffb09b16ab3ab0a32b77e76a85c1ec07297": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "英偉達盤前跌超4%：政治風險升温疊加OpenAI營收增速放緩",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "英偉達股價在盤前因政治風險升高及OpenAI營收增速放緩而下跌超過4%。"
+    }
+  },
+  "980a66ae815cc1fd07e6348f73e209d1099f9b7a43989d1b2f0c28f74c0b4147": {
+    "answer": {
+      "company_mentioned": "Marvell Technology",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美股光通信概念股集體下跌，Marvell Technology 股價跌超 7%，但未有任何違約或其他信用風險訊號。"
+    }
+  },
+  "5db18b3d89de47c139e6804c07b7764df37a28ed57210ee00d73adf84955161b": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Salesforce 股價在盤後交易中下跌 11%，儘管該公司公布了創紀錄的 116 億美元季度營收。"
+    }
+  },
+  "bcd1d9a20b68665311ebca8831e389935d300d177fb9849782b74a6b36326f1b": {
+    "answer": {
+      "company_mentioned": "Broadcom",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本報未提供任何關於Broadcom違約、破產或其他信用風險事件的具體訊息。"
+    }
+  },
+  "615d74d15928bc1f3f3c644096fa770f976628b5f807765e05f218afc045138f": {
+    "answer": {
+      "company_mentioned": "Oklo",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本篇新聞主要討論 Oklo 株價下跌，並未提及任何關於 Bank of America 或其債務違約的訊息。"
+    }
+  },
+  "c2ee32620e62ce1e08cece7a1a98753ba858886868972f61d3c79a91fc52a4a0": {
+    "answer": {
+      "company_mentioned": "CME Group",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及WTI原油期貨價格下跌，未涉及任何信用風險事件。"
+    }
+  },
+  "bfe9ac6d98f3620f35868906e2be6ac08507d0c9f88bc8f09bfef64032da7d83": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 股價因市場情緒下跌，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "304fefa42d049538eebf5dad863cc58499f0c7c6b024241fa8caf2fe0485bd50": {
+    "answer": {
+      "company_mentioned": "Eaton Corporation",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認 Eaton Corporation 是否發生債務違約或其他信用風險事件。"
+    }
+  },
+  "5959b07e01d0d75a3776ed2084e74a20d5f30c528bf668191887cd38da8bed6e": {
+    "answer": {
+      "company_mentioned": "Applied Materials",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Applied Materials 相關的信用風險事件。"
+    }
+  },
+  "238f8c6743218152a83d7916a5882478749fd12d1a3023a4a6bfa7c90ab95759": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與Nvidia債務違約、信用風險升高或其他財務危機相關的具體事件，僅討論AI熱潮對市場份額的影響。"
+    }
+  },
+  "46d0df070bc7c862d0608844f4ef27da77edea86dad8234007e185bec10ccc67": {
+    "answer": {
+      "company_mentioned": "Applied Materials",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "應用材料股價因年度營收創紀錄而下跌6.32%。"
+    }
+  },
+  "fe21075bb5bf72641a83bad1910df5554e24e9c8d57a60a4b9ea644c6fcb3d79": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 股價進一步下跌，因 10‑Q 報告因「重大弱點」而延遲提交，並未涉及任何違約或破產訊息。"
+    }
   }
 }
