@@ -1,0 +1,330 @@
+﻿序號,news_id,日期,公司,標題,最終決定,結果,原因
+1,f098b4f44eb261c2d1e7bcad,2026-11-10,Amazon,亞馬遜、谷歌有望從Anthropic的IPO中獲利頗豐,維持,已套用,維持原分類，僅標記已人工覆核
+2,0aebf85310b3c9c9938c7927,2026-11-11,Nvidia,黃仁勳曾與向其匯報的公司高管有婚外情--紐約時報,修改,已套用,更改：Event_Code、事件中文、Level、Action
+3,0aebf85310b3c9c9938c7927,2026-11-13,Nvidia,Nvidia已就接替黃仁勛一事接洽安謀CEO--英國金融時報,修改,已套用,更改：Event_Code、事件中文、Level、Action
+4,f098b4f44eb261c2d1e7bcad,2026-11-14,Amazon,亞馬遜重啟與里克·佩里支持的、陷入困境的數據中心合資企業的合作——《金融時報》,維持,已套用,維持原分類，僅標記已人工覆核
+5,0aebf85310b3c9c9938c7927,2026-11-15,Nvidia,Firmus計劃30億美元私募，英偉達Meta預付款是關鍵——澳金評,排除,已套用,更改：Event_Code、事件中文、Level、Action
+6,f098b4f44eb261c2d1e7bcad,2026-11-16,Amazon,黑石REIT將收購亞馬遜價值50億美元的數據中心組合的多數股權,維持,已套用,維持原分類，僅標記已人工覆核
+7,0aebf85310b3c9c9938c7927,2026-11-17,Nvidia,英偉達財報超出預期；公司不會就辭職一事回答提問,排除,已套用,更改：Event_Code、事件中文、Level、Action
+8,2585b1a4f647199ee2bb783e,2026-11-17,Oracle Corporation,匯豐以折扣價出售了3億美元問題數據中心貸款——彭博社,排除,已套用,更改：Event_Code、事件中文、Level、Action
+9,f098b4f44eb261c2d1e7bcad,2026-11-17,Amazon,UBS接手涵蓋Amazon.com，給予「買進」評等，目標價定為340美元,維持,已套用,維持原分類，僅標記已人工覆核
+10,8a311f19c6ae51248071cbc4,2026-11-18,Boeing,印度稱，對印度航空空難的調查已進入最後階段，該空難造成260人遇難,維持,已套用,維持原分類，僅標記已人工覆核
+11,2585b1a4f647199ee2bb783e,2026-11-18,Oracle Corporation,英國網絡安全機構在發布Java安全警告後，敦促企業採取措施降低系統漏洞風險,排除,已套用,更改：Event_Code、事件中文、Level、Action
+12,0aebf85310b3c9c9938c7927,2026-11-19,Nvidia,加利福尼亞州總檢察長因對英偉達前首席執行官與中國關係的擔憂，向該公司發出傳票,修改,已套用,更改：Event_Code、事件中文、Level、Action
+13,f098b4f44eb261c2d1e7bcad,2026-11-19,Amazon,Anthropic以1.5萬億美元估值首次亮相，重寫了風險投資的規則,維持,已套用,維持原分類，僅標記已人工覆核
+14,f098b4f44eb261c2d1e7bcad,2026-11-20,Amazon,Oppenheimer維持Amazon.com「優於大盤」評等，目標價從285美元調升至310美元,維持,已套用,維持原分類，僅標記已人工覆核
+15,0aebf85310b3c9c9938c7927,2026-11-21,Nvidia,加州總檢察長稱，針對英偉達的調查涉及潛在的刑事違法行為——彭博社,修改,已套用,更改：Event_Code、事件中文、Level、Action
+16,8a311f19c6ae51248071cbc4,2026-11-21,Boeing,交通部監管機構將審查聯邦航空管理局對波音及其他飛機製造商的監管情況,修改,已套用,更改：Event_Code、事件中文、Level、Action
+17,f098b4f44eb261c2d1e7bcad,2026-11-22,Amazon,《金融時報》：亞馬遜收購Decart的75億美元交易已進入最後階段,維持,已套用,維持原分類，僅標記已人工覆核
+18,2585b1a4f647199ee2bb783e,2026-11-23,Oracle Corporation,隨著網絡威脅日益加劇，CrowdStrike以440億美元收購Zscaler,排除,已套用,更改：Event_Code、事件中文、Level、Action
+19,f098b4f44eb261c2d1e7bcad,2026-11-24,Amazon,據《The Information》報導，Wonder暫不考慮出售Grubhub,維持,已套用,維持原分類，僅標記已人工覆核
+20,0aebf85310b3c9c9938c7927,2026-11-24,Nvidia,《焦點》黃仁勳承認犯下嚴重錯誤，Nvidia股價回吐部分復職升幅,修改,已套用,更改：Event_Code、事件中文、Level、Action
+21,8a311f19c6ae51248071cbc4,2026-11-24,Boeing,Mizuho首次涵蓋Boeing，給予「優於大盤」評等，目標價定為225美元,維持,已套用,維持原分類，僅標記已人工覆核
+22,8a311f19c6ae51248071cbc4,2026-11-26,Boeing,由於北歐大西洋航空停飛，巴基斯坦國際航空將把飛往英國的航班轉由自有機隊執飛,維持,已套用,維持原分類，僅標記已人工覆核
+23,0aebf85310b3c9c9938c7927,2026-11-26,Nvidia,在通脹壓力加劇的背景下，謹慎的消費者正為“黑色星期五”做準備,排除,已套用,更改：Event_Code、事件中文、Level、Action
+24,f098b4f44eb261c2d1e7bcad,2026-11-26,Amazon,日本JERA與Anthropic、Meta磋商，擬於東京地區建設數據中心--日經,維持,已套用,維持原分類，僅標記已人工覆核
+25,0aebf85310b3c9c9938c7927,2026-11-27,Nvidia,惠譽：美國收緊芯片管制將拖累亞洲數據中心投資,修改,已套用,更改：Event_Code、事件中文、Level、Action
+26,f098b4f44eb261c2d1e7bcad,2026-11-27,Amazon,南非Takealot公司實現首個盈利的半年業績，並認為這種盈利態勢具有可持續性,維持,已套用,維持原分類，僅標記已人工覆核
+27,f098b4f44eb261c2d1e7bcad,2026-11-28,Amazon,美國“黑色星期五”在線消費額增長11%，達到131億美元的新高,維持,已套用,維持原分類，僅標記已人工覆核
+28,0aebf85310b3c9c9938c7927,2026-11-28,Nvidia,馬斯克表示，谷歌有意從SpaceX租用更多計算能力,維持,已套用,維持原分類，僅標記已人工覆核
+29,f098b4f44eb261c2d1e7bcad,2026-11-30,Amazon,消息人士稱，亞馬遜和微軟的雲業務將受制於針對大型科技公司“守門人”的新規，這些規定要求嚴苛,維持,已套用,維持原分類，僅標記已人工覆核
+30,0aebf85310b3c9c9938c7927,2026-12-01,Nvidia,投資者認為，2027年地緣政治將推動市場走勢,維持,已套用,維持原分類，僅標記已人工覆核
+31,0aebf85310b3c9c9938c7927,2026-12-03,Nvidia,特朗普稱若Nvidia調查無重大發現，黃仁勛應獲準專注公司發展和研發芯片,修改,已套用,更改：Event_Code、事件中文、Level、Action
+32,2585b1a4f647199ee2bb783e,2026-12-03,Oracle Corporation,美國科技公司敦促各組織“盡快”遷移至先進的加密技術,維持,已套用,維持原分類，僅標記已人工覆核
+33,f098b4f44eb261c2d1e7bcad,2026-12-04,Amazon,Twitch任命Discord董事長斯蒂芬·吉萊特為首席執行官,維持,已套用,維持原分類，僅標記已人工覆核
+34,0aebf85310b3c9c9938c7927,2026-12-05,Nvidia,NVIDIA Corporation 12個月目標價調降至238.32美元，隱含72%上漲空間,修改,已套用,更改：Event_Code、事件中文、Level、Action
+35,8a311f19c6ae51248071cbc4,2026-12-05,Boeing,波音預計最早將於12月14日向西南航空交付首架737 Max 7 - Air Current,維持,已套用,維持原分類，僅標記已人工覆核
+36,1215b56ffa554484558e466b,2026-11-08,Qualcomm,Why Qualcomm Stock Fell 9% Despite Beating Earnings Estimates,排除,已套用,更改：Event_Code、事件中文、Level、Action
+37,335cf1805261a517810cdae4,2026-11-08,Dutch Bros Inc. Class A Common Stock,"BROS Stock Plummets 15% Overnight After Earnings Miss, $106M Chairman Share Sale",維持,已套用,維持原分類，僅標記已人工覆核
+38,62c5030ff081dd554c8c25da,2026-11-08,Vici Properties,Rising rates push REITs to discounts; VICI boos...,排除,已套用,更改：Event_Code、事件中文、Level、Action
+39,75102fa72a2c5e3bf78119dd,2026-11-08,Apple Inc.,Apple Inc. $AAPL Holdings Cut by Carnegie Investment Counsel,維持,已套用,維持原分類，僅標記已人工覆核
+40,5940040220c2e4ef8d41567a,2026-11-08,CF Industries,CF Industries Holdings (CF) Could Be 7% Undervalued After Q3 Earnings And Outloo,維持,已套用,維持原分類，僅標記已人工覆核
+41,1c573e13ac1af0fe10b1e2e1,2026-11-08,Textron,Textron Inc. $TXT Holdings Cut by D.A. Davidson & CO.,維持,已套用,維持原分類，僅標記已人工覆核
+42,78f6adee5b054c0c61e188fb,2026-11-08,Qualcomm,"Why Is Qualcomm Stock Falling, and is it a Buying Opportunity?",維持,已套用,維持原分類，僅標記已人工覆核
+43,54679ea488504d214e5687c9,2026-11-08,Microsoft,Microsoft ends AI infrastructure deal with Oracle amid re-evaluation,維持,已套用,維持原分類，僅標記已人工覆核
+44,e38544ec10be94f6cc5bac74,2026-11-08,Cisco,Cisco Systems (CSCO) Earnings Week Highlights Dividend Sustainab,維持,已套用,維持原分類，僅標記已人工覆核
+45,3ccd73ae5bc40458927499cd,2026-11-08,Goldman Sachs,"The Goldman Sachs Group, Inc. $GS Stock: Ethic Inc. Cuts Holdings",維持,已套用,維持原分類，僅標記已人工覆核
+46,d458f293527e0c568afdff4b,2026-11-08,EchoStar,Echostar CORP $ECHO Stake Lowered by State of Wyoming,維持,已套用,維持原分類，僅標記已人工覆核
+47,81617f1f46913ec58ec38a21,2026-11-08,CDW Corporation,Earnings And Dividend Hike Could Be A Game Changer For CDW Stock (CDW),維持,已套用,維持原分類，僅標記已人工覆核
+48,b50a3f2aae626b757c743362,2026-11-08,"Tesla, Inc.","Tesla, Inc. $TSLA Stock Holdings Cut by International Assets Investment Manageme",維持,已套用,維持原分類，僅標記已人工覆核
+49,642b4ca83ce4a0b021a6c209,2026-11-08,Meta Platforms,"Meta Platforms, Inc. $META Holdings Cut by One Way Holdings LLC",維持,已套用,維持原分類，僅標記已人工覆核
+50,178233de6da4c6784dd45788,2026-11-08,Vertiv,Vertiv Holdings Co. $VRT Stock Position Lessened by Commonwealth Equity Services,維持,已套用,維持原分類，僅標記已人工覆核
+51,15bd3d44b14b693f7a568a4a,2026-11-08,Apple Inc.,Apple Inc. $AAPL Stock Holdings Lowered by Pinnacle Associates Ltd.,維持,已套用,維持原分類，僅標記已人工覆核
+52,89a709ebb3a9ba91951fbe1b,2026-11-08,JPMorgan Chase,JPMorgan Chase & Co. $JPM Holdings Decreased by BOCHK Asset Management Ltd,維持,已套用,維持原分類，僅標記已人工覆核
+53,d142d3586bcec0a4eea02ad7,2026-11-08,Uber,Is Uber One of the Most Undervalued Stocks to Buy Right Now?,維持,已套用,維持原分類，僅標記已人工覆核
+54,d49d860211215957630d0301,2026-11-08,Goldman Sachs,"Goldman Sachs revamps 2027 gold price target, but signals rebound",維持,已套用,維持原分類，僅標記已人工覆核
+55,3a6c24b44142b7686b68842c,2026-11-08,"Tesla, Inc.","Tesla, Inc. $TSLA Holdings Decreased by Brighton Jones LLC",維持,已套用,維持原分類，僅標記已人工覆核
+56,fa226bbfebf3843198dc3c17,2026-11-08,Lam Research,Lam Research Corporation $LRCX Stake Reduced by Buckhead Capital Management LLC,維持,已套用,維持原分類，僅標記已人工覆核
+57,38fcbede61bb9b415342c3c8,2026-11-08,"Tesla, Inc.","Tesla, Inc. $TSLA Stock: Alps Advisors Inc. Cuts Holdings",維持,已套用,維持原分類，僅標記已人工覆核
+58,188a2a4c16e97d713611d3c1,2026-11-08,Mastercard,Why Mastercard Stock Could Benefit From the AI Banking Crackdown,維持,已套用,維持原分類，僅標記已人工覆核
+59,e3f54f5b09bf89362cfa7f58,2026-11-08,ResMed,ResMed (ASX:RMD): What Does Its December Dividend Mean for CDI Holders?,維持,已套用,維持原分類，僅標記已人工覆核
+60,4ee6b9f395d32b4bdafc9e59,2026-11-08,TKO Group Holdings,"TKO Group Holdings, Inc. (TKO) - What Are Investment Firms Saying About This Sto",維持,已套用,維持原分類，僅標記已人工覆核
+61,1ff89fbcf6d1cfacb0cf5654,2026-11-08,Netflix,"When does 'The Altruists' come out on Netflix? What to know about the date, cast",維持,已套用,維持原分類，僅標記已人工覆核
+62,243f2a38218193ccff6a6697,2026-11-08,Morgan Stanley,"SpaceX Valuation Battle: Morgan Stanley Calls $300, Michael Burry Says It's All ",維持,已套用,維持原分類，僅標記已人工覆核
+63,c514485b9b4ccbc84a6a14c0,2026-11-08,Union Pacific Corporation,Union Pacific Corporation $UNP Holdings Decreased by Commonwealth Equity Service,維持,已套用,維持原分類，僅標記已人工覆核
+64,5482f8811a133dd312cf7f96,2026-11-08,Broadcom,"15,750 Broadcom Inc. $AVGO Shares Bought by JCIC Asset Management Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+65,e40ab98cb51af876be78fc8d,2026-11-08,IBM,International Business Machines Corporation $IBM Stock Holdings Decreased by Uhl,維持,已套用,維持原分類，僅標記已人工覆核
+66,dc731798c30c342fc05bf632,2026-11-08,Valero Energy,"5,850 Valero Energy Corporation $VLO Shares Sold by StoneX Group Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+67,aaac1af526673577040a4fe4,2026-11-08,TKO Group Holdings,"TKO Group Holdings, Inc. $TKO Stock Sold by Park Avenue Securities LLC",維持,已套用,維持原分類，僅標記已人工覆核
+68,4231432b53b1cb46951efd51,2026-11-08,JPMorgan Chase,"5,740 JPMorgan Chase & Co. $JPM Shares Sold by Coerente Capital Management",維持,已套用,維持原分類，僅標記已人工覆核
+69,f64e7b742a7e4700020f9a4e,2026-11-08,McDonald's,"4,119 McDonald's Corporation $MCD Shares Acquired by Cullinan Associates Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+70,ba24c6f4b5cce8b35f642e99,2026-11-08,Chevron Corporation,"31,474 Chevron Corporation $CVX Shares Sold by Pegasus Asset Management Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+71,b9bb5bf4d0dc9c22b3b51853,2026-11-08,TKO Group Holdings,TKO Group Q3 Earnings Call Highlights,維持,已套用,維持原分類，僅標記已人工覆核
+72,23aab3fee677a20f895a0fd8,2026-11-08,Cummins,Cummins Inc. $CMI Shares Acquired by Parallel Advisors LLC,維持,已套用,維持原分類，僅標記已人工覆核
+73,3edab5e960268725a625dcd4,2026-11-08,O’Reilly Automotive,"72,418 O'Reilly Automotive, Inc. $ORLY Shares Sold by Calamos Advisors LLC",維持,已套用,維持原分類，僅標記已人工覆核
+74,1e61a0996e0c2522296161de,2026-11-08,Bristol Myers Squibb,"22,500 Bristol Myers Squibb Company $BMY Shares Sold by Axiom Investment Managem",維持,已套用,維持原分類，僅標記已人工覆核
+75,96d164d7ed00e92d2529cb2c,2026-11-08,ExxonMobil,"14,486 ExxonMobil Corporation $XOM Shares Sold by Alps Advisors Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+76,83adef18c9b70bcb6a6bb898,2026-11-08,Coca-Cola Company (The),"38,829 Coca-Cola Company (The) $KO Shares Sold by Cullinan Associates Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+77,8322dc7bd715c7f8e4b09de4,2026-11-08,Goldman Sachs,"Adtran Holdings, Inc. (ADTN) Reports Goldman Sachs Holdings Notification",維持,已套用,維持原分類，僅標記已人工覆核
+78,174abf8b1f5ec85bbbd4214c,2026-11-08,Marriott International,"3,536 Marriott International, Inc. $MAR Shares Bought by Pegasus Asset Managemen",維持,已套用,維持原分類，僅標記已人工覆核
+79,e393001c131e862aefd4d14a,2026-11-08,Lumentum,Lumentum Holdings Inc. (LITE) Stock Forecasts,維持,已套用,維持原分類，僅標記已人工覆核
+80,d698a46e5b4e5c4e2434f960,2026-11-08,Capital One,CAPITAL ONE FINANCIAL CORP. R (CFX.HA) Q1 FY2026 earnings call transcript,維持,已套用,維持原分類，僅標記已人工覆核
+81,411c2b47ef6f0a516e23c8d0,2026-11-08,Chevron Corporation,Chevron Corporation $CVX Stock: Kornitzer Capital Management Inc. KS Cuts Stake,維持,已套用,維持原分類，僅標記已人工覆核
+82,be543a36af6f3993d134ed31,2026-11-08,American Tower,"29,701 American Tower Corporation $AMT Shares Acquired by Calamos Advisors LLC",維持,已套用,維持原分類，僅標記已人工覆核
+83,23ddfb2786ed2df9276e58d8,2026-11-08,Booking Holdings,"11,100 Booking Holdings Inc. $BKNG Shares Sold by Kornitzer Capital Management I",維持,已套用,維持原分類，僅標記已人工覆核
+84,3fd03d2863fc627903a51121,2026-11-08,IBM,"2,569 International Business Machines Corporation $IBM Shares Sold by Calamos We",維持,已套用,維持原分類，僅標記已人工覆核
+85,44bf90b55252e6f0efd37529,2026-11-08,Broadcom,"8,036 Broadcom Inc. $AVGO Shares Sold by Chicago Partners Investment Group LLC",維持,已套用,維持原分類，僅標記已人工覆核
+86,bb0158613813a66391b81564,2026-11-08,Valero Energy,"3,985 Valero Energy Corporation $VLO Shares Sold by Avantax Planning Partners In",維持,已套用,維持原分類，僅標記已人工覆核
+87,77d51d50a963ad8cbbb2fb4e,2026-11-08,PepsiCo,"10,887 PepsiCo, Inc. $PEP Shares Sold by Parallel Advisors LLC",維持,已套用,維持原分類，僅標記已人工覆核
+88,1ffd3742f433405b87a27f3d,2026-11-08,Netflix,"Netflix, Inc. $NFLX Shares Bought by Kimelman & Baird LLC",維持,已套用,維持原分類，僅標記已人工覆核
+89,0e5aadffbc0111e9bd1e078b,2026-11-08,Fortinet,"248,818 Fortinet, Inc. $FTNT Shares Sold by Pictet Asset Management Holding SA",維持,已套用,維持原分類，僅標記已人工覆核
+90,12a7ec1a4af4c1151ca28c0a,2026-11-08,General Motors,"237,854 General Motors Company $GM Shares Sold by Calamos Advisors LLC",維持,已套用,維持原分類，僅標記已人工覆核
+91,17f45be1052ef8d150d52641,2026-11-08,Marathon Petroleum,Marathon Petroleum Corporation $MPC Shares Sold by Kornitzer Capital Management ,維持,已套用,維持原分類，僅標記已人工覆核
+92,b7b6c5357e18407cbfdc5e32,2026-11-08,"Tesla, Inc.","1,431 Tesla, Inc. $TSLA Shares Acquired by Allen Investment Management LLC",維持,已套用,維持原分類，僅標記已人工覆核
+93,9623dbf574f4b7518c330d1b,2026-11-08,Merck & Co.,"Merck & Co., Inc. $MRK Shares Sold by Kornitzer Capital Management Inc. KS",維持,已套用,維持原分類，僅標記已人工覆核
+94,e0c053dec566a3cb92db63be,2026-11-08,Salesforce,Salesforce Inc. $CRM Shares Acquired by Kestra Advisory Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+95,b4bc5ad233d19c96b808d8cc,2026-11-08,Union Pacific Corporation,Union Pacific Corporation $UNP Shares Acquired by Kestra Advisory Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+96,d5c9ef0fe90595fa3d45b934,2026-11-08,Booking Holdings,"8,174 Booking Holdings Inc. $BKNG Shares Acquired by Formidable Asset Management",維持,已套用,維持原分類，僅標記已人工覆核
+97,c94b7b6f5966a6e93899a4cd,2026-11-08,Bristol Myers Squibb,Bristol Myers Squibb Company $BMY Shares Sold by Commonwealth Equity Services LL,維持,已套用,維持原分類，僅標記已人工覆核
+98,d12fcba6ac348c58ac112c71,2026-11-08,Procter & Gamble,Procter & Gamble Company (The) $PG Shares Sold by Alps Advisors Inc.,維持,已套用,維持原分類，僅標記已人工覆核
+99,0db4a9995162169ba9eb7a40,2026-11-08,Blackstone Inc.,Blackstone Inc. $BX Shares Sold by Allen Investment Management LLC,維持,已套用,維持原分類，僅標記已人工覆核
+100,9e7b32ec0e1111342d365b58,2026-11-08,Amazon,Amazon Stock: Buy or Sell? (My Final Verdict),維持,已套用,維持原分類，僅標記已人工覆核
+101,c60897a71a8c3cd96f3e0e15,2026-11-08,Citigroup,Citigroup Inc. $C Shares Acquired by Kestra Advisory Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+102,731dfd6fd73b6ea2f36fae05,2026-11-08,Colgate-Palmolive,Colgate-Palmolive Company $CL Shares Sold by Calamos Advisors LLC,維持,已套用,維持原分類，僅標記已人工覆核
+103,fc43b97a4b375803bb76e1ea,2026-11-08,Goldman Sachs,"Adtran Holdings, Inc. (ADTN) Reports Goldman Sachs Voting-Rights Filing",維持,已套用,維持原分類，僅標記已人工覆核
+104,0413b7b424316e61d36a7bca,2026-11-08,"Tesla, Inc.","43,267 Tesla, Inc. $TSLA Shares Bought by Ethic Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+105,afd77c1c788a8c382041c1c3,2026-11-08,Camden Property Trust,Camden Property Trust $CPT Shares Acquired by Kestra Advisory Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+106,443f4ec54798b6467ebf67ce,2026-11-08,Qualcomm,Qualcomm Incorporated $QCOM Shares Bought by StoneX Group Inc.,維持,已套用,維持原分類，僅標記已人工覆核
+107,e7e291ba96f377fe992ada82,2026-11-08,Salesforce,Salesforce Inc. $CRM Shares Sold by Commonwealth Equity Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+108,afde09d4930b06e29added75,2026-11-08,Microsoft,Microsoft Stock: Buy or Sell? (My Final Verdict),維持,已套用,維持原分類，僅標記已人工覆核
+109,8d11acc35b6923bcae09df49,2026-11-08,Linde plc,"2,697 Linde PLC $LIN Shares Bought by Ashton Thomas Private Wealth LLC",維持,已套用,維持原分類，僅標記已人工覆核
+110,c460a26944b8694c45f78e0c,2026-11-08,Target Corporation,Target Corporation $TGT Stock: Rayburn West Financial Services LLC Lowers Holdin,維持,已套用,維持原分類，僅標記已人工覆核
+111,6224b44226cbe48f7ff79fa9,2026-11-08,Analog Devices,"Analog Devices, Inc. $ADI Shares Sold by Pictet Asset Management Holding SA",維持,已套用,維持原分類，僅標記已人工覆核
+112,e588e0561262d40e9892de7d,2026-11-08,Bank of America,JPMorgan vs. Bank of America: Which Dividend Stock Is Better for Retirement?,維持,已套用,維持原分類，僅標記已人工覆核
+113,ece41e1439a1be7ed0b52b0b,2026-11-08,Xylem Inc.,"106,420 Xylem Inc. $XYL Shares Sold by Candriam S.C.A.",維持,已套用,維持原分類，僅標記已人工覆核
+114,e05fab9fa68529597bd17d41,2026-11-08,IBM,"3,226 International Business Machines Corporation $IBM Shares Bought by Internat",維持,已套用,維持原分類，僅標記已人工覆核
+115,6b20b828fdec3dcc8b84b5a9,2026-11-08,Apple Inc.,Apple Inc. $AAPL Shares Sold by Robbins Farley,維持,已套用,維持原分類，僅標記已人工覆核
+116,bac481035fab5cb9abf879e9,2026-11-08,Broadcom,"4,402 Broadcom Inc. $AVGO Shares Acquired by Collaborative Fund Advisors LLC",維持,已套用,維持原分類，僅標記已人工覆核
+117,4e1efc57629be9564c581d27,2026-11-08,ExxonMobil,ExxonMobil Corporation $XOM Shares Sold by International Assets Investment Manag,維持,已套用,維持原分類，僅標記已人工覆核
+118,0eb4e4bdc09cba2c691ca57f,2026-11-08,Amgen,Amgen Inc. $AMGN Shares Sold by Candriam S.C.A.,維持,已套用,維持原分類，僅標記已人工覆核
+119,750608ed1dd233618ca714f6,2026-11-08,Coca-Cola Company (The),"165,809 Coca-Cola Company (The) $KO Shares Sold by Pictet Asset Management Holdi",維持,已套用,維持原分類，僅標記已人工覆核
+120,741dad8583cb9729ba64e162,2026-11-08,Synopsys,"Synopsys, Inc. $SNPS Shares Bought by Formidable Asset Management LLC",維持,已套用,維持原分類，僅標記已人工覆核
+121,35155914ccc024cafdcea623,2026-11-08,ExxonMobil,"19,459 ExxonMobil Corporation $XOM Shares Bought by Candriam S.C.A.",維持,已套用,維持原分類，僅標記已人工覆核
+122,f83159a2e250b2e8f9c7cc5d,2026-11-08,Prudential Financial,What Prudential Financial (PRU) Said on Its Q3 Earnings Call,維持,已套用,維持原分類，僅標記已人工覆核
+123,ab3154a743074466411b076f,2026-11-08,JPMorgan Chase,JPMorgan Chase & Co. $JPM Stock Holdings Raised by GRIMES & Co WEALTH MANAGEMENT,維持,已套用,維持原分類，僅標記已人工覆核
+124,f19d0aa454e93c5a2c3d93ac,2026-11-08,Gilead Sciences,"Gilead Sciences, Inc. $GILD Shares Sold by Pictet Asset Management Holding SA",維持,已套用,維持原分類，僅標記已人工覆核
+125,537d3da3176b431140b9855f,2026-11-08,"Workday, Inc.","213,618 Workday, Inc. $WDAY Shares Bought by Pictet Asset Management Holding SA",維持,已套用,維持原分類，僅標記已人工覆核
+126,aa6b5521273518d0bfac3aab,2026-11-08,Analog Devices,"Analog Devices, Inc. $ADI Shares Acquired by Candriam S.C.A.",維持,已套用,維持原分類，僅標記已人工覆核
+127,a708b0bf156f57831330d2f0,2026-11-08,Vertiv,Vertiv Holdings Co. $VRT Stock Acquired by Kestra Advisory Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+128,2d0c8a2f366db1796e904444,2026-11-08,First Solar,"First Solar, Inc. $FSLR Stock: Pictet Asset Management Holding SA Increases Stak",維持,已套用,維持原分類，僅標記已人工覆核
+129,36ff4da92cf6bbf7c352282a,2026-11-08,Charles Schwab Corporation,The Charles Schwab Corporation $SCHW Stock: Allen Investment Management LLC Redu,維持,已套用,維持原分類，僅標記已人工覆核
+130,03e956f255f8712e17dd5831,2026-11-08,Netflix,"418,810 Netflix, Inc. $NFLX Shares Bought by Pictet Asset Management Holding SA",維持,已套用,維持原分類，僅標記已人工覆核
+131,51cadd31d69f31382f0ff71d,2026-11-08,Lumentum,Lumentum Holdings Inc. $LITE Stock Sold by CenterBook Partners LP,維持,已套用,維持原分類，僅標記已人工覆核
+132,d0649316f740471a4cebc74d,2026-11-08,Williams Companies,"Williams Companies, Inc. (The) $WMB Shares Bought by Pictet Asset Management Hol",維持,已套用,維持原分類，僅標記已人工覆核
+133,b3e8019e72d7d9d27ce6e712,2026-11-08,Autodesk,"Autodesk, Inc. $ADSK Stock: Pictet Asset Management Holding SA Grows Holdings",維持,已套用,維持原分類，僅標記已人工覆核
+134,6252c073197d904828c3e29d,2026-11-08,IBM,International Business Machines Corporation $IBM Stock: Brighton Jones LLC Raise,維持,已套用,維持原分類，僅標記已人工覆核
+135,f6285c29da177e8d96e81eb5,2026-11-08,General Dynamics,General Dynamics Corporation $GD Stock: Kestra Advisory Services LLC Increases H,維持,已套用,維持原分類，僅標記已人工覆核
+136,e6fa9f3d7cf686eee4295b0b,2026-11-08,Johnson & Johnson,"3 dividend stocks—Johnson & Johnson, Realty Inc...",維持,已套用,維持原分類，僅標記已人工覆核
+137,cdc7e83f04f148b52a47aea5,2026-11-08,EOG Resources,Changes in working capital of Europa Oil & Gas (Holdings) plc – LSE:EOG,維持,已套用,維持原分類，僅標記已人工覆核
+138,92f55a281e2efa80c361a997,2026-11-08,Mettler Toledo,What Mettler-Toledo International (MTD) Said on Its Q3 Earnings Call,維持,已套用,維持原分類，僅標記已人工覆核
+139,b67e5dbc931b6112b835fb68,2026-11-08,Medtronic,Medtronic PLC $MDT Stock: Commonwealth Equity Services LLC Increases Holdings,維持,已套用,維持原分類，僅標記已人工覆核
+140,7409f916a319004c4b348c44,2026-11-08,Generac,Generac Holdings Inc. $GNRC Stock Purchased by CenterBook Partners LP,維持,已套用,維持原分類，僅標記已人工覆核
+141,feea7e0c9f57ac135cd47775,2026-11-08,Lam Research,Lam Research Corporation $LRCX Stock: Brighton Jones LLC Grows Holdings,維持,已套用,維持原分類，僅標記已人工覆核
+142,5a4e88ab087ed776eff21788,2026-11-08,Coca-Cola Company (The),Coca-Cola Company (The) $KO Shares Bought by Allen Investment Management LLC,維持,已套用,維持原分類，僅標記已人工覆核
+143,db664b712544bf520a2d1767,2026-11-08,Boeing,The Boeing Company $BA Shares Bought by Kestra Advisory Services LLC,維持,已套用,維持原分類，僅標記已人工覆核
+144,ced12a7667386d1ab28ba615,2026-11-08,Vertiv,Vertiv Holdings Co. $VRT Stake Trimmed by Pictet Asset Management Holding SA,維持,已套用,維持原分類，僅標記已人工覆核
+145,f2f2a09b19b17f2795af74bd,2026-11-08,Microchip Technology,"1,145,500 Microchip Technology Incorporated $MCHP Shares Bought by Pictet Asset ",維持,已套用,維持原分類，僅標記已人工覆核
+146,d8862e92bfc58962007943cb,2026-11-08,Apple Inc.,"Apple Earnings, Valuation and Micron Opportunities: 5 Key Stories This Week - Ap",維持,已套用,維持原分類，僅標記已人工覆核
+147,7d2ae6fc3a2c617bce215460,2026-11-08,Citizens Financial Group,"Citizens Financial Group, Inc. $CFG Stock: International Assets Investment Manag",維持,已套用,維持原分類，僅標記已人工覆核
+148,f579d165d7a0a5e8aff10e78,2026-11-08,CenterPoint Energy,"CenterPoint Energy, Inc. (NYSE:CNP) Stock Has Consensus Price Target of $44.29",維持,已套用,維持原分類，僅標記已人工覆核
+149,dac86fa3080da0f1093481e1,2026-11-08,Morgan Stanley,Morgan Stanley Says $300. Michael Burry Says Overvalued. Here's Who Is Right Abo,維持,已套用,維持原分類，僅標記已人工覆核
+150,9c3c8b94e59ddfa3cfc5c8f0,2026-11-08,Citizens Financial Group,"Citizens Financial Group, Inc. $CFG Stock: Asset Dedication LLC Increases Holdin",維持,已套用,維持原分類，僅標記已人工覆核
+151,24cbdc7a5582e70430cba78a,2026-11-08,Cencora,"Why You Might Be Interested In Cencora, Inc. (NYSE:COR) For Its Upcoming Dividen",維持,已套用,維持原分類，僅標記已人工覆核
+152,037b5c65ba7270bb0c241fbb,2026-11-08,Huntington Ingalls Industries,"Huntington Ingalls Industries, Inc. $HII Stock: CenterBook Partners LP Grows Hol",維持,已套用,維持原分類，僅標記已人工覆核
+153,65e0955e5617e435cc5dec36,2026-11-08,Monolithic Power Systems,"Monolithic Power Systems, Inc. $MPWR Stock: Point Nemo Capital LLC Grows Holding",維持,已套用,維持原分類，僅標記已人工覆核
+154,77676cea4d047363eaef6a55,2026-11-08,Travelers Companies (The),"The Travelers Companies, Inc. $TRV Stake Raised by Kestra Advisory Services LLC",維持,已套用,維持原分類，僅標記已人工覆核
+155,75a57501742ed7052c8c98e8,2026-11-08,Salesforce,Salesforce Inc. $CRM Stake Raised by Candriam S.C.A.,維持,已套用,維持原分類，僅標記已人工覆核
+156,a9cf0cfb7c3d253a29bc0f83,2026-11-08,Amgen,Amgen’s Dividend Has Grown 800% Since 2011. Here’s What It Pays Today,維持,已套用,維持原分類，僅標記已人工覆核
+157,624ede1c6d97a5a024f44652,2026-11-08,Goldman Sachs,"The Goldman Sachs Group, Inc. $GS Stock: Brighton Jones LLC Grows Holdings",維持,已套用,維持原分類，僅標記已人工覆核
+158,29793ceab3bb02a5223336d4,2026-11-08,Citizens Financial Group,"Citizens Financial Group, Inc. $CFG Stock: Kornitzer Capital Management Inc. KS ",維持,已套用,維持原分類，僅標記已人工覆核
+159,1cd5fb78e42c943fb761bc26,2026-11-08,Camden Property Trust,Camden Property Trust $CPT Holdings Boosted by Ashton Thomas Private Wealth LLC,維持,已套用,維持原分類，僅標記已人工覆核
+160,cdb895a5e57d774f30a74b32,2026-11-08,Invesco,Madrid Financial Services Purchases New Holdings in Invesco QQQ $QQQ,維持,已套用,維持原分類，僅標記已人工覆核
+161,58eb36f61119908553bfde5d,2026-11-08,Gilead Sciences,"Gilead Sciences, Inc. $GILD Stock: Candriam S.C.A. Raises Holdings",維持,已套用,維持原分類，僅標記已人工覆核
+162,03619aa047642be177fd3f0b,2026-11-08,Synopsys,"Synopsys, Inc. $SNPS Stake Lifted by Pictet Asset Management Holding SA",維持,已套用,維持原分類，僅標記已人工覆核
+163,b65dc8cd1ecdb1bbff25b6ea,2026-11-08,Yum! Brands,"Yum! Brands, Inc. $YUM Position Increased by International Assets Investment Man",維持,已套用,維持原分類，僅標記已人工覆核
+164,2047070867cc969a7dcc2239,2026-11-08,NXP Semiconductors,Calamos Advisors LLC Purchases New Stake in NXP Semiconductors N.V. $NXPI,維持,已套用,維持原分類，僅標記已人工覆核
+165,cde927b85ad6ca7a26283e8e,2026-11-08,Textron,International Assets Investment Management LLC Purchases New Stake in Textron In,維持,已套用,維持原分類，僅標記已人工覆核
+166,6e886faa4814290ac56afed1,2026-11-08,PepsiCo,PepsiCo vs Hormel for Long-Term Investment: Are These Dividend Stocks Worth Buyi,維持,已套用,維持原分類，僅標記已人工覆核
+167,4eb00c5ec561538a70119530,2026-11-08,Expand Energy,Point Nemo Capital LLC Acquires New Holdings in Expand Energy Corporation $EXE,維持,已套用,維持原分類，僅標記已人工覆核
+168,42fa485ea60a322ce91f7093,2026-11-08,Humana,"Humana Earnings Call Signals Stronger 2026, 2027 Outlook",維持,已套用,維持原分類，僅標記已人工覆核
+169,c2ff2faa3df3a3793ba8498b,2026-11-08,PayPal,"PayPal Holdings, Inc. $PYPL Stake Increased by International Assets Investment M",維持,已套用,維持原分類，僅標記已人工覆核
+170,4691b5f92e4472d56f763c5d,2026-11-08,Goldman Sachs,"Adtran Holdings, Inc. (ADTN) Receives Goldman Sachs Voting Rights Notice",維持,已套用,維持原分類，僅標記已人工覆核
+171,0fcc531cd35ae5037e479541,2026-11-08,Invesco,Invesco QQQ $QQQ Position Increased by Allen Investment Management LLC,維持,已套用,維持原分類，僅標記已人工覆核
+172,6c17c2a2a12c6cfe1c8e4dd0,2026-11-08,3M,CenterBook Partners LP Acquires New Stake in 3M Company $MMM,維持,已套用,維持原分類，僅標記已人工覆核
+173,d8251580b980b2a70222bbdc,2026-11-08,PepsiCo,"PepsiCo, Inc. $PEP Stock Holdings Lifted by Kornitzer Capital Management Inc. KS",維持,已套用,維持原分類，僅標記已人工覆核
+174,28c9146553c2511babfa973e,2026-11-08,"F5, Inc.",Is F5 (FFIV) Cheap Following Earnings And New 2027 Revenue Guidance?,維持,已套用,維持原分類，僅標記已人工覆核
+175,0cb1cd758e26a33f430a41d3,2026-11-08,Medtronic,Medtronic PLC $MDT Position Lifted by Kimelman & Baird LLC,維持,已套用,維持原分類，僅標記已人工覆核
+176,2d399fa6a426dc94b56e3193,2026-11-08,Walmart,Walmart Barbie Suv - Walmart wins big at 2025 BrandSpark Most Trusted Awards Can,維持,已套用,維持原分類，僅標記已人工覆核
+177,8d1239f7acd456b1d77ec78a,2026-11-08,Tyson Foods,"The Drive - Liam Maguire: ""This is a very resilient Sens group"" - TSN 1200 The D",維持,已套用,維持原分類，僅標記已人工覆核
+178,d1fc86fdaab60a1d3d35115c,2026-11-08,Ball Corporation,Video - Ball Boy's Adorable Reaction to Alcaraz's Incredible Shot,維持,已套用,維持原分類，僅標記已人工覆核
+179,564ba47296dda0502a94d881,2026-11-08,Revvity,"Revvity (RVTY) Climbed, But What Is Behind The Fresh Attention?",維持,已套用,維持原分類，僅標記已人工覆核
+180,71de6e266be427cedca2b7e0,2026-11-08,American Electric Power,Criss Cross Makes Light Work of AEP-Cabstars to Stay Perfect in Spikers’ Turf,維持,已套用,維持原分類，僅標記已人工覆核
+181,a56fb66a96e34b164790113b,2026-11-08,Ball Corporation,Bay Port settles for the silver ball,維持,已套用,維持原分類，僅標記已人工覆核
+182,bd59c07c128d2ec4ff511b07,2026-11-08,Camden Property Trust,Mirae Asset Global Investments Co. Ltd. Buys New Stake in Camden Property Trust ,維持,已套用,維持原分類，僅標記已人工覆核
+183,c644a75551412daf0acc5216,2026-11-08,Uber,Amazon Prime drops Grubhub for Uber Eats with $0 delivery from $25,維持,已套用,維持原分類，僅標記已人工覆核
+184,3f0f21a697bd1a5728cb8a43,2026-11-08,Amazon,Amazon Prime drops Grubhub for Uber Eats with $0 delivery from $25,維持,已套用,維持原分類，僅標記已人工覆核
+185,8c8599ac6e7c8386e8277753,2026-11-08,Vici Properties,CenterBook Partners LP Buys New Shares in VICI Properties Inc. $VICI,維持,已套用,維持原分類，僅標記已人工覆核
+186,ab27063b5a62ad434653e0f3,2026-11-08,FedEx,"[Photo] Won Tae-in, FedEx, and Kang Min-ho: The emotion of their first victory i",維持,已套用,維持原分類，僅標記已人工覆核
+187,77e826e27e4335ca856a75d9,2026-11-08,Charles Schwab Corporation,The Charles Schwab Corporation $SCHW Stock: Candriam S.C.A. Trims Position,維持,已套用,維持原分類，僅標記已人工覆核
+188,3b3cdb2ee32d66a44822bb74,2026-11-08,eBay Inc.,Government 'looking seriously' at including Vinted and eBay in under-16s social ,維持,已套用,維持原分類，僅標記已人工覆核
+189,fe39a0aa85599aa6ebe23256,2026-11-08,U.S. Bancorp,Sony MDR-3R revives the 1979 Walkman headphones with USB-C,維持,已套用,維持原分類，僅標記已人工覆核
+190,931b913c5e55eb9c9374d82f,2026-11-08,Netflix,“Shetland’s best series yet”: 7 “outstanding” TV shows to watch this week on ITV,維持,已套用,維持原分類，僅標記已人工覆核
+191,ed42b472666323b8bd9f7079,2026-11-08,Netflix,Netflix's Stranger Things prequel offers the perfect blueprint for The Walking D,維持,已套用,維持原分類，僅標記已人工覆核
+192,567e75e1dffdcc2de31dbdea,2026-11-08,Amazon,My Week With Apple’s Beach-Friendly iPad Mini and Amazon’s Upscale Alexa Tablet,維持,已套用,維持原分類，僅標記已人工覆核
+193,50c14be3ceb946e10ae716b7,2026-11-08,Mastercard,Wema Bank in Nigeria enables Google Pay for Mastercard customers — The Rio Times,維持,已套用,維持原分類，僅標記已人工覆核
+194,35219e28e4126d67a65e856f,2026-11-08,PTC Inc.,Earnings Release Could Be A Turning Point For PTC Stock (PTC),維持,已套用,維持原分類，僅標記已人工覆核
+195,24fb5f5163793f2de395ae0d,2026-11-08,Fastenal,Can Fastenal (NASDAQ:FAST) Keep Its Record Run Going?,維持,已套用,維持原分類，僅標記已人工覆核
+196,68fec1b29c5e227a32b43a7a,2026-11-08,U.S. Bancorp,Sony Launches MDR-3R USB-C Headphones Inspired by 1979 Design,維持,已套用,維持原分類，僅標記已人工覆核
+197,9ca243afbca75ada522f08d3,2026-11-08,Qualcomm,Infineon Holds Its Ground: Two Brokers Keep 96-Euro Targets as GaN Bet and Qualc,維持,已套用,維持原分類，僅標記已人工覆核
+198,99250e125f5119193d4c249a,2026-11-08,FedEx,"Ace Won Tae-in, bullpen → 3-day rest FedEx 50 pitches SV! Samsung breaks 12-year",維持,已套用,維持原分類，僅標記已人工覆核
+199,80506b4175749a62e4a29b55,2026-11-08,Ball Corporation,Annual Bright Nights Ball supports Springfield traditions,維持,已套用,維持原分類，僅標記已人工覆核
+200,ca45205e73190040f8f23561,2026-11-08,PPL Corporation,Does PPL (PPL) Change The Story With Raised EPS Targets And A $25 Billion Plan?,維持,已套用,維持原分類，僅標記已人工覆核
+201,3e151d7b7b2c9eb61db5cd4e,2026-11-08,Uber,"Uber and Amazon Prime Partner for Delivery Expansion, Stock Insight",維持,已套用,維持原分類，僅標記已人工覆核
+202,98b438f61f91e383766257d5,2026-11-08,Walmart,Walmart’s Pretty Toile Velvet 3-Piece Comforter Set Is a Charming Refresh for Yo,維持,已套用,維持原分類，僅標記已人工覆核
+203,0ae0ed80fb06ea6d677fc924,2026-11-08,Constellation Energy,Constellation Energy Stock Forecast: Monday Earnings Put $245.52 Reclaim in Focu,維持,已套用,維持原分類，僅標記已人工覆核
+204,92d965ac92c6e4fef8efd9a7,2026-11-08,Yum! Brands,Are Stronger Earnings Altering The Investment Case For Yum! Brands (YUM)?,維持,已套用,維持原分類，僅標記已人工覆核
+205,db60759b84eb498c599e6b5e,2026-11-08,Linde plc,Alps Advisors Inc. Buys New Holdings in Linde PLC $LIN,維持,已套用,維持原分類，僅標記已人工覆核
+206,e134a0bd8a267666afaa56e7,2026-11-08,Tyson Foods,ProphetX promo code TSN: Get $40 prediction bonus for Bears vs. Buccaneers on SN,維持,已套用,維持原分類，僅標記已人工覆核
+207,576aac7c036c1f6d54efe887,2026-11-08,IBM,IBM Launched Most Powerful Quantum Computer in Chicago,維持,已套用,維持原分類，僅標記已人工覆核
+208,9e6f1338885508b17b5769ba,2026-11-08,Netflix,Lupin season 5 is more likely than ever after latest Netflix ratings update,維持,已套用,維持原分類，僅標記已人工覆核
+209,5b31007d10423b38da1a6043,2026-11-08,Vertiv,Vertiv Holdings Co. $VRT Position Increased by International Assets Investment M,維持,已套用,維持原分類，僅標記已人工覆核
+210,0a89750da36d50ddb130d370,2026-11-08,MGM Resorts,Mirae Asset Global Investments Co. Ltd. Makes New Investment in MGM Resorts Inte,維持,已套用,維持原分類，僅標記已人工覆核
+211,125f29426ed63b190ecc4e0b,2026-11-08,American Water Works,"American Water Works Company, Inc. $AWK Stock Position Raised by Ethic Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+212,22753797842f429d4da13224,2026-11-08,Cognizant,Cognizant Acquires Wizeline To Expand AI-Native Digital Engineering And Product ,維持,已套用,維持原分類，僅標記已人工覆核
+213,59fbabfa22d7f36e20a754b6,2026-11-08,Ecolab,Can Ecolab (NYSE:ECL) Keep Riding Data Center Demand Higher?,維持,已套用,維持原分類，僅標記已人工覆核
+214,634cf5d1b298f4c13bdc56b3,2026-11-08,State Street Corporation,State Street Corporation $STT Stock: Ethic Inc. Raises Position,維持,已套用,維持原分類，僅標記已人工覆核
+215,8fed1c001681122327ee4660,2026-11-08,Cintas,Cintas (CTAS): Among the 10 Stocks to Watch from Morgan Stanley’s Ultra-Selectiv,維持,已套用,維持原分類，僅標記已人工覆核
+216,04cd3e592bb07406cb9908b6,2026-11-08,Morgan Stanley,"Morgan Stanley (MS) Posts Record Wealth Revenue, Is It Still Undervalued?",維持,已套用,維持原分類，僅標記已人工覆核
+217,6231e664453fee912ea63316,2026-11-08,WEC Energy Group,"Cadillac lead WEC 6 Hours of Monza at halfway distance after a chaotic, incident",維持,已套用,維持原分類，僅標記已人工覆核
+218,a153ae0be43e366a07703a06,2026-11-08,Intuitive Surgical,Why Intuitive Surgical (ISRG) Just Cracked the Top 10 Best Healthcare Stocks Lis,維持,已套用,維持原分類，僅標記已人工覆核
+219,e0e188736f2073ec535e116a,2026-11-08,McDonald's,McDonald's granted permission to open earlier,維持,已套用,維持原分類，僅標記已人工覆核
+220,1ff2602d486e058d0dacbbfb,2026-11-08,Devon Energy,Devon Energy (DVN) Stock May Be Undervalued Despite Its $4.2 Billion Asset Sale,維持,已套用,維持原分類，僅標記已人工覆核
+221,bf564a86a0ef7cdbbc14d436,2026-11-08,Digital Realty,DLR Wants to Try Out Wood on AIDA Ships,維持,已套用,維持原分類，僅標記已人工覆核
+222,967ea8b6670f1cd1e6f27fb4,2026-11-08,Microsoft,State Farm scales governed AI to deliver enterprise business value with Microsof,維持,已套用,維持原分類，僅標記已人工覆核
+223,65a1da8e9365f7c9094c8601,2026-11-08,FedEx,"""I will bring this city a championship"" — Over 300 pitches in 10 days, plus a bu",維持,已套用,維持原分類，僅標記已人工覆核
+224,657e1ea662d64892aca6167d,2026-11-08,ConocoPhillips,ConocoPhillips Beat Analyst Estimates: See What The Consensus Is Forecasting For,維持,已套用,維持原分類，僅標記已人工覆核
+225,430dd59fc5ffe112b846f770,2026-11-08,Salesforce,Salesforce Unveils Enhanced Coworker AI Tool for Seamless Team Collaboration,維持,已套用,維持原分類，僅標記已人工覆核
+226,4a731f727a03dd8708e29c8a,2026-11-08,Xylem Inc.,Xylem Inc. $XYL Stake Lifted by Cincinnati Insurance Co.,維持,已套用,維持原分類，僅標記已人工覆核
+227,a79fc5715c3585961502f48e,2026-11-08,Starbucks,"One corporation acquired more than 1,100 Starbucks stores and received an additi",維持,已套用,維持原分類，僅標記已人工覆核
+228,ade19d6661b9ddd033e951bf,2026-11-08,Jack Henry & Associates,"Jack Henry & Associates, Inc. $JKHY Stake Lifted by Alps Advisors Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+229,a4eb173002a70d6d0feca06c,2026-11-08,Cintas,Is Cintas (CTAS) Reasonable On Cash Flow After Its $5.5B Deal?,維持,已套用,維持原分類，僅標記已人工覆核
+230,cfa01754dda008d9aae923b6,2026-11-08,Amgen,Amgen Inc. $AMGN Stake Lessened by Pictet Asset Management Holding SA,維持,已套用,維持原分類，僅標記已人工覆核
+231,7b6998b7b1003162c2fdea8e,2026-11-08,Jacobs Solutions,Jacobs Solutions Inc. $J Stock Holdings Boosted by Pictet Asset Management Holdi,維持,已套用,維持原分類，僅標記已人工覆核
+232,651551854b0fceff299710d5,2026-11-08,Brown & Brown,"Brown & Brown, Inc. $BRO Stock: Kestra Advisory Services LLC Increases Position",維持,已套用,維持原分類，僅標記已人工覆核
+233,20aac512904223489f993e85,2026-11-08,U.S. Bancorp,"Sony’s $60 MDR-3R Brings Back the Walkman-Era Headphones, Now With USB-C",維持,已套用,維持原分類，僅標記已人工覆核
+234,db8275314cddb08cec252ae5,2026-11-08,Microsoft,"Microsoft closes 1,413 vulnerabilities and accelerates patching with AI",維持,已套用,維持原分類，僅標記已人工覆核
+235,d951e215c349a8d2817d3a3a,2026-11-08,Qualcomm,Qualcomm and PMI Top Manufacturing's Procurement Leaders,維持,已套用,維持原分類，僅標記已人工覆核
+236,c46cb21658ae04b29133d237,2026-11-08,TKO Group Holdings,"Alps Advisors Inc. Makes New Investment in TKO Group Holdings, Inc. $TKO",維持,已套用,維持原分類，僅標記已人工覆核
+237,42577291550aa8bf65960613,2026-11-08,Citigroup,Citigroup Inc. $C Stock Position Lessened by Candriam S.C.A.,維持,已套用,維持原分類，僅標記已人工覆核
+238,1b542420b4b9464d3eef83d5,2026-11-08,NetApp,"NetApp & PEAK: Building Secure, Scalable AI Infrastructure",維持,已套用,維持原分類，僅標記已人工覆核
+239,9823dbb52d73a311f6208af0,2026-11-08,Starbucks,Korea’s budget coffee chain Mega MGC dwarfs legacy brands despite Starbucks’ rec,維持,已套用,維持原分類，僅標記已人工覆核
+240,40859fb983e4b55b161c678a,2026-11-08,Ball Corporation,"Oregon basketball takeaways: Ball movement shines, Wei Lin continues to impress",維持,已套用,維持原分類，僅標記已人工覆核
+241,7a658c6d5d035b5a58191bae,2026-11-08,Amazon,Amazon's Ambitious Robot Dreams Persist Despite Astro's Challenges,維持,已套用,維持原分類，僅標記已人工覆核
+242,598df443bc8ec4c9860b0246,2026-11-08,Ball Corporation,"Jack Campbell to receive game ball from Iowa win, Kirk Ferentz hearing ‘encourag",維持,已套用,維持原分類，僅標記已人工覆核
+243,bea25a98f1ad73c4fb828534,2026-11-08,Coinbase,Coinbase may launch spot trading for Collector Crypt (CARD) against USD if liqui,維持,已套用,維持原分類，僅標記已人工覆核
+244,86849a5b2c67b8ba8776d9bc,2026-11-08,Walmart,Walmart in Cinnaminson has grand reopening event,維持,已套用,維持原分類，僅標記已人工覆核
+245,8eaff1aa2e4d48be676cabf5,2026-11-08,Amazon,Amazon's Handmade Pressed Flower Lamp Adds 'Delicate' Cottagecore Charm for Unde,維持,已套用,維持原分類，僅標記已人工覆核
+246,7fa346faa8ac39ec9af171ec,2026-11-08,Aon plc,Apollo Minerals (ASX:AON) Gains 440% in a Year: What Comes Next at Couflens?,維持,已套用,維持原分類，僅標記已人工覆核
+247,893523016fca24803fa29a1b,2026-11-08,Coherent Corp.,諾基亞搶攻AI資料中心光通訊市場！布局NPO、CPO　Lumentum、Coherent迎新對手,維持,已套用,維持原分類，僅標記已人工覆核
+248,e7182cdd430f3fd94720db28,2026-11-08,Regency Centers,Volleyball: REG fight back to defeat Gisagara in five-set thriller| The New Time,維持,已套用,維持原分類，僅標記已人工覆核
+249,907d244903d40266e806cab8,2026-11-08,Salesforce,Salesforce Inc. $CRM Stock: Brighton Jones LLC Grows Position,維持,已套用,維持原分類，僅標記已人工覆核
+250,1cc689f596c65937c18c2bbb,2026-11-08,Applied Materials,Applied Materials Stock Forecast: Besi Expansion Meets $350 Recovery Test,維持,已套用,維持原分類，僅標記已人工覆核
+251,9945ade3d80875bf494cdd2f,2026-11-08,Flex Ltd.,Matthew Berry's Week 9 Fantasy Football Rankings: Rhamondre Stevenson Rises In T,維持,已套用,維持原分類，僅標記已人工覆核
+252,26f1ddd7d9b2ce17ba1842dd,2026-11-08,Walmart,Walmart’s $150 Chenille Loveseat Is an ‘Adorable’ Way to Add More Seating to Sma,維持,已套用,維持原分類，僅標記已人工覆核
+253,f8813bdb8e4e7052c4ac448e,2026-11-08,Qualcomm,"Infineon Gears Up for November 10 Results With Qualcomm Auto Deal, €1.1 Billion ",維持,已套用,維持原分類，僅標記已人工覆核
+254,57434c3b62624886c1ad4d17,2026-11-08,,美股暴跌、亞股跟殺 「鉅亨買基金」揭急跌後投資機會,排除,已套用,維持原分類，僅標記已人工覆核
+255,e497dd9bc6e40bccad98de99,2026-11-08,Diamondback Energy,Diamondback Energy (FANG) Raises Dividend While Holding Shale Drilling In Check,維持,已套用,維持原分類，僅標記已人工覆核
+256,b5289d4eb8dd739414452f75,2026-11-08,Ball Corporation,Duksan Hi-Metal’s Nine-Month Revenue Tops 2025 Total on Solder Ball Growth,維持,已套用,維持原分類，僅標記已人工覆核
+257,718e953160e1d388b281420c,2026-11-08,Bristol Myers Squibb,Bristol Myers Squibb Company $BMY Holdings Lifted by Ethic Inc.,維持,已套用,維持原分類，僅標記已人工覆核
+258,2935deb19f8595fadfc9d83d,2026-11-08,RTX Corporation,"NVIDIA RTX 5070 Ti prices jump $160 in eight days, now 79% above MSRP in the US",維持,已套用,維持原分類，僅標記已人工覆核
+259,92d535817f450a16154df916,2026-11-08,Moderna,Market Movers RX: Moderna's Bounce Back,維持,已套用,維持原分類，僅標記已人工覆核
+260,30db0f6f5da54f371c9d57e1,2026-11-08,Dover Corporation,Dover Corp (DOV) Declares Quarterly Dividend Amid Solid Q3 Resul,維持,已套用,維持原分類，僅標記已人工覆核
+261,7b9b8de86a1af03b9a171541,2026-11-08,Merck & Co.,"Merck & Co., Inc. (MRK): A Top 10 Healthcare Stock to Buy Following the 2026 Dem",維持,已套用,維持原分類，僅標記已人工覆核
+262,7357aa747414bbb4d2282c97,2026-11-08,Aon plc,Aon plc $AON Position Lifted by Ethic Inc.,維持,已套用,維持原分類，僅標記已人工覆核
+263,9810b57a98be77e85676f867,2026-11-08,Boeing,Avolon Finalizes Order For 140 Boeing 737-10 Jets,維持,已套用,維持原分類，僅標記已人工覆核
+264,a5fd1b663a7f65252fa64622,2026-11-08,"Tesla, Inc.","Tesla, Inc. $TSLA Position Raised by Avantax Planning Partners Inc.",維持,已套用,維持原分類，僅標記已人工覆核
+265,713590f57c32de7fabc1b991,2026-11-08,Microsoft,Microsoft seeks wider AI adoption in PHL schools through partnerships,維持,已套用,維持原分類，僅標記已人工覆核
+266,d8706c222edaf719a6cd2c0c,2026-11-08,Exelon,"Exelon (EXC) Reaffirms Growth As Data Center Demand Builds, Is The Stock Fully V",維持,已套用,維持原分類，僅標記已人工覆核
+267,8873cbdba5de185866cd76cd,2026-11-08,FedEx,中國醫藥出口成長，UPS、DHL與FedEx搶攻醫療物流溫控和跨境通關成競爭關鍵,維持,已套用,維持原分類，僅標記已人工覆核
+268,04c2398858eb6cd5794496dc,2026-11-08,Sandisk,SanDisk Recovers 4.2% as Texas Data-Center Clarity Eases AI Jitters,維持,已套用,維持原分類，僅標記已人工覆核
+269,765702ce95460228850b4bde,2026-11-08,JPMorgan Chase,JPMorgan Chase & Co. $JPM Stock: Summit Wealth Group LLC Co. Boosts Stake,維持,已套用,維持原分類，僅標記已人工覆核
+270,4f31a7d949d9d89fd2abf4c6,2026-11-08,Amazon,Steam Deck-compatible NVMe SSD gets a new low price in an Amazon deal,維持,已套用,維持原分類，僅標記已人工覆核
+271,30b2273e2078244fbcbffbdc,2026-11-08,PPG Industries,"PPG Industries, Inc. $PPG Stock: Chicago Partners Investment Group LLC Grows Pos",維持,已套用,維持原分類，僅標記已人工覆核
+272,e2b678bc900344228fb0fe78,2026-11-08,Kenvue,Kenvue (KVUE) Stock Still Looks Cheap Despite Its 27% Run,維持,已套用,維持原分類，僅標記已人工覆核
+273,a17fcd5eea55e3ee552fc5d8,2026-11-08,Textron,U.S. Marine Corps buys two Textron RIPSAW M3 vehicles to test new roles for grou,維持,已套用,維持原分類，僅標記已人工覆核
+274,df62e8760356fc0e4182a7b2,2026-11-08,Norfolk Southern,"NOC President Hails Flamingos, Credits FG, NSC Leadership for Sporting Progress",維持,已套用,維持原分類，僅標記已人工覆核
+275,d2a5842830548899592e5ca8,2026-11-08,Morgan Stanley,Morgan Stanley Spots a New Productivity Catalyst for Union Pacific (UNP),維持,已套用,維持原分類，僅標記已人工覆核
+276,3329baee733d9d4cd2f6b725,2026-11-08,Union Pacific Corporation,Morgan Stanley Spots a New Productivity Catalyst for Union Pacific (UNP),維持,已套用,維持原分類，僅標記已人工覆核
+277,1ac70bea32b05ddb608520c2,2026-11-08,Lumentum,Lumentum (LITE) Stock Still Seems Fully Priced On Sales,維持,已套用,維持原分類，僅標記已人工覆核
+278,006324a93ffc88ea5df3beea,2026-11-08,Netflix,Netflix’s New Global Sensation Officially Makes Box Office History,維持,已套用,維持原分類，僅標記已人工覆核
+279,936c00565581cfb6939bae10,2026-11-08,Chipotle Mexican Grill,CMG launches new program to introduce China's local food culture,維持,已套用,維持原分類，僅標記已人工覆核
+280,849878b3e54c3ae5c781c415,2026-11-08,TKO Group Holdings,Is TKO Group Holdings (TKO) Above Fair Value After 268% Gains?,維持,已套用,維持原分類，僅標記已人工覆核
+281,8737a40429f8444b2f987d14,2026-11-08,Old Dominion,Old Dominion goes to 3-0 with hot second half at Bucknell,維持,已套用,維持原分類，僅標記已人工覆核
+282,2d8de23b6337cd055569bbe5,2026-11-08,Goldman Sachs,"Goldman Sachs Maintains FEMSA(FMX.US) With Buy Rating, Raises Target Price to $1",維持,已套用,維持原分類，僅標記已人工覆核
+283,c69056f52604aefe4b4f2eac,2026-11-08,Sherwin-Williams,Can Sherwin-Williams (NYSE:SHW) Overcome Its Margin Challenge?,維持,已套用,維持原分類，僅標記已人工覆核
+284,d8c2147bad57f6d76594306b,2026-11-08,Apple Inc.,"Apple’s iPhone Demand Surges, But AAPL Still Isn’t a ‘Strong Buy’",維持,已套用,維持原分類，僅標記已人工覆核
+285,5d566f7fb2cd00938564fc05,2026-11-08,Lumentum,"Watch: A2O LITE Takes 11th Win And Triple Crown For ""NEON"" On ""Inkigayo""; Perfor",維持,已套用,維持原分類，僅標記已人工覆核
+286,9a76b6b11846feaa9dffda61,2026-11-08,Qualcomm,Qualcomm Incorporated $QCOM Stock: Cullinan Associates Inc. Boosts Holdings,維持,已套用,維持原分類，僅標記已人工覆核
+287,992ea73c44eded8e30399390,2026-11-08,Netflix,Must-see TV: Jessica Chastain's Netflix mystery 'Heartland' tops this week's wat,維持,已套用,維持原分類，僅標記已人工覆核
+288,539eeae01af3fc4d24c6174e,2026-11-08,Broadcom,Anthropic's S-1 Strengthens the Case for Broadcom's AI Growth,維持,已套用,維持原分類，僅標記已人工覆核
+289,7f5a29ff8d54881f21720415,2026-11-08,DuPont,France 54-17 Fiji: Dupont influential in dominant French win,維持,已套用,維持原分類，僅標記已人工覆核
+290,16f3a09aa942bf6231790f42,2026-11-08,eBay Inc.,eBay (EBAY) Q3 Results Put Its Valuation Back In Focus,維持,已套用,維持原分類，僅標記已人工覆核
+291,52cc82c02bd24e261bf3fb05,2026-11-08,Viatris,Viatris stock: Q3 revenue holds steady as guidance rises,維持,已套用,維持原分類，僅標記已人工覆核
+292,2762984887d6003e60e6c8ef,2026-11-08,S&P Global,"AI to boost industrial robotics growth, but manufacturers may benefit less than ",維持,已套用,維持原分類，僅標記已人工覆核
+293,ecd6ec889cc2127685e5fd38,2026-11-08,FedEx,"Broadcom's Software Moat Meets Its AI Bill: DOCOMO, FedEx and a $63 Billion Fina",維持,已套用,維持原分類，僅標記已人工覆核
+294,b780554d898765dc93daa8da,2026-11-08,Broadcom,"Broadcom's Software Moat Meets Its AI Bill: DOCOMO, FedEx and a $63 Billion Fina",維持,已套用,維持原分類，僅標記已人工覆核
+295,5c92c455177638840f91ddd4,2026-11-08,Ball Corporation,Ausar Thompson's rebounding can unlock the Pistons' small ball lineups,維持,已套用,維持原分類，僅標記已人工覆核
+296,b859e4091dba6da454f1020d,2026-11-08,Norfolk Southern,NSC hails Flamingos’ historic win as sign of sports rejuvenation,維持,已套用,維持原分類，僅標記已人工覆核
+297,e1a669ec2aab0fa1d8d53b5e,2026-11-08,Zoetis,Zoetis stock lifts 2026 outlook after mixed third quarter,維持,已套用,維持原分類，僅標記已人工覆核
+298,0520a5ea6dbd8feb83b1f8a0,2026-11-08,Darden Restaurants,Darden Restaurants Climbed While Profit Fell,維持,已套用,維持原分類，僅標記已人工覆核
+299,b33ffff3596d1fe6e189fbb8,2026-11-08,First Solar,Oman’s first solar inverter project to bolster clean energy,維持,已套用,維持原分類，僅標記已人工覆核
+300,2bf2b4a1760e11b7c66e067e,2026-11-08,Starbucks,Jim Cramer: Starbucks Stock “Goes to 125” After a 54% Earnings Jump,維持,已套用,維持原分類，僅標記已人工覆核
+301,40f79ccd0238d7f23e9f38e0,2026-11-08,Zebra Technologies,Zebra Technologies stock: Q3 sales jump as outlook rises,維持,已套用,維持原分類，僅標記已人工覆核
+302,b4a90e0ff657835cb32b0f90,2026-11-08,Public Storage,ALPA Pilots At PSA Airlines Secure Contract Extension,排除,已套用,維持原分類，僅標記已人工覆核
+303,abfb6f448730db504a8f86d9,2026-11-08,Blackstone Inc.,Blackstone Inc. $BX Stock: CenterBook Partners LP Boosts Position,維持,已套用,維持原分類，僅標記已人工覆核
+304,1cec641cafe64f643d6cea93,2026-11-08,Broadcom,Broadcom Inc. $AVGO Position Boosted by Boston Trust Walden Corp,維持,已套用,維持原分類，僅標記已人工覆核
+305,c54d2bd143001c714c507eae,2026-11-08,Principal Financial Group,Ejari upsizes PFG warehouse facility to $50mln,維持,已套用,維持原分類，僅標記已人工覆核
+306,45fe32172d4b86d111dc9ded,2026-11-08,EQT Corporation,Bain & Co: Software portcos should tap into payment flow value; Platinum complet,維持,已套用,維持原分類，僅標記已人工覆核
+307,e32b1a533ca465a2ae42b274,2026-11-08,PepsiCo,Jetty launches hydration brand to challenge PepsiCo’s Gatorade in the U.S.,維持,已套用,維持原分類，僅標記已人工覆核
+308,7a8a54a8c91d3690336a1b9c,2026-11-08,Lumentum,"A2O LITE wins with ""NEON"" on ‘Inkigayo’ + performances from Jisoo, TREASURE, and",維持,已套用,維持原分類，僅標記已人工覆核
+309,94db6a996026d4e75efe4558,2026-11-08,Regeneron Pharmaceuticals,Regeneron Pharmaceuticals (REGN) Extends BARDA Deal As Libtayo Long Term Data Ho,維持,已套用,維持原分類，僅標記已人工覆核
+310,f415a2ee2d2d4bdb43f0a516,2026-11-08,Walmart,Zipline wins 300 Walmart drone delivery sites in multi-year deal,維持,已套用,維持原分類，僅標記已人工覆核
+311,d142c5f2a333017cc19b1a3d,2026-11-08,J.M. Smucker Company (The),J. M. Smucker (NYSE:SJM) Hits A Yearly High As Dividend Appeal Grows,維持,已套用,維持原分類，僅標記已人工覆核
+312,c70161d93d88b3d0caa39b07,2026-11-08,Starbucks,Starbucks (SBUX) Stock Looks Rich With A 32% Cash Flow Gap,維持,已套用,維持原分類，僅標記已人工覆核
+313,105c7421e645a7d2fea1df94,2026-11-08,Salesforce,Salesforce Agentforce coworker usage grows 21x as Saudi enterprises turn AI ambi,維持,已套用,維持原分類，僅標記已人工覆核
+314,2bcc6a88a6d990aa6f59710c,2026-11-08,Qualcomm,JPMorgan Sees Infineon Beating Consensus With 2027 Targets as GaN Bet and Qualco,維持,已套用,維持原分類，僅標記已人工覆核
+315,4937dfb97d60f84adcf59e97,2026-11-08,TJX Companies,"TJX Poised for In-Line Second-Quarter Earnings Amid 'Ok' Sales Momentum, UBS Say",維持,已套用,維持原分類，僅標記已人工覆核
+316,3e81c3a218dd2ef5c577da0f,2026-11-08,Corteva,Corteva stock delivers 15.98% annualized return over past five years,維持,已套用,維持原分類，僅標記已人工覆核
+317,64c00a81cb4e98c8625265c7,2026-11-08,Amgen,"Amgen's dividend has grown 800% since 2011, wit...",維持,已套用,維持原分類，僅標記已人工覆核
+318,625bc4dd0fa00299a69bd4c1,2026-11-08,Cadence Design Systems,"Cadence Design Systems, Inc. $CDNS Position Boosted by Candriam S.C.A.",維持,已套用,維持原分類，僅標記已人工覆核
+319,bc342118cbf7bdbc771888b8,2026-11-08,Fair Isaac,Arvest Bank Upgrades to FICO® Auto Score 10 to Enhance Auto Lending Precision,維持,已套用,維持原分類，僅標記已人工覆核
+320,addc9d76e3bf7dbc59432bd8,2026-11-08,Carnival Corporation,Doosan to Expand CCL Production in China with 550 Billion Won Investment,維持,已套用,維持原分類，僅標記已人工覆核
+321,6bc8814d63d92ba9958feae2,2026-11-08,Ecolab,Morgan Stanley Sees AI Making Ecolab’s (ECL) Competitive Moat Even Stronger,維持,已套用,維持原分類，僅標記已人工覆核
+322,127ac9d97a86a42f8629a3c9,2026-11-08,Netflix,"Verizon Streaming Deals: Solid Savings on Netflix, Disney Plus, Apple Music and ",維持,已套用,維持原分類，僅標記已人工覆核
+323,13a6150907fc98544095b6d0,2026-11-08,Verizon,"Verizon Streaming Deals: Solid Savings on Netflix, Disney Plus, Apple Music and ",維持,已套用,維持原分類，僅標記已人工覆核
+324,c95de94e293c29c6a7bfb5fd,2026-11-08,Emerson Electric,EMR: Rising Cash Flows Support Multi-Mine Expansion Plans,維持,已套用,維持原分類，僅標記已人工覆核
+325,4914cb1f67dc1a7999a2262e,2026-11-22,CME Group,"CME Group Tour Championship 2026: Final round tee times, pairings, and how to wa",排除,略過,找不到這則新聞（news_id 不存在於該日期）
+326,f276d4e131f9cdf7e36dfd1c,2026-11-22,CME Group,"CME Group Tour Championship 2026: Final round tee times, pairings, and how to wa",排除,略過,找不到這則新聞（news_id 不存在於該日期）
+327,f276d4e131f9cdf7e36dfd1c,2026-11-22,CME Group,"CME Group Tour Championship 2026: Final round tee times, pairings, and how to wa",排除,略過,找不到這則新聞（news_id 不存在於該日期）
+328,4914cb1f67dc1a7999a2262e,2026-11-22,CME Group,"CME Group Tour Championship 2026: Final round tee times, pairings, and how to wa",排除,略過,找不到這則新聞（news_id 不存在於該日期）
+329,f276d4e131f9cdf7e36dfd1c,2026-11-22,CME Group,"CME Group Tour Championship 2026: Final round tee times, pairings, and how to wa",排除,略過,找不到這則新聞（news_id 不存在於該日期）
