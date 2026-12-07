@@ -1,6 +1,39 @@
 {
   "runs": [
     {
+      "id": "daily-2026-12-07",
+      "type": "schedule",
+      "status": "success",
+      "start": "2026-12-06T08:20:00+08:00",
+      "end": "2026-12-07T08:20:00+08:00",
+      "market": "US",
+      "methods": "方法一|方法二",
+      "ai": true,
+      "started_at": "2026-12-07T08:24:28.834061+08:00",
+      "finished_at": "2026-12-07T09:03:37.054044+08:00",
+      "llm_calls": 100,
+      "cache_reused": 0,
+      "prefiltered": 262,
+      "pending": 1497,
+      "review": 101,
+      "major": 10,
+      "selected_company_count": 503,
+      "collected": 1874,
+      "rows": 1859,
+      "errors": [
+        "Google News 批次 IBM, IEX, IDXX, ITW, INCY：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22IBM%22+OR+%22IBM%22+OR+%22IEX%22+OR+%22IDEX+Corporation%22+OR+%22IDXX%22+OR+%22Idexx+Laboratories%22+OR+%22ITW%22+OR+%22Illinois+Tool+Works%22+OR+%22INCY%22+OR+%22Incyte%22%29+after%3A2026-12-06+before%3A2026-12-08&hl=en-US&gl=US&ceid=US%3Aen"
+      ],
+      "stages": [
+        "方法一 17 筆",
+        "方法二 1857 筆；公司 503 家（非輪替）",
+        "市場事件搜尋 2 筆",
+        "FinBERT 完成 1874 筆"
+      ],
+      "quota_reserved": 100,
+      "新增": 1859,
+      "重複合併": 15
+    },
+    {
       "id": "daily-2026-12-06",
       "type": "schedule",
       "status": "success",
