@@ -1,11 +1,35 @@
 {
   "id": "daily-2026-12-08",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-07T08:20:00+08:00",
   "end": "2026-12-08T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-08T08:24:40.327248+08:00"
+  "started_at": "2026-12-08T08:24:40.327248+08:00",
+  "finished_at": "2026-12-08T09:08:21.025933+08:00",
+  "llm_calls": 100,
+  "cache_reused": 0,
+  "prefiltered": 1095,
+  "pending": 2892,
+  "review": 134,
+  "major": 14,
+  "selected_company_count": 503,
+  "collected": 4094,
+  "rows": 4083,
+  "errors": [
+    "Google News 批次 APD, ABNB, AKAM, ALB, ARE：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22APD%22+OR+%22Air+Products%22+OR+%22ABNB%22+OR+%22Airbnb%22+OR+%22AKAM%22+OR+%22Akamai+Technologies%22+OR+%22ALB%22+OR+%22Albemarle+Corporation%22+OR+%22ARE%22+OR+%22Alexandria+Real+Estate+Equities%22%29+after%3A2026-12-07+before%3A2026-12-09&hl=en-US&gl=US&ceid=US%3Aen",
+    "事件搜尋 6：HTTPError",
+    "事件搜尋 18：HTTPError"
+  ],
+  "stages": [
+    "方法一 232 筆",
+    "方法二 3852 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 12 筆",
+    "FinBERT 完成 4094 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 4084,
+  "重複合併": 10
 }
