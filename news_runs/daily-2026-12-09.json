@@ -1,11 +1,33 @@
 {
   "id": "daily-2026-12-09",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-08T08:20:00+08:00",
   "end": "2026-12-09T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-09T08:24:45.794876+08:00"
+  "started_at": "2026-12-09T08:24:45.794876+08:00",
+  "finished_at": "2026-12-09T09:06:09.827671+08:00",
+  "llm_calls": 100,
+  "cache_reused": 0,
+  "prefiltered": 1170,
+  "pending": 3080,
+  "review": 121,
+  "major": 10,
+  "selected_company_count": 503,
+  "collected": 4379,
+  "rows": 4348,
+  "errors": [
+    "Google News 批次 FOXA, FOX, BEN, FCX, GRMN：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22FOXA%22+OR+%22Fox+Corporation+%28Class+A%29%22+OR+%22FOX%22+OR+%22Fox+Corporation+%28Class+B%29%22+OR+%22BEN%22+OR+%22Franklin+Resources%22+OR+%22FCX%22+OR+%22Freeport-McMoRan%22+OR+%22GRMN%22+OR+%22Garmin%22%29+after%3A2026-12-08+before%3A2026-12-10&hl=en-US&gl=US&ceid=US%3Aen"
+  ],
+  "stages": [
+    "方法一 264 筆",
+    "方法二 4106 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 12 筆",
+    "FinBERT 完成 4379 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 4347,
+  "重複合併": 32
 }
