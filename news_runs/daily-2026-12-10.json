@@ -1,11 +1,34 @@
 {
   "id": "daily-2026-12-10",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-09T08:20:00+08:00",
   "end": "2026-12-10T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-10T08:24:20.720401+08:00"
+  "started_at": "2026-12-10T08:24:20.720401+08:00",
+  "finished_at": "2026-12-10T09:06:33.321456+08:00",
+  "llm_calls": 100,
+  "cache_reused": 1,
+  "prefiltered": 1261,
+  "pending": 2837,
+  "review": 137,
+  "major": 24,
+  "selected_company_count": 503,
+  "collected": 4243,
+  "rows": 4199,
+  "errors": [
+    "Google News 批次 CFG, CLX, CME, CMS, KO：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22CFG%22+OR+%22Citizens+Financial+Group%22+OR+%22CLX%22+OR+%22Clorox%22+OR+%22CME%22+OR+%22CME+Group%22+OR+%22CMS%22+OR+%22CMS+Energy%22+OR+%22KO%22+OR+%22Coca-Cola+Company+%28The%29%22%29+after%3A2026-12-09+before%3A2026-12-11&hl=en-US&gl=US&ceid=US%3Aen",
+    "Google News 批次 FIX, COP, ED, STZ, CEG：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22FIX%22+OR+%22Comfort+Systems+USA%22+OR+%22COP%22+OR+%22ConocoPhillips%22+OR+%22ED%22+OR+%22Consolidated+Edison%22+OR+%22STZ%22+OR+%22Constellation+Brands%22+OR+%22CEG%22+OR+%22Constellation+Energy%22%29+after%3A2026-12-09+before%3A2026-12-11&hl=en-US&gl=US&ceid=US%3Aen"
+  ],
+  "stages": [
+    "方法一 297 筆",
+    "方法二 3943 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 8 筆",
+    "FinBERT 完成 4243 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 4199,
+  "重複合併": 44
 }
