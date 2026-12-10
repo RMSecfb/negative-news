@@ -1,17 +1,17 @@
 {
   "source_repo": "RMSecfb/negative-news",
-  "execution_commit": "dbca68207b929936a44ecb03aa7155e0a82af227",
+  "execution_commit": "ae2d7e6f2a1b9cd2d95a6ad77b6249a04d30498a",
   "source_sha256": "6bcbae100f964896f435c825f8a528b4b51aceb7d0cc23c265a02a49aeaeab60",
   "edgartools": "5.62.1",
   "pandas": "3.1.0",
-  "started_at": "2026-10-28T09:12:11.014540+08:00",
-  "finished_at": "2026-10-28T09:15:15.197635+08:00",
+  "started_at": "2026-12-10T18:04:52.518367+08:00",
+  "finished_at": "2026-12-10T18:08:16.256539+08:00",
   "timezone": "Asia/Taipei",
-  "analysis_start": "2026-09-29",
-  "analysis_end": "2026-10-28",
+  "analysis_start": "2026-11-11",
+  "analysis_end": "2026-12-10",
   "tickers": 30,
-  "ps_transactions": 79,
-  "excluded_transactions": 231,
+  "ps_transactions": 174,
+  "excluded_transactions": 404,
   "status_counts": {
     "OK": 30
   },
@@ -22,5 +22,5 @@
     "amendments=False for Form 4; amendments=True for explicit Form 4/A query",
     "raw per-transaction dates for non-P/S excluded records"
   ],
-  "output_file": "insider_form4/2026-10-28/Form4_2026-10-28_30D_Full_Universe.xlsx"
+  "output_file": "insider_form4/2026-12-10/Form4_2026-12-10_30D_Full_Universe.xlsx"
 }
