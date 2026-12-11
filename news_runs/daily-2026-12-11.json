@@ -1,11 +1,33 @@
 {
   "id": "daily-2026-12-11",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-10T08:20:00+08:00",
   "end": "2026-12-11T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-11T08:24:26.486256+08:00"
+  "started_at": "2026-12-11T08:24:26.486256+08:00",
+  "finished_at": "2026-12-11T09:06:13.218168+08:00",
+  "llm_calls": 100,
+  "cache_reused": 0,
+  "prefiltered": 1163,
+  "pending": 2715,
+  "review": 135,
+  "major": 11,
+  "selected_company_count": 503,
+  "collected": 4039,
+  "rows": 3976,
+  "errors": [
+    "Google News 批次 CTSH, COHR, COIN, CL, CMCSA：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22CTSH%22+OR+%22Cognizant%22+OR+%22COHR%22+OR+%22Coherent+Corp.%22+OR+%22COIN%22+OR+%22Coinbase%22+OR+%22CL%22+OR+%22Colgate-Palmolive%22+OR+%22CMCSA%22+OR+%22Comcast%22%29+after%3A2026-12-10+before%3A2026-12-12&hl=en-US&gl=US&ceid=US%3Aen"
+  ],
+  "stages": [
+    "方法一 254 筆",
+    "方法二 3763 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 30 筆",
+    "FinBERT 完成 4039 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 3976,
+  "重複合併": 63
 }
