@@ -13623,5 +13623,1227 @@
       "requires_review": false,
       "summary_zh": "英偉達股價下跌1.4%，市場開盤表現受影響。"
     }
+  },
+  "b54896f1073da4ab003b9daf00266c331f8b662a9df9a904a73c27ec6aa6a536": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Best Buy",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞僅提及Best Buy在佛羅里達門市重新引入黑膠、CD與電影，並未涉及任何信用風險或違約訊息。",
+      "requires_review": true
+    }
+  },
+  "bb78ac3b2d9bff742d7bec5d61f43d5ddf51a5885d2807c8a4a35e24d221350e": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無可辨識的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "8ac113124efe67caa504a372563d0fd8e04f1066ab10aab9dd8b0075fed61dc5": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Microsoft",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "a0605ef82e0b00932045a378191c0e4dcc9aea3647fb1415d087015a0fe448a0": {
+    "answer": {
+      "company_mentioned": "NVDA",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何公司債務違約或信用風險升高的具體訊息，僅談及營收放緩與市場波動。"
+    }
+  },
+  "9168d5584c3d46a81e75a05c80a0186c9b1c5ce31436b567f135db6b121e03a2": {
+    "answer": {
+      "company_mentioned": "Public Storage",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": false,
+      "summary_zh": "此新聞未提及任何信用風險事件。"
+    }
+  },
+  "b238cee9f28517353b651d02066e6bb6d4a9fc52fc85e62c6ae69f1228295265": {
+    "answer": {
+      "company_mentioned": "Huntington Bancshares",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "投資者因對亨廷頓銀行股份公司進行中的網路安全事件調查而造成股價下跌。"
+    }
+  },
+  "60a0682c897b950777130898e278ddc617c688d2c57c0c9d6bc408fb25ef128b": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何公司信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "dce1743f8e99d1ced4b8c92338ae40bef425ff045047c0532d3e685f4a32c596": {
+    "answer": {
+      "company_mentioned": "Kroger",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "INVESTIGATING",
+      "evidence": "Labor Department suspends Kroger's foreign worker applications amid investigation in layoffs",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "勞工部因調查裁員問題暫停克羅格的外國工人申請，顯示公司正面臨監管調查。"
+    }
+  },
+  "29d65eb4dd4cbd5a809f848e0b457bbda95d34df4e77bc5ee6616e4ef9e6e527": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何具體公司或信用事件，無法判斷是否有違約或其他信用風險。",
+      "requires_review": true
+    }
+  },
+  "ca221e0485ec319eea0e1de42cfb74bb5a688dc012a38579f22c41ccf475ae2d": {
+    "answer": {
+      "company_mentioned": "Kroger",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "INVESTIGATING",
+      "evidence": "Labor Applications Processing Suspended Amid Ongoing Investigation by Department of Labor",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "克羅格因勞工部持續調查，暫停勞工申請處理。"
+    }
+  },
+  "9b7edef59d41742de6dcc820adfdc386e78b1a9b01a93ada2b127dcd7df80aea": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅說明產品召回。"
+    }
+  },
+  "4ebd3378adab897eb82c03a74321f3240b19f4151e85da562ee8be2e6f418dbe": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提供任何可辨識的信用風險事件資訊，無法確定是否涉及違約、破產或其他信用相關事件。"
+    }
+  },
+  "0e9061911c4033d85d6ebbf9286b6e214950335d99a169d32e54cc9084efc408": {
+    "answer": {
+      "company_mentioned": "Microsoft",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Microsoft IIS Flaws Fuel Widespread Cyberattacks",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "微軟因 IIS 漏洞遭受廣泛網路攻擊，並未涉及債務違約或其他財務風險事件。"
+    }
+  },
+  "44fef746ab27bbafe298c3899e50fa0721f68e6e68808ccfe2d61641fe67c733": {
+    "answer": {
+      "company_mentioned": "Intuit",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Intuit 發生任何信用風險事件。"
+    }
+  },
+  "dd48aec6690c0391512f7bf2194a9c89232a641b13cd4244c8a1d5d52753a7fc": {
+    "answer": {
+      "company_mentioned": "Sandisk",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Sandisk 股價因市場情緒與其他記憶體公司股價同步下跌，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "2cdf973163a27f8506cf5724cd9acb20225584d04253a3af357124029e44be1f": {
+    "answer": {
+      "company_mentioned": "Kroger",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "INVESTIGATING",
+      "evidence": "Labor Department starts investigation",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "克羅格公司因裁員計畫引發美國勞工部調查，並未顯示任何違約或破產跡象。"
+    }
+  },
+  "a480755dd16bdee2c6369df1b8182af19785a196902bdef38d611852247cc31f": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊來判斷是否存在任何信用風險事件。"
+    }
+  },
+  "685f24e4bd91c0ef0a0424b055df7e9d50e320716f02503fad8ca14fcb2a2600": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無法從提供的資訊中辨識任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "49cd49247ca0bf172643e7be6e9ac65853b1990f033b026266b0991e0e40fc40": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示任何公司發生違約或其他信用風險事件。"
+    }
+  },
+  "520ae6d90cc8eab8d1a43cb7c66d3cc55bff8fe9acef846fc1df5e7ced57295c": {
+    "answer": {
+      "company_mentioned": "Kroger",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Labor Department Opens Investigation into Kroger's Foreign Hiring Practices",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "勞工部已啟動對克羅格（Kroger）外國招聘實務的調查，屬於監管調查事件。"
+    }
+  },
+  "9a694b22d5fe4fee2da885693e9ae42459874ddef59666f53d4959f8a635136e": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "fbf3dc3dcb84da7dd3ba96b29cc8e4db444cd59e295e5525a774d96d7201df57": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊判斷是否涉及任何信用風險事件。"
+    }
+  },
+  "8781c53acb095a3be9e8ffb78318b9917cfee1f8b2891f041973ba0aec3467e5": {
+    "answer": {
+      "company_mentioned": "Occidental Petroleum",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊確認任何信用風險事件。"
+    }
+  },
+  "0274707671ec2558d121ef4410dd4ccc53e52aeba7664475e59c23668dbd641c": {
+    "answer": {
+      "company_mentioned": "Chevron Corporation",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "油價下跌導致油氣股價下挫，Chevron 股價亦受影響。"
+    }
+  },
+  "c039fcd1c1d4d3f9d2d1ddbf934a913dc241afba46eaf9f6c4d541c21e6a78d4": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何公司信用違約或相關風險事件，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "8c12ac49c0c8769bcfb5f5c27ed99b9add915a63bf75bdb46987a18b47bad884": {
+    "answer": {
+      "company_mentioned": "Principal Financial Group",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Principal Financial Group cyberattack locks millions out of 401(k) accounts for ninth day",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Principal Financial Group 受到網路攻擊，導致數百萬人無法存取 401(k) 帳戶，事件已被確認。"
+    }
+  },
+  "4e63375ae999f549f322304f7d748696e5d35661c36ec0b9f447c16760e3aa0c": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠資訊顯示任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "99f0b867d6ffadfb4293354e1b16c0b516a8d079fd59544f795f5c30ce4e2be8": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRODUCT_RECALL"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Walmart recalled over salmonella risk",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "沃爾瑪因尼姆葉粉在亞馬遜銷售時發現沙門氏菌風險，已召回相關產品。"
+    }
+  },
+  "c1a73966955cecc46b2147639e4bd51f2fdcd84c90ba9da529b798b880174cd2": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞主要關於產品召回，並未提及任何信用風險事件。"
+    }
+  },
+  "ac589b5989136c8218c02b31d383ea8b2ca27b880cfe3b1e9e0d02d0a245553d": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無公司資訊，無法判斷信用事件。",
+      "requires_review": true
+    }
+  },
+  "c85530f0d27ef32cdbaca8badd4bcac0f8f1583f4d1659fdb296b4962736d414": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示沃爾瑪存在任何信用風險事件。"
+    }
+  },
+  "516c9dc8d06139535a344ddc986aea7cb8e271af55dd4e36c33d474ddbc34f68": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何具體公司或信用風險事件，無法判斷是否存在違約或其他信用相關事件。",
+      "requires_review": true
+    }
+  },
+  "bf4e28952f5cb0d6e158d9d6caedb0b563edca9555d3226ecf0047d3cb4d17dc": {
+    "answer": {
+      "company_mentioned": "Principal Financial Group",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "INVESTIGATING",
+      "evidence": "Pending Investigation",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Principal Financial Group 正在接受 Levi & Korsinsky 的調查，尚未確認任何違約或其他財務危機。"
+    }
+  },
+  "d00ac3cf5441bbdbd7b0b3916eaa94e7d070b46e744365a3d448c092cbab5a51": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊顯示任何信用風險事件。"
+    }
+  },
+  "7e4c63974bad57affcc473a0eb996bf7bc4b138aa77833d18f43bb6b37bb7c94": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊顯示任何信用風險事件。"
+    }
+  },
+  "0dfbe3effab42cf26e73c635954385db37feb34f672f022138cbeb46e74846f7": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及沃爾瑪產品召回，未涉及任何信用風險事件。"
+    }
+  },
+  "6af8216e854e42e3c5a84929bb1246015d04bea269e479bf7adcab59ef5f2ac2": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Walmart",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及產品召回，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "a1a0f63ce86ee3cd6845b6c06b451fb1c249f0c940b3ba4564299d3d546ec383": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與債務違約、CDS利差擴大或其他信用風險相關的事件，僅說明 Nvidia 為新員工提供額外股票。"
+    }
+  },
+  "d9137e01161eb978aca2d49f864060d4886a07d2dc9f803a9bc77d6bf6be12ca": {
+    "answer": {
+      "company_mentioned": "J.B. Hunt",
+      "confirmed_default": false,
+      "event_codes": [
+        "MAJOR_LITIGATION"
+      ],
+      "event_status": "RUMORED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "律師事務所建議投資者調查J.B. Hunt的證券集體訴訟，暗示可能存在重大訴訟風險。"
+    }
+  },
+  "e899d77ecd8e5bccc8bf88e74fc4a4b278e33cc4e6d7cf17f52633ce361739f5": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅說明加拿大 Costco 對召回產品提供全額退款。"
+    }
+  },
+  "8b85a778b27f96bbbef06bb6a32a1c332b4ef5b2f43b2f6809e0fde32367e621": {
+    "answer": {
+      "company_mentioned": "Ciena",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認Ciena是否存在違約或其他信用風險事件，需進一步調查。"
+    }
+  },
+  "7461390c4ed1dee07d10c00b417692b6d5ef506e0058b727bff9fd7a7e7c7b38": {
+    "answer": {
+      "company_mentioned": "Principal Financial Group",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Principal Financial Group 股價因 401(k) 服務中斷而下跌 8%。"
+    }
+  },
+  "71b54d4ecb67e6a39489e7085b686989b49527efbcd1f289196b01bdab7679dd": {
+    "answer": {
+      "company_mentioned": "American Express",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美國運通與麥考密克因401(k)供應商的持續中斷而發出警告，並未涉及任何違約或信用風險事件。"
+    }
+  },
+  "2ce23fc42b53b5c9325fac400ac3ca4fc9df4a564a2aba0a8beb4109fff1d3bb": {
+    "answer": {
+      "company_mentioned": "Principal Financial Group",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認任何信用風險事件。"
+    }
+  },
+  "29dc385c54ed1c7b9e4e66daef109c9e3ce1e6be20fbb7d7ce1b2d618f80ceb1": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "文章提及馬斯克警告AI債務危機，但未具體說明任何公司發生違約或其他信用事件，缺乏足夠證據判斷是否屬於信用風險事件。"
+    }
+  },
+  "6dbb8bdc80d3f9efe34f4014dc3726c47f4dba97176a97656427260bcf4b9e16": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Uber",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "Uber因駕駛員保險問題被提起反壟斷集體訴訟，並未涉及債務違約或信用風險升高。",
+      "requires_review": true
+    }
+  },
+  "ec50508696091fcc43e7c35b7a6605907e3ad5ce382ea9bf47167af88a8e5d22": {
+    "answer": {
+      "company_mentioned": "Medtronic",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "本報導指出，Medtronic 可能因中國低成長部門的價格壓力而退出相關市場，並未涉及任何違約或信用風險事件。"
+    }
+  },
+  "afd3eedaa435dbd98040c1eef44e83d2d5dfca7605cc2f3b73b079851b565d26": {
+    "answer": {
+      "company_mentioned": "Nscale",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nscale 近期因算力債務問題引發市場對其信用風險升高的擔憂，導致其 CDS 利差擴大，顯示投資者對公司未來償債能力的疑慮。"
+    }
+  },
+  "c4e85d9e47124ffab0634e74dac432dbc8744434b1793600d6400b4826f783e4": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與Nvidia相關的信用風險事件，僅為股價走勢報導。"
+    }
+  },
+  "f9b9fead46e5280981249e4c5b450365cd6625cc4dcd0426994b656cef3afcbe": {
+    "answer": {
+      "company_mentioned": "馬斯克",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠證據顯示馬斯克或其相關企業發生債務違約或其他信用風險事件。"
+    }
+  },
+  "dd34b80e2ab4073fef1bd49ff96e76c5fdc8e9d7e4bb838c1bf1350fbfd4816a": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "此新聞主要討論美國立法者對Nvidia的批評，並未提及任何與債務違約、CDS利差擴大或其他信用風險相關的事件。"
+    }
+  },
+  "0b259c2b010f5865a5385aa7a0c9d736ee28556b409d3caaee30192e08be3fbe": {
+    "answer": {
+      "company_mentioned": "Kroger",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "US Labor Department suspends Kroger green card applications, investigates foreign hiring",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美國勞工部暫停克羅格的綠卡申請，並調查其外國雇傭行為。"
+    }
+  },
+  "61e9b84d239c11494870ac33df064ea0a9d76bdc48887f979e12f87a93770b8e": {
+    "answer": {
+      "company_mentioned": "Uber",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "分析師警告，未確認任何違約或信用事件。"
+    }
+  },
+  "51d68a15d1b755b6850ecda70bf4a9b3308273247a8026721f3c2480b9108f05": {
+    "answer": {
+      "company_mentioned": "Labcorp",
+      "confirmed_default": false,
+      "event_codes": [
+        "MAJOR_LITIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Labcorp 被患者起訴，涉及 Inception Group 的違約指控，屬於重大訴訟事件。"
+    }
+  },
+  "a2f289213e7a7755f8d968f7a50db2737e26aea9094897b29bcf6b4e473443ab": {
+    "answer": {
+      "company_mentioned": "Morgan Stanley",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何可確認的違約、破產或其他信用風險事件，僅為對未來資金爭奪的預測。"
+    }
+  },
+  "288aff8ee33f3a54e16da970b03146a3767b32544d8c4c3815f0085948603399": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Microsoft",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及微軟的反壟斷訴訟已被撤銷，並未提及任何債務違約、信用事件或市場信用風險升高的訊息。"
+    }
+  },
+  "d7f13e93269d4343834f851b5f527b3cd2eea0cbcd24c7b92d936f19dd8333dc": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進入任何信用風險事件。"
+    }
+  },
+  "b4370eb2427f0403bec78c40d79dfbfc0dcd312274d581569c2ed964c6a210df": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Principal Financial Group",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及 Principal Financial Group 的 401(k) 服務中斷，並未提及任何違約、破產或其他信用風險事件。"
+    }
+  },
+  "7ddac3475f1aa3b1117f6360a0231b1737a26eacba5cf39b1bcd9b677b0457cc": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "LIQUIDITY_CRISIS"
+      ],
+      "event_status": "RUMORED",
+      "evidence": "scrambling for financing",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 支持的 Nscale 近期簽署了 1000 億美元的 AI 合約，但目前正急於籌措資金，顯示可能面臨流動性壓力。"
+    }
+  },
+  "e479816d8a430d37f75e6e8e6ea8cb5e85a0474fa7e09f9b8ae82d3498114e26": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本報導提及美銀警告AI債務危機，但未具體說明任何公司或債務違約事件，缺乏足夠證據判斷是否為信用風險事件。"
+    }
+  },
+  "009cda4b4834604a28e54f9370c61eda7a10476ce1fb791e1c080760102a280a": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Cisco",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "前 Cisco 執行長約翰·查姆伯斯談及 AI 擴張，並提到 2027 年可能出現經濟衰退，但未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "2ea8940610577d7e6a0666684176592ef218e4d9cf09ad24f5fa9dbdd6649b48": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Uber",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠資訊判斷是否有信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "0974db58a9627863958de0e8fd5c85ad9d4d1661fa311eb8c9cd672e39e3a706": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Coinbase 近期未有明確的違約或信用風險升高訊號，僅涉及美國監管機構對其加密質押業務的執法行動，無法確認是否屬於信用事件。"
+    }
+  },
+  "8dec97c41ed3c89054bf88100c93b0bcaa608981d92c78b6124c72a0c535044d": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Microsoft",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "df04bd596b6f098464253dbb6abe18508425314df9e2aa0fd6d9562bf5cc7a8b": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Nvidia 可能發生違約或其他信用風險事件。"
+    }
+  },
+  "280accdeb9f65688120930fe5c4940135bff0524098af52171d641276978f1d2": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進行了任何違約或其他重大財務風險事件。"
+    }
+  },
+  "056cffbc17b8188a2cdfb55e955142fac0df6bcdc9f989e21c535255b3a6369b": {
+    "answer": {
+      "company_mentioned": "Wells Fargo",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊顯示有任何信用風險事件。"
+    }
+  },
+  "5eb0172a30f366d8ab3a3c2bf9d8fcd8f1caa96088e5f8600f00c7b83a5faaed": {
+    "answer": {
+      "company_mentioned": "Microsoft",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "28d5eff4388e7a9fde34646073cd45a59cae48a460416dbd2a4a1040f516152b": {
+    "answer": {
+      "company_mentioned": "Constellation Energy",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "fd027e174f93a5cb0fe477e0737e708b7cddf2c2760e6dcd4ac88f73a0d81369": {
+    "answer": {
+      "company_mentioned": "BlackRock",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "BlackRock 觀察到投資者的「買方罷工」並非恐慌，導致股價下跌，但目前尚無明確證據顯示公司面臨任何信用風險或違約事件。"
+    }
+  },
+  "6823cec1401724499b81723b39af907c56f7a4988e8283d294a361b52e167a70": {
+    "answer": {
+      "company_mentioned": "IBM",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與 IBM 相關的信用風險事件，無法判斷是否存在違約、信用利差擴大或其他風險指標。"
+    }
+  },
+  "20640aa2574d85133706da6c8a054a7bc4cd0221af33f46f47b980170305baca": {
+    "answer": {
+      "company_mentioned": "Uber",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與 Uber 相關的信用風險事件，無法判斷是否存在違約或其他信用事件。"
+    }
+  },
+  "3ade034cedf596de7db6016c5a48f7a57faaa9376e6e93f74dc4be0a5500bdb1": {
+    "answer": {
+      "company_mentioned": "AbbVie",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認 AbbVie 相關信用風險事件。"
+    }
+  },
+  "58bd9157db3d9b0639bd6df138e6dd713a87e52896faa825c91449f910a453fe": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "6de10d3694f36ad158d853061bd7ed00d97413e2d428a740f2d03cc71a6266a5": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅為公司管理層對全球成長與 AI 風險的看法。"
+    }
+  },
+  "6a8fb802f7dd843d9e726f43631c35751d6c2592fc18552e7cfa66af41ecf0de": {
+    "answer": {
+      "company_mentioned": "MetLife",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示MetLife發生任何信用風險事件。"
+    }
+  },
+  "f3ee9010dc542c734dfc2b979cfecd61f89ec6030507f92ad66aae4ef1bf1589": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Microsoft",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅為 Bill Gates 與 CNBC 之對談，未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "57e42f880b81dac8987db62af1f702b3afc08fba4cf18a251e4dc0a3b4974a1d": {
+    "answer": {
+      "company_mentioned": "Intel",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示英特爾存在違約或其他信用風險事件，需進一步調查。"
+    }
+  },
+  "b666ce0b7629d61d3bc9df597368030413c9613a16fc6d05dcf509ba542936cc": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進行了債務違約或其他信用風險事件。"
+    }
+  },
+  "963c40e62173f9637afd4435efab8c456a0e347927b1f157406b50850e856a61": {
+    "answer": {
+      "company_mentioned": "Netflix",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示Netflix存在任何信用風險事件。"
+    }
+  },
+  "3af398ff94643e1f2f55281c446147508ce339dbd721766330b3a9012136694b": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Amazon",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "4ecbe5fe9865dd61afdd1111248595801df2e61165f4fbea15ad75f63749a3b3": {
+    "answer": {
+      "company_mentioned": "Wells Fargo",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及 Wells Fargo 任命新高收益交易主管，未涉及任何信用風險事件。"
+    }
+  },
+  "316a6e8c85d91ab3ddd84dcabfa1cb050f3f429fa477681b39e8f6c4bd11990d": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與Nvidia債務違約或信用風險相關的具體事件，僅討論其海外AI設備租賃策略。"
+    }
+  },
+  "e94ed13b93b3b0b4152fd1f80f2f46fd557e3e71b18aac09ee2c57a0a21b51be": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示亞馬遜存在任何信用風險事件。"
+    }
+  },
+  "ab8e6cdc5396c007c7fc003955756888488f775ce37a42d1227916104d1c9588": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Nvidia 可能發生債務違約或其他信用風險事件。"
+    }
+  },
+  "3f61c709a706122271829a5e4382448b6a10f5bd953f7e4c6aa14a3ce7bac9bd": {
+    "answer": {
+      "company_mentioned": "Netflix",
+      "relevant": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "Netflix 近期因簽署 40 億美元世界杯廣播權協議而股價上漲，並未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "abefd463f7beeb87ecffb90b5500dda6611eda2295b72d0d89c43eb23f124251": {
+    "answer": {
+      "company_mentioned": "Altria",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何關於Altria的債務違約、CDS利差擴大或其他信用風險事件的具體訊息。"
+    }
+  },
+  "a574964c93d4ae80bfae2d77df55d29ab8f698be331e391d37625aee229a624a": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅為產品介紹。"
+    }
+  },
+  "960460a2b39f41f54d4caa35387b4d62bfc66fa351ddb8295cd2ea325f8f8414": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進行了任何債務違約或相關信用事件。"
+    }
+  },
+  "b00471c2676bb6a214b7c7c927bfbf8dd7dc460fdd0e23d452c14477132afaaa": {
+    "answer": {
+      "company_mentioned": "Fortinet",
+      "confirmed_default": false,
+      "event_codes": [
+        "PATENT_LITIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Fortinet Reaches Settlement During ASU Tech Firm Patent Trial",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Fortinet 與 ASU Tech 之專利訴訟已達成和解，事件已解決。"
+    }
+  },
+  "0acc6df109647bfac9f22a0151c527f47fafcd48da8f5e9bb9f7f28b807760d9": {
+    "answer": {
+      "company_mentioned": "Automatic Data Processing",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅涉及訴訟防禦。"
+    }
+  },
+  "a75456597f1704b89461d5ca803bf144e37c611cdb201f39a99df5ae2fd7b6e2": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅報導CEO對因技術停機而增加的購買行為。"
+    }
+  },
+  "acc6f44571a2c136bcd393b252f84443de45426125cd2bb3343dcb18911d0542": {
+    "answer": {
+      "company_mentioned": "Wells Fargo",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提供任何關於公司信用風險或違約的具體訊息，無法判斷是否存在信用事件。"
+    }
+  },
+  "ce2781070c814f4beac3780025d3b3a846c3f32b875c43c5589baae76e06aedc": {
+    "answer": {
+      "company_mentioned": "Diamondback Energy",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Diamondback Energy 股價今日下跌 5.5%，主要因油價下跌影響能源股表現。"
+    }
+  },
+  "a30556fe2e05cca7b9f2ef2ff960f21b671c73969975842606343d63fd13dc38": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Targa Resources",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Targa Resources 相關的信用風險事件。"
+    }
+  },
+  "3b8ce065d5e76234af777b5d9e6e6cf6ca4549deefbc5f88e4c4badca004c065": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提供任何關於公司違約、信用風險升高或其他財務風險事件的具體訊息，僅提及持股變動。"
+    }
+  },
+  "3aa67876f81e2a860f41f497fc77ab60b636c3d28c1731740dd0ef06235d2439": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "ExxonMobil",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示有任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "68a9f962967b1878f546ba71eda7b961cbd1a17975f903f3baea37cdb1dcaca3": {
+    "answer": {
+      "company_mentioned": "Occidental Petroleum",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Occidental Petroleum 股價因油價回落及國際能源署預測 2026 年需求下降而下跌 5%。"
+    }
   }
 }
