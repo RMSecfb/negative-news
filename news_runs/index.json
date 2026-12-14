@@ -1,6 +1,41 @@
 {
   "runs": [
     {
+      "id": "daily-2026-12-14",
+      "type": "schedule",
+      "status": "success",
+      "start": "2026-12-13T08:20:00+08:00",
+      "end": "2026-12-14T08:20:00+08:00",
+      "market": "US",
+      "methods": "方法一|方法二",
+      "ai": true,
+      "started_at": "2026-12-14T08:24:36.659069+08:00",
+      "finished_at": "2026-12-14T09:03:13.379789+08:00",
+      "llm_calls": 100,
+      "cache_reused": 1,
+      "prefiltered": 342,
+      "pending": 1250,
+      "review": 107,
+      "major": 13,
+      "selected_company_count": 503,
+      "collected": 1698,
+      "rows": 1689,
+      "errors": [
+        "Google News 批次 AON, APA, APO, AAPL, AMAT：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22AON%22+OR+%22Aon+plc%22+OR+%22APA%22+OR+%22APA+Corporation%22+OR+%22APO%22+OR+%22Apollo+Global+Management%22+OR+%22AAPL%22+OR+%22Apple+Inc.%22+OR+%22AMAT%22+OR+%22Applied+Materials%22%29+after%3A2026-12-13+before%3A2026-12-15&hl=en-US&gl=US&ceid=US%3Aen",
+        "Google News 批次 ANET, AJG, AIZ, T, ATO：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22ANET%22+OR+%22Arista+Networks%22+OR+%22AJG%22+OR+%22Arthur+J.+Gallagher+%26+Co.%22+OR+%22AIZ%22+OR+%22Assurant%22+OR+%22T%22+OR+%22AT%26T%22+OR+%22ATO%22+OR+%22Atmos+Energy%22%29+after%3A2026-12-13+before%3A2026-12-15&hl=en-US&gl=US&ceid=US%3Aen",
+        "Google News 批次 FDS, FICO, FAST, FRT, FDX：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22FDS%22+OR+%22FactSet%22+OR+%22FICO%22+OR+%22Fair+Isaac%22+OR+%22FAST%22+OR+%22Fastenal%22+OR+%22FRT%22+OR+%22Federal+Realty+Investment+Trust%22+OR+%22FDX%22+OR+%22FedEx%22%29+after%3A2026-12-13+before%3A2026-12-15&hl=en-US&gl=US&ceid=US%3Aen"
+      ],
+      "stages": [
+        "方法一 62 筆",
+        "方法二 1637 筆；公司 503 家（非輪替）",
+        "市場事件搜尋 0 筆",
+        "FinBERT 完成 1698 筆"
+      ],
+      "quota_reserved": 100,
+      "新增": 1689,
+      "重複合併": 9
+    },
+    {
       "id": "daily-2026-12-13",
       "type": "schedule",
       "status": "success",
