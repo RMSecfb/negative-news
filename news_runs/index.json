@@ -1,6 +1,39 @@
 {
   "runs": [
     {
+      "id": "daily-2026-12-15",
+      "type": "schedule",
+      "status": "success",
+      "start": "2026-12-14T08:20:00+08:00",
+      "end": "2026-12-15T08:20:00+08:00",
+      "market": "US",
+      "methods": "方法一|方法二",
+      "ai": true,
+      "started_at": "2026-12-15T08:24:23.468698+08:00",
+      "finished_at": "2026-12-15T09:04:33.726360+08:00",
+      "llm_calls": 100,
+      "cache_reused": 0,
+      "prefiltered": 1087,
+      "pending": 2521,
+      "review": 125,
+      "major": 12,
+      "selected_company_count": 503,
+      "collected": 3724,
+      "rows": 3707,
+      "errors": [
+        "Google News 批次 CI, CINF, CTAS, CSCO, C：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22CI%22+OR+%22Cigna%22+OR+%22CINF%22+OR+%22Cincinnati+Financial%22+OR+%22CTAS%22+OR+%22Cintas%22+OR+%22CSCO%22+OR+%22Cisco%22+OR+%22C%22+OR+%22Citigroup%22%29+after%3A2026-12-14+before%3A2026-12-16&hl=en-US&gl=US&ceid=US%3Aen"
+      ],
+      "stages": [
+        "方法一 263 筆",
+        "方法二 3461 筆；公司 503 家（非輪替）",
+        "市場事件搜尋 3 筆",
+        "FinBERT 完成 3724 筆"
+      ],
+      "quota_reserved": 100,
+      "新增": 3707,
+      "重複合併": 17
+    },
+    {
       "id": "daily-2026-12-14",
       "type": "schedule",
       "status": "success",
