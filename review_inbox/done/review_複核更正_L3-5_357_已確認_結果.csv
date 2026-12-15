@@ -1,0 +1,358 @@
+﻿序號,news_id,日期,公司,標題,最終決定,結果,原因
+1,0bc95bf19d86e11cfffc7c11,2026-10-22,產業主題,AI Infrastructure Debt Meets Rising Yields: Tech Stocks Face a Stress Test,排除,已套用,更改：Event_Code、事件中文、Level、Action
+2,2637ecf884cb9912c28c39fa,2026-10-23,產業主題,債市破裂，CDS飆升，美股AI的第一張骨牌要倒了？,排除,已套用,更改：Event_Code、事件中文、Level、Action
+3,95418575eb10b4e4810162b0,2026-10-23,產業主題,AI 狂潮背後的債務炸彈：從 CoreWeave 到法國國債，資本市場正對人工智慧說「慢一點」,排除,已套用,更改：Event_Code、事件中文、Level、Action
+4,4034135a94db84aaf37a2dc9,2026-10-23,產業主題,債市破裂，CDS飆升，美股AI的第一張骨牌要倒了？,排除,已套用,更改：Event_Code、事件中文、Level、Action
+5,0eee90764995d4eb760fa603,2026-10-24,產業主題,AI基建風暴升溫！新雲端業者全線重挫、信用風險攀升、Solidigm撤回IPO,排除,已套用,更改：Event_Code、事件中文、Level、Action
+6,3d0325e48ee1507388a06ac5,2026-10-24,產業主題,AI雲端狂飆變債務炸彈？Neocloud泡沫疑雲蔓延到美股巨頭 NVDA、MSFT,排除,已套用,更改：Event_Code、事件中文、Level、Action
+7,f0439044956439114622d9eb,2026-10-24,產業主題,財經視野│債市破裂，CDS飆升 美股AI的第一張骨牌要倒了？,排除,已套用,更改：Event_Code、事件中文、Level、Action
+8,2f9132328e1a6e29bfc911ef,2026-10-24,產業主題,標普為AI債務危機「火上澆油」？示警美國資料中心信用降評風險,排除,已套用,更改：Event_Code、事件中文、Level、Action
+9,c536d576c3f1114cdd145515,2026-10-24,產業主題,Nvidia’s Jensen Huang wants lenders to finance Nvidia chips as neocloud bonds hi,排除,已套用,更改：Event_Code、事件中文、Level、Action
+10,f0439044956439114622d9eb,2026-10-26,產業主題,財經視野│債市破裂，CDS飆升 美股AI的第一張骨牌要倒了？,排除,已套用,更改：Event_Code、事件中文、Level、Action
+11,a9889d8cfdd8190c2c04b77a,2026-10-27,IBM,Major tech layoffs in history: 10 cases from IBM to Meta,排除,已套用,更改：Event_Code、事件中文、Level、Action
+12,15c2d5d8977b754d1f7991ae,2026-10-27,Amazon,"After workforce reductions last year, Amazon is hiring 300K workers for the holi",排除,已套用,更改：Event_Code、事件中文、Level、Action
+13,1ab8a99d450754ad98a2c2ac,2026-10-27,Kroger,Allulose in ‘Zero Sugar’ syrup sparks Kroger class action lawsuit,排除,已套用,更改：Event_Code、事件中文、Level、Action
+14,6df6c268690815754fb1fef2,2026-10-27,產業主題,Morgan Stanley Expects Data-Center ABS Spreads to Widen Further,排除,已套用,更改：Event_Code、事件中文、Level、Action
+15,b77f05c563e4964f20a860a3,2026-10-27,Electronic Arts,"Tech layoffs 2026: Tracking the job losses across Microsoft, Netflix, Electronic",排除,已套用,更改：Event_Code、事件中文、Level、Action
+16,96cbe52dc0e7ad15ab3e5320,2026-10-27,Microsoft,"Tech layoffs 2026: Tracking the job losses across Microsoft, Netflix, Electronic",排除,已套用,更改：Event_Code、事件中文、Level、Action
+17,95b68856d314c5562df7a92f,2026-10-27,Microsoft,Hackers bury inboxes in spam then show up on Microsoft Teams posing as IT suppor,排除,已套用,更改：Event_Code、事件中文、Level、Action
+18,c16710380a26dd57dfd50fa1,2026-10-27,Regency Centers,REG - Glenstone REIT PLC Alternative Inc REIT - Statement re. Intended Squeeze-O,排除,已套用,更改：Event_Code、事件中文、Level、Action
+19,0a9ce97ca7000990cedff7ad,2026-10-28,PNC Financial Services,PNC Infratech Q2 Profit Plunges 47% Despite 17% Revenue Growth,排除,已套用,更改：Event_Code、事件中文、Level、Action
+20,4385286d97c528fb9110b1cd,2026-10-28,Stryker Corporation,What Would A Short Seller Say About Stryker?,排除,已套用,更改：Event_Code、事件中文、Level、Action
+21,08602e4b9d8b1ec0c291b28f,2026-10-29,Microsoft,CoreWeave and other neocloud stocks drop after Microsoft capex comes in below ex,排除,已套用,更改：Event_Code、事件中文、Level、Action
+22,4a41c9cd1020c60a5dcb599a,2026-10-29,Netflix,"Tech layoffs 2026: Tracking the job losses across Microsoft, Netflix, Electronic",排除,已套用,更改：Event_Code、事件中文、Level、Action
+23,b77f05c563e4964f20a860a3,2026-10-29,Electronic Arts,"Tech layoffs 2026: Tracking the job losses across Microsoft, Netflix, Electronic",排除,已套用,更改：Event_Code、事件中文、Level、Action
+24,96cbe52dc0e7ad15ab3e5320,2026-10-29,Microsoft,"Tech layoffs 2026: Tracking the job losses across Microsoft, Netflix, Electronic",排除,已套用,更改：Event_Code、事件中文、Level、Action
+25,ddf5af021b982e8070e8dbb9,2026-10-29,Coinbase,"Robinhood Shares Drop On Earnings Miss, Coinbase On Deck",排除,已套用,更改：Event_Code、事件中文、Level、Action
+26,6461db666253247d5a4fcccb,2026-10-29,Cooper Companies (The),"Hackers continue to humiliate Sony, Microsoft fired Xbox COO for “violating comp",排除,已套用,更改：Event_Code、事件中文、Level、Action
+27,ea522ee74a61f147f6c50dbb,2026-10-29,Uber,Gurugram Police Arrest Uber Driver For Alleged Misconduct,排除,已套用,更改：Event_Code、事件中文、Level、Action
+28,6403eabcc1c8847065c2f8f6,2026-10-29,Ball Corporation,Parsons Names George Ball Interim CFO Following Matt Ofilos Departure,排除,已套用,更改：Event_Code、事件中文、Level、Action
+29,cb37efbc5ee37b36447282f4,2026-10-30,Walmart,Millions of Bodum USA coffee makers sold at Target and Walmart recalled due to b,排除,已套用,更改：Event_Code、事件中文、Level、Action
+30,8f72e5f2d644a9e92f526d66,2026-10-30,Microsoft,"Watch Google Sales Miss Reignites AI Fears, Microsoft Eyes $25B Debt Offering",排除,已套用,更改：Event_Code、事件中文、Level、Action
+31,1132d3c62017c03ff982a7c7,2026-10-30,Apollo Global Management,Brightspeed 準備最早于 12 月申請破產——《華爾街日報》,排除,已套用,更改：Event_Code、事件中文、Level、Action
+32,3b68e93362aefa13cc8e5127,2026-10-30,Microsoft,"Tech layoffs tracker 2026: All the job losses across Amazon, Microsoft, Netflix,",排除,已套用,更改：Event_Code、事件中文、Level、Action
+33,f0c16d02df5aa3dcbf428484,2026-10-30,Electronic Arts,"Tech layoffs tracker 2026: All the job losses across Amazon, Microsoft, Netflix,",排除,已套用,更改：Event_Code、事件中文、Level、Action
+34,3a061dbd06b2631aef51e98c,2026-10-30,Walmart,Amazon Slides 7% as Earnings Miss and AI Spending Turn Free Cash Flow Negative; ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+35,e28fea85a0a139352f9488bf,2026-10-30,IDEX Corporation,IEX reports insider trading violations by two designated persons,排除,已套用,更改：Event_Code、事件中文、Level、Action
+36,a1b156f0c5f6a52aca08a1b2,2026-10-30,IDEX Corporation,IEX Reports Insider Trading Code Violations,排除,已套用,更改：Event_Code、事件中文、Level、Action
+37,86f04b4b6f8a4128ffbf8266,2026-10-30,McKesson Corporation,"NYSE delisting notice covers McKesson (NYSE: MCK) 1.625% notes due 2026, not its",排除,已套用,更改：Event_Code、事件中文、Level、Action
+38,8790879743aabd9d3bb766f2,2026-10-30,First Solar,Susquehanna cuts First Solar stock price target on lower guidance,排除,已套用,更改：Event_Code、事件中文、Level、Action
+39,355e1acf01b9e2d5b5c68c14,2026-10-31,Lilly (Eli),"S&P 500, Nasdaq End Third Straight Week Lower As Investors Move Away From Tech, ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+40,b3733f2e270c1af329ca58fa,2026-10-31,BlackRock,Who's Next? OneKey CEO Warns Hackers Will Target Blackrock's Bitcoin ETF,排除,已套用,更改：Event_Code、事件中文、Level、Action
+41,2707bc21afd4522afe6a519c,2026-10-31,Intel,Is Intel Stock a Buy After Its Post-Earnings Plunge?,排除,已套用,更改：Event_Code、事件中文、Level、Action
+42,dd2c305e9507ed938c9940bc,2026-10-31,Salesforce,AU Small Finance Bank data leak: Salesforce denies security flaw amid hacker cla,排除,已套用,更改：Event_Code、事件中文、Level、Action
+43,f3787cddc43a7ff1692e4dd7,2026-10-31,McDonald's,Judge allows class action accusing McDonald's o...,排除,已套用,更改：Event_Code、事件中文、Level、Action
+44,2912f5e0129bc730cf2d0703,2026-11-01,Walmart,"Toddler snack sold at Costco, Target, Walmart recalled over potentially deadly h",排除,已套用,更改：Event_Code、事件中文、Level、Action
+45,4699cd7674847457555b38a2,2026-11-01,Amazon,Popular supplement sold at Whole Foods and Amazon recalled over salmonella conce,排除,已套用,更改：Event_Code、事件中文、Level、Action
+46,0591f8b64773695fbfddb5f8,2026-11-01,Amazon,"Supplement sold by Whole Foods, Amazon recalled over possible salmonella contami",排除,已套用,更改：Event_Code、事件中文、Level、Action
+47,43e25f4f6ecaf313ca36e439,2026-11-01,產業主題,The Credit Market's Warning Is Coming Back To Haunt AI Stocks,排除,已套用,更改：Event_Code、事件中文、Level、Action
+48,714ed4928e1eeb97e5de2d66,2026-11-01,產業主題,"Obscure neocloud lenders, not Nvidia, are where the AI bubble could burst first",排除,已套用,更改：Event_Code、事件中文、Level、Action
+49,b32a8f32a12ff30548e1c55a,2026-11-01,,科技股財報不如預期引發美股大跌 本周還面臨哪些變數？,排除,已套用,更改：Event_Code、事件中文、Level、Action
+50,eccba2911ab726bd15b721e4,2026-11-01,Boeing,US Clears Boeing Jet Sales to Belarus as Trump Eases Sanctions on Lukashenko,排除,已套用,更改：Event_Code、事件中文、Level、Action
+51,0598ec86351a07cd25900798,2026-11-02,JPMorgan Chase,Learn Why The Bull Case For JPMorgan Chase Stock Could Change Following Earnings,排除,已套用,更改：Event_Code、事件中文、Level、Action
+52,8514d082a2a5ce278d8392ee,2026-11-02,Walmart,"Millions of popular coffee makers at Walmart, Target recalled after dozens burne",排除,已套用,更改：Event_Code、事件中文、Level、Action
+53,351b9a0f2cefb67f7ce327cb,2026-11-02,Palantir Technologies,Earnings Preview | A High-Stakes Gamble at 121x P/E: Palantir (PLTR.US) Stock Co,排除,已套用,更改：Event_Code、事件中文、Level、Action
+54,20e27c5f7e3fc860fa6bc0de,2026-11-02,Palo Alto Networks,Cyberattacks hit refrigeration systems at European supermarkets (PANW:NASDAQ),排除,已套用,更改：Event_Code、事件中文、Level、Action
+55,c4d3573677b225caba2af08a,2026-11-03,MSCI Inc.,Strategy's (NASDAQ: MSTR) Bitcoin-Per-Share Metric Turns Negative As CFO Exits A,排除,已套用,更改：Event_Code、事件中文、Level、Action
+56,0f760f8eb823ff8d659d0339,2026-11-03,eBay Inc.,"CPI | Amazon Faces Class Action Over Alleged Price Inflation on Walmart, eBay",排除,已套用,更改：Event_Code、事件中文、Level、Action
+57,c9de0c07af7ccd61276dcf0d,2026-11-03,Walmart,"CPI | Amazon Faces Class Action Over Alleged Price Inflation on Walmart, eBay",排除,已套用,更改：Event_Code、事件中文、Level、Action
+58,81a53ff26e6ed5a84f86df88,2026-11-03,Walmart,North Olmsted Walmart employee indicted on child pornography charges,排除,已套用,更改：Event_Code、事件中文、Level、Action
+59,dc9d89ac9e001acc6d34e5c9,2026-11-03,FedEx,"Man indicted in fatal Lexington FedEx truck attack, stabbing",排除,已套用,更改：Event_Code、事件中文、Level、Action
+60,9392df784f6f2db2ab4bb398,2026-11-03,McDonald's,Judge lets McRib class-action suit proceed against McDonald's,排除,已套用,更改：Event_Code、事件中文、Level、Action
+61,0d68d5a2981e3404a7219063,2026-11-03,Cooper Companies (The),"Former Xbox COO Denies Misconduct Claims After Abrupt Departure, Says ""Silence S",排除,已套用,更改：Event_Code、事件中文、Level、Action
+62,fe365ed56d09a314f6f1a9f3,2026-11-03,McDonald's,Judge allows class action McRib lawsuit against McDonald's to proceed - ABC News,排除,已套用,更改：Event_Code、事件中文、Level、Action
+63,659f445e4b2e0d04957a67ff,2026-11-03,eBay Inc.,"Walmart, eBay customers secure US class certification in Amazon antitrust suit",排除,已套用,更改：Event_Code、事件中文、Level、Action
+64,a703f6e27bfacc5db68d1fe8,2026-11-03,Walmart,"Walmart, eBay customers secure US class certification in Amazon antitrust suit",排除,已套用,更改：Event_Code、事件中文、Level、Action
+65,f098b4f44eb261c2d1e7bcad,2026-11-03,產業主題,與人工智能相關的債務狂潮可能給歐洲債券市場帶來壓力,排除,已套用,更改：Event_Code、事件中文、Level、Action
+66,0e8716fcb93ed47d0bc30556,2026-11-03,Microsoft,"Tech layoffs 2026: Tracking all the job losses across Amazon, Microsoft, Netflix",排除,已套用,更改：Event_Code、事件中文、Level、Action
+67,de6566aee0cdf23f7bcaccc8,2026-11-03,Howmet Aerospace,What Would A Short Seller Say About Howmet Aerospace?,排除,已套用,更改：Event_Code、事件中文、Level、Action
+68,590e38a647a756ca3314351c,2026-11-03,PayPal,"""Layoffs"" Become Key Theme of Earnings Season! From PayPal to Volvo, Wall Street",排除,已套用,更改：Event_Code、事件中文、Level、Action
+69,a11b510a16dcfc7580f9c9e7,2026-11-04,Microsoft,Lowell Township recall petitions over Microsoft data center push head to ballot,排除,已套用,更改：Event_Code、事件中文、Level、Action
+70,f29d99c02b5f957db48326e1,2026-11-04,McDonald's,Judge allows class action McRib lawsuit against McDonald's to proceed,排除,已套用,更改：Event_Code、事件中文、Level、Action
+71,13837e7a7f46f90577d11866,2026-11-04,Mosaic Company (The),"Japan data breaches widen: MUJI operator Ryohin Keikaku, Bic Camera, MOS Burger ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+72,231110cb332bdae96d30b403,2026-11-05,Microsoft,"Tech layoffs tracker 2026: All the job losses across Canva, Squarespace, Amazon,",排除,已套用,更改：Event_Code、事件中文、Level、Action
+73,2fb305899dd114f8669f8e00,2026-11-05,J.M. Smucker Company (The),SJM earnings tumble amid casino revenue fall,排除,已套用,更改：Event_Code、事件中文、Level、Action
+74,8e1b34fa0ee1b3d74d6ed879,2026-11-05,EQT Corporation,Qiagen stock posts Q3 growth as EQT deal suspends outlook,排除,已套用,更改：Event_Code、事件中文、Level、Action
+75,68e3ddd6c711612207f921cb,2026-11-06,產業主題,"Microsoft Sours on Neoclouds Amid Data Center Delays, Costs",排除,已套用,更改：Event_Code、事件中文、Level、Action
+76,67d99510e74ee8ad35fa564a,2026-11-06,Chipotle Mexican Grill,Northpointe Bank announces 338 layoffs following agreement with CMG to sell mort,排除,已套用,更改：Event_Code、事件中文、Level、Action
+77,9d11d8b57d75be1cfdb80b2d,2026-11-06,EQT Corporation,Qiagen stock: Q3 margin rises as EQT deal suspends outlook,排除,已套用,更改：Event_Code、事件中文、Level、Action
+78,4f903ee91e5be8b0128e4289,2026-11-06,產業主題,"Microsoft tightens oversight of neocloud data center projects, Bloomberg News re",排除,已套用,更改：Event_Code、事件中文、Level、Action
+79,1a85754f433c4d8262d95e12,2026-11-06,產業主題,微軟對押注“新雲”漸生悔意 加強審查部分數據中心項目,排除,已套用,更改：Event_Code、事件中文、Level、Action
+80,c6337406e32489610f17b30c,2026-11-06,AutoZone,"Man, woman indicted on murder charges in Cleveland, Ohio AutoZone shooting to fa",排除,已套用,更改：Event_Code、事件中文、Level、Action
+81,9351a80a430876757b2c414c,2026-11-06,Qualcomm,Russian-Linked Hackers Used Chrome And Qualcomm Flaws To Target Android Phones: ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+82,0af7b6e9d265c5d820aaec7f,2026-11-06,CVS Health,The Weekly Closeout: What’s next for CVS retail and Canada Goose net loss widens,排除,已套用,更改：Event_Code、事件中文、Level、Action
+83,72a9f5d6ddfa9d9237467499,2026-11-06,AutoZone,"$2M bond set for man, woman indicted on murder charges in Cleveland AutoZone sho",排除,已套用,更改：Event_Code、事件中文、Level、Action
+84,9b0854a648d4a958f7fdff58,2026-11-07,"Block, Inc.","Tech layoffs November update: Job cuts hit workers at Amazon, Angi, Block, Canva",排除,已套用,更改：Event_Code、事件中文、Level、Action
+85,875eebc4f54acc3917380dd2,2026-11-07,Amazon,"Tech layoffs November update: Job cuts hit workers at Amazon, Angi, Block, Canva",排除,已套用,更改：Event_Code、事件中文、Level、Action
+86,52d8f6810f57c786b6aa9b41,2026-11-07,Comcast,Charter Shares Fall 5% as Internet Subscriber Losses Widen; Comcast Tie-Up in Fo,排除,已套用,更改：Event_Code、事件中文、Level、Action
+87,ca357a99b94430d06e088975,2026-11-07,Elevance Health,The Perfect Child Sued by Elevance Health over $800M in Fraudulent Billing,排除,已套用,更改：Event_Code、事件中文、Level、Action
+88,2765494526b5df09a3077f62,2026-11-07,Everest Group,"DEADLINE ALERT for UP Fintech Holding Limited (TIGR), Tenax Therapeutics, Inc. (",排除,已套用,更改：Event_Code、事件中文、Level、Action
+89,2d91204958f68941b51c1f0f,2026-11-07,Moderna,"GSK, Moderna settle patent dispute over Moderna COVID, RSV shots",排除,已套用,更改：Event_Code、事件中文、Level、Action
+90,35393533e9c876a8fe69c46f,2026-11-07,產業主題,"Microsoft in process of consolidating neocloud relationships, sources say",排除,已套用,更改：Event_Code、事件中文、Level、Action
+91,c7d020de7cf97d12539f43e9,2026-11-07,產業主題,Microsoft plans to use fewer neoclouds as AI buildout shows signs of strain,排除,已套用,更改：Event_Code、事件中文、Level、Action
+92,f10bc444b6db5d5b7d612480,2026-11-07,EQT Corporation,Qiagen stock: Q3 margin improves as EQT deal suspends outlook,排除,已套用,更改：Event_Code、事件中文、Level、Action
+93,88308888bb677273538be4ee,2026-11-07,BlackRock,BYD Denies Driver-Assist Retreat While BlackRock Trims Stake and Profit Trails F,排除,已套用,更改：Event_Code、事件中文、Level、Action
+94,0394f5d3f1a590303dfbdaaf,2026-11-07,Comcast,"Fox Now Owns Roku & Changes Roku’s CEO, Comcast Massive Layoffs, & More – Your T",排除,已套用,更改：Event_Code、事件中文、Level、Action
+95,9fbf8ff3346f7defd8a5fdf7,2026-11-07,Moderna,"GSK, Moderna Settle Global Patent Dispute Over COVID-19, RSV Vaccines",排除,已套用,更改：Event_Code、事件中文、Level、Action
+96,2de500de8cf065a7e1d42dda,2026-11-08,Microsoft,"Tech layoffs 2026: Tracking the job losses across Canva, Squarespace, Amazon, Mi",排除,已套用,更改：Event_Code、事件中文、Level、Action
+97,cc28e77ef89f3e1d3de553cc,2026-11-08,Amazon,"Tech layoffs 2026: Tracking the job losses across Canva, Squarespace, Amazon, Mi",排除,已套用,更改：Event_Code、事件中文、Level、Action
+98,8158846aecaea4a240974e5a,2026-11-08,產業主題,"Microsoft is renting less AI capacity, and the neoclouds that built on its contr",排除,已套用,更改：Event_Code、事件中文、Level、Action
+99,0d8ffaf587ca47052c556556,2026-11-08,Kroger,"Vehicle crashes into local Kroger, under investigation",排除,已套用,更改：Event_Code、事件中文、Level、Action
+100,8ee7a4947c0130bbd7fd216d,2026-11-08,Coinbase,Coinbase Stock Analysis as Morgan Stanley Slashes Forecast,排除,已套用,更改：Event_Code、事件中文、Level、Action
+101,06f73d5198cd4b5b4bdecc98,2026-11-08,產業主題,"Following a sharp decline in U.S. tech stocks, Goldman Sachs states that pressur",排除,已套用,更改：Event_Code、事件中文、Level、Action
+102,ffe11f084a76616576be9755,2026-11-10,McDonald's,US Consumers File Class-Action Lawsuit Against McDonald's Over 'Sugar-Free' Latt,排除,已套用,更改：Event_Code、事件中文、Level、Action
+103,88aff8de47e0f8e24bc53dd3,2026-11-10,IBM,"​Hackers Target Flaws in OpenSSH, GPUStack, FreeSWITCH, and IBM Aspera Faspex",排除,已套用,更改：Event_Code、事件中文、Level、Action
+104,ce452ff5b5ef5941c20cb908,2026-11-11,CMS Energy,Elevance sues over $516M star ratings gap it blames on CMS favoritism,排除,已套用,更改：Event_Code、事件中文、Level、Action
+105,48886c26bbc60cd304b0a6ee,2026-11-11,Microsoft,3 Lowell Township residents enter recall election over Microsoft controversy,排除,已套用,更改：Event_Code、事件中文、Level、Action
+106,dfc8453682bdd19fe0058e08,2026-11-11,TKO Group Holdings,TKO employees reportedly frustrated over safety issues with UFC and WWE events i,排除,已套用,更改：Event_Code、事件中文、Level、Action
+107,0e9446f85bbad9df181aaf02,2026-11-11,Qualcomm,"5 Biggest Layoffs of 2026: From Volkswagen, UPS, Oracle, Amazon, Intel to Qualco",排除,已套用,更改：Event_Code、事件中文、Level、Action
+108,ee176dae1b1fa4b0530c0561,2026-11-11,United Parcel Service,"5 Biggest Layoffs of 2026: From Volkswagen, UPS, Oracle, Amazon, Intel to Qualco",排除,已套用,更改：Event_Code、事件中文、Level、Action
+109,faaa8cadd537b72888b9fa73,2026-11-11,Texas Instruments,Texas Instruments Stock and 2 Logistics Plays in the Export Control Spotlight,排除,已套用,更改：Event_Code、事件中文、Level、Action
+110,11c628ba37c204b692c9f608,2026-11-12,Intel,Intel Shares Down as Major Shareholder Nvidia Plans to Oust CEO -- Market Talk,排除,已套用,更改：Event_Code、事件中文、Level、Action
+111,ab3e533ba84f42089d714e58,2026-11-12,Moderna,GSK and Moderna settle cross-border patent dispute over vaccine tech,排除,已套用,更改：Event_Code、事件中文、Level、Action
+112,92c4943594ba5f0cc6d89931,2026-11-12,DuPont,"Nations Championship: England recall Ford, Dupont at 10",排除,已套用,更改：Event_Code、事件中文、Level、Action
+113,0e9446f85bbad9df181aaf02,2026-11-12,Qualcomm,"5 Biggest Layoffs of 2026: From Volkswagen, Oracle, Amazon, Intel to Qualcomm, H",排除,已套用,更改：Event_Code、事件中文、Level、Action
+114,e25ba1b919cb7e304c5e3367,2026-11-12,Sandisk,SanDisk shares drop after Nvidia CEO exits,排除,已套用,更改：Event_Code、事件中文、Level、Action
+115,7aab4a371fc13568fe848c87,2026-11-12,Broadcom,"AMD, Broadcom shares rally as Nvidia CEO Huang resigns",排除,已套用,更改：Event_Code、事件中文、Level、Action
+116,345f46acd9a8eedef31c845e,2026-11-12,Analog Devices,"ADI Global Distribution misses guidance, cuts outlook",排除,已套用,更改：Event_Code、事件中文、Level、Action
+117,c72087f209e3e922bce49a8a,2026-11-12,CMS Energy,EXCLUSIVE: Rep. David Willis Discusses CMS Breakup and Recall School Board Elect,排除,已套用,更改：Event_Code、事件中文、Level、Action
+118,c9ecb10b9bff6da55c840d4e,2026-11-12,Goldman Sachs,Goldman Sachs maintains Nvidia stock rating after CEO resignation,排除,已套用,更改：Event_Code、事件中文、Level、Action
+119,af38730347e15bc01f998902,2026-11-13,TJX Companies,"Nvidia CEO Exit Sparks Market Drama Amid Unusual Options Activity in OPEN, TJX, ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+120,c0957821ef391e242c088e0d,2026-11-13,Intel,Intel Stocks Fall 3.49% as NVIDIA CEO Exit Clouds a $13 Billion Partnership Stak,排除,已套用,更改：Event_Code、事件中文、Level、Action
+121,ef3b0003aa65ffacccc2b8ab,2026-11-13,CME Group,CME : Nvidia CEO resigns as stocks pull back.,排除,已套用,更改：Event_Code、事件中文、Level、Action
+122,08c052b4b60a45c2434866b5,2026-11-13,Broadcom,"AMD, Broadcom stocks jump as Nvidia CEO Jensen Huang resigns",排除,已套用,更改：Event_Code、事件中文、Level、Action
+123,17ed95beae7399c01a324f43,2026-11-13,Advanced Micro Devices,"AMD, Broadcom stocks jump as Nvidia CEO Jensen Huang resigns",排除,已套用,更改：Event_Code、事件中文、Level、Action
+124,2258a34a8c730be3cfb39a6d,2026-11-13,Starbucks,"DC shooting witness recalls 3-hour Starbucks lockdown, shaken bystander",排除,已套用,更改：Event_Code、事件中文、Level、Action
+125,95bc4c4ddd6168526932f2c0,2026-11-13,Invesco,Invesco QQQ Trust ETF Resists Pressure as Nvidia CEO Resigns — Here’s Why,排除,已套用,更改：Event_Code、事件中文、Level、Action
+126,713adf1717db9413f85b2b03,2026-11-13,Everest Group,"DEADLINE ALERT for UP Fintech Holding Limited (TIGR), Tenax Therapeutics, Inc. (",排除,已套用,更改：Event_Code、事件中文、Level、Action
+127,0547a550a37530f42615c3b5,2026-11-13,Intel,Nvidia CEO Resignation: My Notes From Intel’s 2018 Episode (NASDAQ:NVDA),排除,已套用,更改：Event_Code、事件中文、Level、Action
+128,7bd9f7d36639d759fc604bed,2026-11-13,Broadcom,"AMD Soars 6%, Broadcom Up 6% as Nvidia CEO Jensen Huang Exits",排除,已套用,更改：Event_Code、事件中文、Level、Action
+129,4a9ea563e19b24bc5924f26d,2026-11-13,Applied Materials,"Stock Market Today: Dow Jones, S&P 500 Futures Rise, Nvidia CEO Exit Remains in ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+130,c8279a93c9c74797357a59ea,2026-11-14,Nvidia,"S&P 500, Nasdaq end lower as Nvidia uncertainty weighs on tech shares",排除,已套用,更改：Event_Code、事件中文、Level、Action
+131,3c296ef6cd5fadc65580eef4,2026-11-14,Nvidia,"S&P 500, Dow, Nasdaq End Lower Amid Nvidia Turmoil, But Record Best Week Since A",排除,已套用,更改：Event_Code、事件中文、Level、Action
+132,eb096839c79d43b4e81b9967,2026-11-14,Amazon,Amazon to pay Kline Twp. $15.5 million in data center agreement,排除,已套用,更改：Event_Code、事件中文、Level、Action
+133,59b1c25e4ec8da2e8d3e1161,2026-11-14,ExxonMobil,One-of-a-kind equipment brings ExxonMobil’s Baytown Refinery transformation clos,排除,已套用,更改：Event_Code、事件中文、Level、Action
+134,1d4acd83e294d96101fcfb46,2026-11-14,FedEx,"Two Brooklyn Men Accused of FedEx Package Fraud Scheme, Arrested in Essex County",排除,已套用,更改：Event_Code、事件中文、Level、Action
+135,6d58eeb05d4b0e6c0207ccb6,2026-11-15,Simon Property Group,Attacks Rajiv Gandhi Survived: Sonia Gandhi Recalls Life Under SPG Shield,排除,已套用,更改：Event_Code、事件中文、Level、Action
+136,155e65f0846db84deff1e6a1,2026-11-16,Waste Management,"Despite reminders, govt depts fail to pay waste management penalty in Rewari",排除,已套用,更改：Event_Code、事件中文、Level、Action
+137,5cc38a3a28aaef8dd3917bf0,2026-11-16,U.S. Bancorp,"Hacker gets Doom running on a USB flash drive's built-in LCD, played by copying ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+138,52f4e55dcdb615525ebebe1f,2026-11-17,Marvell Technology,Marvell Technology stock falls 6% as chip selloff deepens after Nvidia CEO exit,排除,已套用,更改：Event_Code、事件中文、Level、Action
+139,23a912ac0daa673b9e198054,2026-11-17,Intel,"Jensen's possible return to Nvidia, Intel's steps and missteps",排除,已套用,更改：Event_Code、事件中文、Level、Action
+140,87249c67ecc572982dba2b9f,2026-11-17,Starbucks,Starbucks Korea’s losses widen as Tank Day campaign backlash lingers,排除,已套用,更改：Event_Code、事件中文、Level、Action
+141,ae4ac3f1cd49fca26beaf77e,2026-11-17,Viatris,Pacira BioSciences completes merger with Viatris and announces Nasdaq delisting,排除,已套用,更改：Event_Code、事件中文、Level、Action
+142,e50a2fd72bd36973dadc9335,2026-11-17,Boeing,What Would A Short Seller Say About Boeing?,排除,已套用,更改：Event_Code、事件中文、Level、Action
+143,6e7cb59adf66652c9d72928c,2026-11-18,Analog Devices,ADI Global Cuts Outlook as Residential Demand Weakens,排除,已套用,更改：Event_Code、事件中文、Level、Action
+144,fe9e9d97e3309b044c83b17b,2026-11-18,Hewlett Packard Enterprise,"Super Micro Falls 4%, Dell and Hewlett Packard Enterprise Slide 2%: Do New U.S. ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+145,63c08876b9c61c7b5755f7d2,2026-11-18,Uber,Uber Driver Indicted for Allegedly Molesting 14-Year-Old Boy,排除,已套用,更改：Event_Code、事件中文、Level、Action
+146,f653441d94defe05b2c53c5f,2026-11-18,Uber,GTA 6 hacker Arion Kurtaj pleads guilty to the Rockstar breach and hacks of Uber,排除,已套用,更改：Event_Code、事件中文、Level、Action
+147,4682434e056d94ed192b7e7c,2026-11-18,Waters Corporation,黃仁勳聽證會前夕添變數！Muddy Waters放空輝達、追問前高層與美超微晶片分配疑雲,排除,已套用,更改：Event_Code、事件中文、Level、Action
+148,ecb570893ed44ebdd7e613c1,2026-11-18,Microsoft,"Why Are So Many Outages Happening? U.S. Official Denies Cyberattacks As NSA, App",排除,已套用,更改：Event_Code、事件中文、Level、Action
+149,89161fb3c9679175b77a024a,2026-11-19,Salesforce,"Daily Digest: Wells Fargo lures exec from JPMorganChase, Salesforce eyes more la",排除,已套用,更改：Event_Code、事件中文、Level、Action
+150,56eb808bbc37bbb6d94a7246,2026-11-19,Supermicro,"Muddy Waters Shorts Nvidia, Presses Questions on Former Executive and Supermicro",排除,已套用,更改：Event_Code、事件中文、Level、Action
+151,ace10fd984d7a22cd6941788,2026-11-19,Ball Corporation,"Man Indicted for Destroying $60M U.S. Military Plane With Ax, Ball Bearings",排除,已套用,更改：Event_Code、事件中文、Level、Action
+152,2d433e1031404ee41351202b,2026-11-19,Comcast,"Skydance, Comcast Will Wind Down SkyShowtime in 2027, CEO Monty Sarhan to Exit",排除,已套用,更改：Event_Code、事件中文、Level、Action
+153,aaa19a47e967cfda0d6890d7,2026-11-19,American Tower,Dish to Settle With American Tower for $525 Million,排除,已套用,更改：Event_Code、事件中文、Level、Action
+154,e949d7502ebce67a504bbb0c,2026-11-19,Supermicro,Nvidia's China troubles deepen? Muddy Waters flags ex- No 3 Jay Puri's alleged S,排除,已套用,更改：Event_Code、事件中文、Level、Action
+155,a5f2b1952f2c3587a7c0e3f6,2026-11-20,Meta Platforms,"S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+156,40af10573c4edb5f33b5b133,2026-11-20,Apple Inc.,"S&P 500, Nasdaq, Dow End Lower As Anthropic Trading Debut Fails To Provide Adequ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+157,deeed2eaa2b90ce2d31fab0d,2026-11-20,Amazon,"CAFC Affirms Dismissals of Patent Infringement Lawsuits Against Apple, Amazon We",排除,已套用,更改：Event_Code、事件中文、Level、Action
+158,e9421089ed254456d1c247b0,2026-11-20,Netflix,"CAFC Affirms Dismissals of Patent Infringement Lawsuits Against Apple, Amazon We",排除,已套用,更改：Event_Code、事件中文、Level、Action
+159,276986dc087a788dc73a38f0,2026-11-20,Broadcom,Suspected Chinese hackers exploited a VMware vCenter flaw as a zero-day for over,排除,已套用,更改：Event_Code、事件中文、Level、Action
+160,171f2cbb35fd678ee5003258,2026-11-20,Everest Group,"DEADLINE ALERT for UP Fintech Holding Limited (TIGR), Tenax Therapeutics, Inc. (",排除,已套用,更改：Event_Code、事件中文、Level、Action
+161,bfd33154fb390ceabf61ef1b,2026-11-20,Marvell Technology,Marvell Technology (MRVL) Settles AI Networking Patent Dispute And Clears A Key ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+162,bc20f71b3896e5b2a9ab13b0,2026-11-21,Amazon,Popular baby bouncers sold on Amazon recalled after reports of them collapsing,排除,已套用,更改：Event_Code、事件中文、Level、Action
+163,c710548b44ed1394ba30b461,2026-11-21,Amazon,Two pre-workout powders sold on Amazon recalled nationwide over undeclared milk ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+164,5b1123a32cc3e13864bb8b57,2026-11-21,Regency Centers,REG - Distil PLC - Intends to Appoint Admin'rs to Subsid; CEO resigns,排除,已套用,更改：Event_Code、事件中文、Level、Action
+165,5efb6e7635ebba975437a0f2,2026-11-21,Citigroup,"Key facts: Alibaba Warns of Slower Cloud Growth; Citigroup, Barclays and Baird C",排除,已套用,更改：Event_Code、事件中文、Level、Action
+166,742260385e15571813fc61ca,2026-11-21,Microsoft,Hackers Using Email Bombing Before Posing as IT Support on Microsoft Teams,排除,已套用,更改：Event_Code、事件中文、Level、Action
+167,d352407bc0a23838a2f6f261,2026-11-22,Amazon,"Over 101,000 magnetic robot toys sold on Amazon recalled over ingestion hazard",排除,已套用,更改：Event_Code、事件中文、Level、Action
+168,a2c3658635f1e64fc5cb1f8b,2026-11-22,Hewlett Packard Enterprise,HEWLETT PACKARD ENTERPRISE Q4 2026 Earnings Preview: Recent $HPE Insider Trading,排除,已套用,更改：Event_Code、事件中文、Level、Action
+169,8a90f577fb74008c55ff8c3d,2026-11-22,Jacobs Solutions,"JACOBS SOLUTIONS Q4 2026 Earnings Preview: Recent $J Insider Trading, Hedge Fund",排除,已套用,更改：Event_Code、事件中文、Level、Action
+170,557d09e7bb874774a4ceae3b,2026-11-23,HP Inc.,"HP Q4 2026 Earnings Preview: Recent $HPQ Insider Trading, Hedge Fund Activity, a",排除,已套用,更改：Event_Code、事件中文、Level、Action
+171,1ef49b21be7997a97bb97940,2026-11-23,"Workday, Inc.","WORKDAY Q3 2027 Earnings Preview: Recent $WDAY Insider Trading, Hedge Fund Activ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+172,cfb6c2bde4d036cfa11bc9d2,2026-11-23,Dell Technologies,"DELL TECHNOLOGIES Q3 2027 Earnings Preview: Recent $DELL Insider Trading, Hedge ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+173,14b196e5b1e7492d70d64e45,2026-11-23,Dollar Tree,"DOLLAR TREE Q3 2027 Earnings Preview: Recent $DLTR Insider Trading, Hedge Fund A",排除,已套用,更改：Event_Code、事件中文、Level、Action
+174,256e75a08f8d389fc96b5d89,2026-11-23,Autodesk,"AUTODESK Q3 2027 Earnings Preview: Recent $ADSK Insider Trading, Hedge Fund Acti",排除,已套用,更改：Event_Code、事件中文、Level、Action
+175,3bd3687d336593f37ddd6054,2026-11-23,J.M. Smucker Company (The),"SMUCKER (JM Q2 2027 Earnings Preview: Recent $SJM Insider Trading, Hedge Fund Ac",排除,已套用,更改：Event_Code、事件中文、Level、Action
+176,d36ba779ea0c289b67ae3817,2026-11-23,Medtronic,"MEDTRONIC Q2 2027 Earnings Preview: Recent $MDT Insider Trading, Hedge Fund Acti",排除,已套用,更改：Event_Code、事件中文、Level、Action
+177,019ca907fc636ac4e3c85e63,2026-11-23,Analog Devices,"ANALOG DEVICES Q4 2026 Earnings Preview: Recent $ADI Insider Trading, Hedge Fund",排除,已套用,更改：Event_Code、事件中文、Level、Action
+178,978745ad32884a1babb73e38,2026-11-23,Invesco,What Pulled Nvidia (NASDAQ:NVDA) Down 14.01% and Dragged Invesco QQQ Trust (NASD,排除,已套用,更改：Event_Code、事件中文、Level、Action
+179,8aee370135b85315eb3a790b,2026-11-23,Salesforce,"Optimizely Cyber Attack Hits Hundreds of Organizations, Including CNN, Fox, Sale",排除,已套用,更改：Event_Code、事件中文、Level、Action
+180,e053c144ddaf33b06a0f81a0,2026-11-23,Amazon,Amazon Is Said to Pay $7.5 Billion For AI Startup Decart’s Tech,排除,已套用,更改：Event_Code、事件中文、Level、Action
+181,1059572befb6c17d48f8aae1,2026-11-24,American International Group,AIG Threatens Sanctions Against Police Officers Reporting for Duty in Dirty Unif,排除,已套用,更改：Event_Code、事件中文、Level、Action
+182,e1ec0539d50b3547a95adfee,2026-11-24,Uber,Liverpool Echo News. . A hacker has been jailed after leaking clips from GTA 6 🚨,排除,已套用,更改：Event_Code、事件中文、Level、Action
+183,90127dd14a7c12da50b562b3,2026-11-24,Hasbro,"Hasbro CEO defends Rhode Island exit, vows company isn’t leaving community behin",排除,已套用,更改：Event_Code、事件中文、Level、Action
+184,bb4b2e2aa2818e6239557279,2026-11-24,Regency Centers,REG - Beacon Rise Holdings - Proposed Delisting and Listing on AIM,排除,已套用,更改：Event_Code、事件中文、Level、Action
+185,472659d40a8ca1daedcf876c,2026-11-24,International Paper,International Paper clears EMEA unit spin-off and plans London delisting,排除,已套用,更改：Event_Code、事件中文、Level、Action
+186,b81c6a7a85b82bedc67c494f,2026-11-24,IBM,What Would A Short Seller Say About IBM Stock?,排除,已套用,更改：Event_Code、事件中文、Level、Action
+187,9840071c64a8ffc3749ddca1,2026-11-25,Nvidia,"Nasdaq, S&P 500 close lower, giving up some Nvidia-fueled gains",排除,已套用,更改：Event_Code、事件中文、Level、Action
+188,382f6ac6d538368234ffadd4,2026-11-25,"Tesla, Inc.","S&P 500, Nasdaq End Lower As AI Jitters Resurface With Nvidia’s Governance Issue",排除,已套用,更改：Event_Code、事件中文、Level、Action
+189,41e9219af240d1335f13b3ae,2026-11-25,Everest Group,"DEADLINE ALERT for UP Fintech Holding Limited (TIGR), Tenax Therapeutics, Inc. (",排除,已套用,更改：Event_Code、事件中文、Level、Action
+190,bb98aca30fe6135f5887e4f8,2026-11-25,Ball Corporation,"""I was crying a lot"" - Lonzo Ball recalled watching mom Tina undergo brain surge",排除,已套用,更改：Event_Code、事件中文、Level、Action
+191,1e0bde078040c673ee901bbc,2026-11-25,Amgen,"Amgen Settles ABP 206 Patent Dispute, Sets Oct. 2028 U.S. Launch",排除,已套用,更改：Event_Code、事件中文、Level、Action
+192,0883f09df501ab360ec2fdd4,2026-11-26,Amgen,Ono Pharma Announces Settlement of U.S. Patent Infringement Litigation with Amge,排除,已套用,更改：Event_Code、事件中文、Level、Action
+193,498e1bf0d2019b0089333519,2026-11-26,Netflix,"Daily Digest: Waymo recalls robotaxis, Netflix snags storied Hollywood productio",排除,已套用,更改：Event_Code、事件中文、Level、Action
+194,43656ebae3e1dae5570e0d25,2026-11-26,CrowdStrike,Bridgewater Sees 1-in-3 Odds of a Destabilizing Cyberattack. CrowdStrike’s Workl,排除,已套用,更改：Event_Code、事件中文、Level、Action
+195,496a580cb8b21a826264a2b8,2026-11-26,Coinbase,"Coinbase Wraps Up November by Delisting 12 Crypto Trading Pairs, ADA and XLM Pai",排除,已套用,更改：Event_Code、事件中文、Level、Action
+196,71f12c629018f10af4cc81ea,2026-11-26,Tyson Foods,TSN: Arber Xhekaj’s night ends with roughing double-minor and 10-minute miscondu,排除,已套用,更改：Event_Code、事件中文、Level、Action
+197,7f01c3ce320ada52509cf260,2026-11-27,Walmart,"Two Indicted in Trading Card Pack Switching, Theft Scheme at Walmart Stores",排除,已套用,更改：Event_Code、事件中文、Level、Action
+198,05d2187b381f3082fea950e7,2026-11-27,Goldman Sachs,Goldman Sachs Builds 5.33% Deutz Position as Dutch Defence Contracts and a Short,排除,已套用,更改：Event_Code、事件中文、Level、Action
+199,fbbf711feba1c54194b4cd0c,2026-11-28,Ball Corporation Common Stock,No sanctions and no recrimination: Cricket Australia ball tampering forum to inc,排除,已套用,更改：Event_Code、事件中文、Level、Action
+200,760abff64582ed77bc2d0380,2026-11-29,Microsoft,"Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Micr",排除,已套用,更改：Event_Code、事件中文、Level、Action
+201,55031dfe999857b34ab05f39,2026-11-29,Amazon,"Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Micr",排除,已套用,更改：Event_Code、事件中文、Level、Action
+202,655fd38935a59ba1fe23c1c2,2026-11-30,Invesco,Invesco S&P 500 Revenue ETF downgraded to Hold as AI stock recovery unlikely to ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+203,82844df3a4c5a2e44b06f03f,2026-11-30,Copart,"COPART Q1 2027 Earnings Preview: Recent $CPRT Insider Trading, Hedge Fund Activi",排除,已套用,更改：Event_Code、事件中文、Level、Action
+204,88f157dd1f492ab420c2629b,2026-11-30,NetApp,"NETAPP Q2 2027 Earnings Preview: Recent $NTAP Insider Trading, Hedge Fund Activi",排除,已套用,更改：Event_Code、事件中文、Level、Action
+205,896b680a1b961a9d33c7ffa1,2026-11-30,CrowdStrike,"CROWDSTRIKE HOLDINGS Q3 2027 Earnings Preview: Recent $CRWD Insider Trading, Hed",排除,已套用,更改：Event_Code、事件中文、Level、Action
+206,7b9b3af414dd98edd58821a0,2026-11-30,Marvell Technology,"MARVELL TECHNOLOGY Q3 2027 Earnings Preview: Recent $MRVL Insider Trading, Hedge",排除,已套用,更改：Event_Code、事件中文、Level、Action
+207,612dc034b3a2d7c4d5787882,2026-11-30,S&P Global,Rakuten data breach to have limited immediate financial impact: S&P Global,排除,已套用,更改：Event_Code、事件中文、Level、Action
+208,d29f63056f6fc141e0ca9123,2026-11-30,Microsoft,ARTEX AI framework automates cyberattacks from reconnaissance to privileged acce,排除,已套用,更改：Event_Code、事件中文、Level、Action
+209,a76ea53da081af819285ef5b,2026-12-01,Salesforce,"SALESFORCE.COM Q3 2027 Earnings Preview: Recent $CRM Insider Trading, Hedge Fund",排除,已套用,更改：Event_Code、事件中文、Level、Action
+210,2833e85d03f06fa9ebbf6dab,2026-12-01,Cooper Companies (The),"COOPERS (THE Q4 2026 Earnings Preview: Recent $COO Insider Trading, Hedge Fund A",排除,已套用,更改：Event_Code、事件中文、Level、Action
+211,6a1ff99377048abc0ade784f,2026-12-01,Salesforce,‘₹1.2 crore salary to no interview calls’: Salesforce techie laid off at 39 face,排除,已套用,更改：Event_Code、事件中文、Level、Action
+212,ccbea02d2eb47de46d4cb3c3,2026-12-01,Iron Mountain,IRM Energy Limited: NCLT Sanctions Enertech Amalgamation Scheme,排除,已套用,更改：Event_Code、事件中文、Level、Action
+213,114b55dab4ed306eefb686a7,2026-12-02,CME Group,Cattle futures weaken as packer losses widen - CME,排除,已套用,更改：Event_Code、事件中文、Level、Action
+214,73267d6449d00e345b3a6d51,2026-12-02,Everest Group,"DEADLINE ALERT for UP Fintech Holding Limited (TIGR), Tenax Therapeutics, Inc. (",排除,已套用,更改：Event_Code、事件中文、Level、Action
+215,b3d983107cbb1cbbe5c0d357,2026-12-02,Veeva Systems,"VEEVA SYSTEMS Q3 2027 Earnings Preview: Recent $VEEV Insider Trading, Hedge Fund",排除,已套用,更改：Event_Code、事件中文、Level、Action
+216,832bd72da4e6ba38640b6b58,2026-12-02,Hormel Foods,"HORMEL FOODS Q4 2026 Earnings Preview: Recent $HRL Insider Trading, Hedge Fund A",排除,已套用,更改：Event_Code、事件中文、Level、Action
+217,182a3df1e3ded1c42b4c1310,2026-12-02,Brown–Forman,"BROWN FORMAN Q2 2027 Earnings Preview: Recent $BF.B Insider Trading, Hedge Fund ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+218,a348f3e6dd2d5bb25e1e04ef,2026-12-02,Eaton Corporation,"Sector Rotation Leads the Market as XLI and ETN Shine, Marvell Earnings Miss",排除,已套用,更改：Event_Code、事件中文、Level、Action
+219,4ac7ec3c21fe6384de422ee9,2026-12-02,Sandisk,"SanDisk Falls 5%, Micron Dips 2% as DOJ's NVIDIA Subpoena in China Smuggling Pro",排除,已套用,更改：Event_Code、事件中文、Level、Action
+220,5a74d53071b48f792392a61d,2026-12-02,Palo Alto Networks,"AI cyberattacks are 1600% faster than humans, Palo Alto Networks reveals",排除,已套用,更改：Event_Code、事件中文、Level、Action
+221,6922bf8efcec31e818efebea,2026-12-03,Amazon,"Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microso",排除,已套用,更改：Event_Code、事件中文、Level、Action
+222,406a9e5da5b9a1fe0d992613,2026-12-03,Microsoft,"Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microso",排除,已套用,更改：Event_Code、事件中文、Level、Action
+223,58a914defb7426cec7fe5ffb,2026-12-03,Ecolab,"Under ECL Section 27-2803, the state fined a major supermarket chain millions of",排除,已套用,更改：Event_Code、事件中文、Level、Action
+224,a818223ba4e6f5c3f26e0317,2026-12-03,Uber,"Ford Falls 4% as It Recalls Over 704,000 Vehicles for Carbon Monoxide Risk; Luci",排除,已套用,更改：Event_Code、事件中文、Level、Action
+225,a917e3e401abf70dcbd86413,2026-12-03,Sysco,Jury Orders Sysco to Pay $52.5 Million in Retaliation Case,排除,已套用,更改：Event_Code、事件中文、Level、Action
+226,a5932a12fc78437e1a7bb448,2026-12-03,Amazon,Twitch CEO Dan Clancy Exiting Amazon-Owned Livestreamer,排除,已套用,更改：Event_Code、事件中文、Level、Action
+227,010da53eb74d8c096e6cab78,2026-12-03,EQT Corporation,AES Completes $15.00 Cash Take-Private by GIP and EQT Consortium; NYSE Delisting,排除,已套用,更改：Event_Code、事件中文、Level、Action
+228,35b3fd0f96985f2384a9c782,2026-12-03,Amazon,Amazon Beats Remaining Video Streaming Patent Suit,排除,已套用,更改：Event_Code、事件中文、Level、Action
+229,dec771cd57169d668c40a22c,2026-12-04,General Mills,"Cyberattack Blamed For Outages Of Cook County's Online Court System, GIS Mapping",排除,已套用,更改：Event_Code、事件中文、Level、Action
+230,242a9e9586a6a85e4bffc6f2,2026-12-04,Boeing,Archer Aviation To Cut 20% Of Workforce After Acquiring Boeing’s Units – Firm Ey,排除,已套用,更改：Event_Code、事件中文、Level、Action
+231,92487acd5a939706f95d3670,2026-12-04,Veeva Systems,"Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Int",排除,已套用,更改：Event_Code、事件中文、Level、Action
+232,78d387b581e4d592cddf066f,2026-12-04,Microsoft,Hackers plant rogue devices in Microsoft Entra ID across 305 organizations,排除,已套用,更改：Event_Code、事件中文、Level、Action
+233,76bcc7ab89110e5cdd97e3db,2026-12-04,Kroger,What counts as winning at CU?; Kroger’s layoffs; a model city (Letters),排除,已套用,更改：Event_Code、事件中文、Level、Action
+234,9160def76802519c9da9bd8e,2026-12-05,Boeing,"Archer Aviation to Cut 20% of Workforce Days After Closing Boeing Unit Deal, Eye",排除,已套用,更改：Event_Code、事件中文、Level、Action
+235,e7b3afeab2b86e25230b24cf,2026-12-05,Boeing,Archer To Cut 20% Of Workforce Following Boeing Acquisitions,排除,已套用,更改：Event_Code、事件中文、Level、Action
+236,0536f6a76e5fabe23641a6b7,2026-12-05,"Tesla, Inc.","S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Wei",排除,已套用,更改：Event_Code、事件中文、Level、Action
+237,e4235be1165c8fa94514b729,2026-12-05,IBM,"S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Wei",排除,已套用,更改：Event_Code、事件中文、Level、Action
+238,baa5e1db6d9474f5f09418f9,2026-12-05,Amazon,"Thousands of high chairs sold on Amazon recalled over serious, potentially deadl",排除,已套用,更改：Event_Code、事件中文、Level、Action
+239,2325677686e9f7d4309d64ca,2026-12-05,Amazon,"13,000 high chairs sold on Amazon recalled",排除,已套用,更改：Event_Code、事件中文、Level、Action
+240,3356d7e7a1c81478f0f4ba30,2026-12-05,Amazon,"13K Harppa high chairs, sold on Amazon, recalled",排除,已套用,更改：Event_Code、事件中文、Level、Action
+241,3090c40844aa566b530f04f5,2026-12-05,Amazon,Harppa recalls 13K convertible high chairs sold on Amazon,排除,已套用,更改：Event_Code、事件中文、Level、Action
+242,e7222f399da613eebda5ebfa,2026-12-05,Amazon,"Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Micr",排除,已套用,更改：Event_Code、事件中文、Level、Action
+243,c356d3f89d431fede65dbef3,2026-12-05,Microsoft,"He's been laid off 6 times, including twice by Microsoft. Now he's struggling to",排除,已套用,更改：Event_Code、事件中文、Level、Action
+244,f089baacb1867b64b9b38a2c,2026-12-05,Microsoft,Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign look,排除,已套用,更改：Event_Code、事件中文、Level、Action
+245,262c9cebc780133e0f20ab80,2026-12-05,Huntington Bancshares,Huntington Bancshares Incorporated Insider Trading Activity,排除,已套用,更改：Event_Code、事件中文、Level、Action
+246,6cf99d53b03b2176d906d34e,2026-12-05,Lam Research,"Lam Research sees memory demand supporting chip-tool sales, while China export r",排除,已套用,更改：Event_Code、事件中文、Level、Action
+247,f772907da3d6ea88e6982189,2026-12-06,Amazon,"More than 13,000 Harppa high chairs sold on Amazon recalled over safety risks",排除,已套用,更改：Event_Code、事件中文、Level、Action
+248,46bd15e4292d53ce0d2e5f4c,2026-12-06,Amazon,"Recall expanded for high chairs sold on Amazon over fall, entrapment risk",排除,已套用,更改：Event_Code、事件中文、Level、Action
+249,48be7f37d894efdd53398cd7,2026-12-06,Amazon,"13,000 high chairs sold on Amazon recalled",排除,已套用,更改：Event_Code、事件中文、Level、Action
+250,44581c51711e2a64c15202fd,2026-12-06,Amazon,More than 2K cans of vegetable blend recalled from Amazon and Walmart due to und,排除,已套用,更改：Event_Code、事件中文、Level、Action
+251,83c9c82bc500d47716373e75,2026-12-06,Walmart,More than 2K cans of vegetable blend recalled from Amazon and Walmart due to und,排除,已套用,更改：Event_Code、事件中文、Level、Action
+252,321901eeaf622c1ea7481e36,2026-12-06,Boeing,Archer Aviation Layoffs: 20% Cut Days After Buying Boeing’s Wisk,排除,已套用,更改：Event_Code、事件中文、Level、Action
+253,11453890a5f44484d460fd76,2026-12-06,McDonald's,"7 Days: Dumbest hacker ever, Slopaganda, and McDonald's outage",排除,已套用,更改：Event_Code、事件中文、Level、Action
+254,f9e9b6f26ffa49cac1915d63,2026-12-06,Iron Mountain,NCLT Ahmedabad Sanctions Amalgamation of Enertech Distribution Management Pvt. L,排除,已套用,更改：Event_Code、事件中文、Level、Action
+255,6cff1e73a6ce924af6303ce1,2026-12-07,Casey's,"CASEYS GENERAL STORES Q2 2027 Earnings Preview: Recent $CASY Insider Trading, He",排除,已套用,更改：Event_Code、事件中文、Level、Action
+256,8cd047a77e33e861807a7a66,2026-12-07,Synopsys,"SYNOPSYS Q4 2026 Earnings Preview: Recent $SNPS Insider Trading, Hedge Fund Acti",排除,已套用,更改：Event_Code、事件中文、Level、Action
+257,a539139601da362d262942f9,2026-12-07,AutoZone,"AUTOZONE Q1 2027 Earnings Preview: Recent $AZO Insider Trading, Hedge Fund Activ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+258,53a5db0e73c8b2ccdfa3bdc3,2026-12-07,Ball Corporation,"Weekend Recall Roundup: Explorer Headlights That Fade Out, A Genesis GV80 Ball J",排除,已套用,更改：Event_Code、事件中文、Level、Action
+259,fe7e1c93043e3b783b195da9,2026-12-07,Boeing,Archer to cut 20% of workforce following acquisition of Boeing subsidiaries,排除,已套用,更改：Event_Code、事件中文、Level、Action
+260,25131fb7987049cf4814b717,2026-12-07,Costco,Safety recall issued for tires sold at Costco: See which ones,排除,已套用,更改：Event_Code、事件中文、Level、Action
+261,86eb903979f6c11a2ec57f30,2026-12-07,Capital One,"Markets brace for Fed rate hike, LG Energy Solution resumes production after cyb",排除,已套用,更改：Event_Code、事件中文、Level、Action
+262,3951d589b239b3791eebbd69,2026-12-08,Walmart,"Choking risk forces recall of cereals sold by Walmart, Amazon, Aldi, more",排除,已套用,更改：Event_Code、事件中文、Level、Action
+263,ce2653b1f0890ece1826403f,2026-12-08,Walmart,NATIONWIDE VOLUNTARY RECALL OF BERRY CEREALS SOLD IN WALMART AND MORE OVER CHOKI,排除,已套用,更改：Event_Code、事件中文、Level、Action
+264,930aaa91df725fb2c843f76f,2026-12-08,Nvidia,Major Tech Company That’s Not Nvidia Fires CEO for Sleeping With His Subordinate,排除,已套用,更改：Event_Code、事件中文、Level、Action
+265,aa93e66243b975edd4ab00f8,2026-12-08,Fidelity National Information Services,Lawyers awarded $40 million in FIS securities class action settlement,排除,已套用,更改：Event_Code、事件中文、Level、Action
+266,04539bf259d3bc0a2c597fc1,2026-12-08,Walmart,"Nationwide Recall Issued for Canned Vegetables Sold at Walmart, Amazon",排除,已套用,更改：Event_Code、事件中文、Level、Action
+267,26a31d2869c4be2c030f1c80,2026-12-08,Walmart,"Canned vegetables sold on Amazon, Walmart recalled over undeclared allergen",排除,已套用,更改：Event_Code、事件中文、Level、Action
+268,dd10b0819ce81dd4087c227c,2026-12-08,Broadcom,"BROADCOM Q4 2026 Earnings Preview: Recent $AVGO Insider Trading, Hedge Fund Acti",排除,已套用,更改：Event_Code、事件中文、Level、Action
+269,b2bd286de202597ce091e749,2026-12-08,eBay Inc.,"Nikon 6mm Fisheye Lens Hits EBay At $36,000, Below Estimate",排除,已套用,更改：Event_Code、事件中文、Level、Action
+270,fa70858f5714086dd84f835d,2026-12-08,Entergy,Meta agrees to pay $331 million more for Entergy LA’s controversial power plant ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+271,2f2357ee7beb1f74312eee13,2026-12-08,Walmart,"Post recalls 22 cereals sold at Walmart, Aldi and other retailers over choking r",排除,已套用,更改：Event_Code、事件中文、Level、Action
+272,94f3eb072efcf294619d0c33,2026-12-08,Walmart,"Recall: Certain cereals sold at Walmart, Harris Teeter, Wegmans due to choking h",排除,已套用,更改：Event_Code、事件中文、Level、Action
+273,b2708aa536acc1d14181129e,2026-12-08,Uber,‘Another Debunked Nvidia Hoax’: Uber Co-Founder Travis Kalanick Pushes Back on M,排除,已套用,更改：Event_Code、事件中文、Level、Action
+274,3c01f49d0cb278328bdb9b38,2026-12-09,Walmart,"Cereal recall affects 22 products sold at Walmart, Aldi and Amazon over choking ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+275,7df38fb04ced1640a9cb5eba,2026-12-09,Amazon,"Cereal recall affects 22 products sold at Walmart, Aldi and Amazon over choking ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+276,6ab8318138440af85b445340,2026-12-09,AppLovin,Stifel’s $550 Target Says AppLovin’s Selloff Went Too Far. A Short Seller Disagr,排除,已套用,更改：Event_Code、事件中文、Level、Action
+277,5e837e80ebafdfb299af3c18,2026-12-09,Wells Fargo,Trump envoy Witkoff sued by Wells Fargo over $39.5M Midtown loan,排除,已套用,更改：Event_Code、事件中文、Level、Action
+278,abaddd64ec66e13f1c67d391,2026-12-09,Walmart,"Uthmeier announces charges against 6 in Walmart, Sam’s Club EBT fraud scheme",排除,已套用,更改：Event_Code、事件中文、Level、Action
+279,c0401a42a31a8487a6988eda,2026-12-09,Walmart,"Six face Florida fraud charges involving fake SNAP, EBT cards at Walmart",排除,已套用,更改：Event_Code、事件中文、Level、Action
+280,215dbf3acd780b12f13949ab,2026-12-09,CMS Energy,Proposed bill could force recall of all nine CMS board members: report,排除,已套用,更改：Event_Code、事件中文、Level、Action
+281,ced36ce886a2013a0dd5c660,2026-12-09,Walmart,"Florida AG: 6 arrested in EBT fraud scheme using counterfeit cards at Walmart, S",排除,已套用,更改：Event_Code、事件中文、Level、Action
+282,d8e32ac4ca8988801c24a09d,2026-12-09,Amazon,"EU antitrust investigation concludes Microsoft and Amazon are ""gatekeepers""",排除,已套用,更改：Event_Code、事件中文、Level、Action
+283,51992d8a633d695d26376a71,2026-12-09,Amazon,"Post Berry Cereals Sold at Walmart, Aldi, Amazon and More Recalled for Health Ri",排除,已套用,更改：Event_Code、事件中文、Level、Action
+284,5c97df59f9252b951b6bbfa2,2026-12-09,Walmart,"Post Berry Cereals Sold at Walmart, Aldi, Amazon and More Recalled for Health Ri",排除,已套用,更改：Event_Code、事件中文、Level、Action
+285,ac8908f460a3175f298e739f,2026-12-09,Ciena,"CIENA Q4 2026 Earnings Preview: Recent $CIEN Insider Trading, Hedge Fund Activit",排除,已套用,更改：Event_Code、事件中文、Level、Action
+286,a513ac58a7eb61903640ae26,2026-12-09,Comcast,"US telecom giants AT&T, T-Mobile and Comcast are racing to block AI hackers: ‘Th",排除,已套用,更改：Event_Code、事件中文、Level、Action
+287,a8aee757d92356f8fdd6d0dc,2026-12-09,MetLife,"When Personal Data is Hacked, Take Immediate Action, MET Cybersecurity Director ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+288,8dca2a1fc4fec76af38d3403,2026-12-09,Amazon,"13,000 high chairs sold on Amazon recalled",排除,已套用,更改：Event_Code、事件中文、Level、Action
+289,1f04cfc244ee21b7d57bdedf,2026-12-09,Lennar,"Following Toll's Earnings Shortfall, Could Builders Like Lennar (NYSE:LEN) Weath",排除,已套用,更改：Event_Code、事件中文、Level、Action
+290,e5c81b2221f807bd8c3f4888,2026-12-09,Walmart,"Post recalls 22 cereals sold at Wegmans, Walmart, Aldi over choking hazard",排除,已套用,更改：Event_Code、事件中文、Level、Action
+291,251b378c64bbee4d18f42d8e,2026-12-09,Boeing,No Wichita machinists affected by Boeing layoffs,排除,已套用,更改：Event_Code、事件中文、Level、Action
+292,0328bb77c36dc3e0e2c6a2c8,2026-12-09,eBay Inc.,Depop CEO Peter Semple steps down as eBay expands UK leadership role,排除,已套用,更改：Event_Code、事件中文、Level、Action
+293,164d9739ea39e518ddaea4f8,2026-12-10,Boeing,Archer Aviation to Cut Jobs by 20% After Acquiring Boeing Businesses,排除,已套用,更改：Event_Code、事件中文、Level、Action
+294,0c23401a5e797e817fec2c7f,2026-12-10,Amazon,"Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Dis",排除,已套用,更改：Event_Code、事件中文、Level、Action
+295,4de312ebc99e4c7bffa862ce,2026-12-10,eBay Inc.,"CHOICE recall warning after testing Shein, AliExpress, eBay, Temu, and Amazon to",排除,已套用,更改：Event_Code、事件中文、Level、Action
+296,0da6fb54f1c5d4d370737781,2026-12-10,Walmart,"Post recalls cereals sold at Walmart, Aldi, Amazon, other retailers over choking",排除,已套用,更改：Event_Code、事件中文、Level、Action
+297,ddb7f5ba56a3ce8cd1f43475,2026-12-10,Walmart,"Six face Florida fraud charges involving fake SNAP, EBT cards at Walmart",排除,已套用,更改：Event_Code、事件中文、Level、Action
+298,732b05a62eaaf8bcb98afb80,2026-12-10,Amazon,5 arrested in nearly $1M international retail theft ring involving hacked Amazon,排除,已套用,更改：Event_Code、事件中文、Level、Action
+299,4007ed3e872faef877aa5580,2026-12-10,Amazon,5 charged in theft ring involving nearly $1 million in goods from hacked Amazon ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+300,5c2dd562e5a01828e1f582dd,2026-12-10,Amazon,"California Amazon worker admits $24 million fraud scheme, feds say",排除,已套用,更改：Event_Code、事件中文、Level、Action
+301,77f50250303dec8c3fb9c120,2026-12-10,American Electric Power,AEP is preparing sanctions and confiscations for “four or five political parties,排除,已套用,更改：Event_Code、事件中文、Level、Action
+302,37a825bea33a3833158b654b,2026-12-10,eBay Inc.,Ebay UK boss takes over Depop GM role as CEO exits,排除,已套用,更改：Event_Code、事件中文、Level、Action
+303,d22d975a476e55e8c9d2fe3d,2026-12-10,Microsoft,NemesIIS is living up to its name: Hackers are scanning servers for latest Micro,排除,已套用,更改：Event_Code、事件中文、Level、Action
+304,678b4846439a7a79350e6d8c,2026-12-10,Walmart,"The Biz: Bad Bunny Leads Spotify Rankings; Goldenvoice, Coachella Sue Walmart; S",排除,已套用,更改：Event_Code、事件中文、Level、Action
+305,05f2e7e55a5a952594345da1,2026-12-10,American Electric Power,AEP sanctions PSD and PNL with fines and confiscations totaling 17.6 million lei,排除,已套用,更改：Event_Code、事件中文、Level、Action
+306,30f3f3f1d4f24f83a8c41b1e,2026-12-10,Amazon,5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts - AB,排除,已套用,更改：Event_Code、事件中文、Level、Action
+307,5c61e37819b2d460d16c9b04,2026-12-11,Amazon,Mamdani Strikes Amazon Deal as Company Warns of Slower Deliveries,排除,已套用,更改：Event_Code、事件中文、Level、Action
+308,995c856e07ef0b5e2a8666fc,2026-12-11,CrowdStrike,"Chinese hackers use AI to target 290 organizations in sweeping global campaign, ",排除,已套用,更改：Event_Code、事件中文、Level、Action
+309,cf3657dfcb06e0d04a6151ab,2026-12-11,Intel,‘A lot he doesn’t recall’: Jensen Huang gives House Intel few answers,排除,已套用,更改：Event_Code、事件中文、Level、Action
+310,68f9bcbf641e0364667aecd3,2026-12-11,Walmart,"Cereal sold nationwide at Kroger, Walmart, Aldi recalled: Return ASAP",排除,已套用,更改：Event_Code、事件中文、Level、Action
+311,703430cf6e9e378e55bf2231,2026-12-11,Fortinet,Exposed server reveals campaign targeting Fortinet firewalls with Contracon rans,排除,已套用,更改：Event_Code、事件中文、Level、Action
+312,01bb6ae21a5677d09c0d7560,2026-12-11,eBay Inc.,General manager for eBay UK replaces Depop CEO,排除,已套用,更改：Event_Code、事件中文、Level、Action
+313,808429f0109eba460b0d6dcd,2026-12-12,Amazon,"Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney",排除,已套用,更改：Event_Code、事件中文、Level、Action
+314,0aff3d669a96479594790fc0,2026-12-12,American Express,"VOYA Cyber Incident Freezes Retirement Plan Access for AXP, MKC Employees",排除,已套用,更改：Event_Code、事件中文、Level、Action
+315,8e541049e7567d78b144b64c,2026-12-12,American Express,Cyber Incident at Principal Financial Causes 401(k) Disruptions for American Exp,排除,已套用,更改：Event_Code、事件中文、Level、Action
+316,d42be73c7954e8266c4f5dff,2026-12-12,Costco,Check your credit card balance: Hillsboro police seek victims in $16K Costco fra,排除,已套用,更改：Event_Code、事件中文、Level、Action
+317,b0bb24d12d19dcb83a4718e0,2026-12-12,Coinbase,Breaking: Coinbase Announces Delisting of Popular Memecoin MOG,排除,已套用,更改：Event_Code、事件中文、Level、Action
+318,c167610eb8b508927969107b,2026-12-12,Microsoft,A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines,排除,已套用,更改：Event_Code、事件中文、Level、Action
+319,52570c737c078f0146020e4a,2026-12-12,Walmart,Customer complaint sparks recall of vegetables sold by Amazon and Walmart,排除,已套用,更改：Event_Code、事件中文、Level、Action
+320,3d083c4da7787a4abb0c37f0,2026-12-13,Microsoft,"UK’s Nuclear Fusion Agency Hit By Cyberattack, Staff Locked Out Of Microsoft 365",排除,已套用,更改：Event_Code、事件中文、Level、Action
+321,6f2ffda9739fc982b2834739,2026-12-13,Amazon,What OpenAI's Revenue Shortfall Means for Amazon and Alphabet,排除,已套用,更改：Event_Code、事件中文、Level、Action
+322,763ca7dbcd0ecc80aa845ea8,2026-12-14,Tyson Foods,Arkansas hires longtime Tyson Foods executive as ‘CEO’ of athletics department,排除,已套用,更改：Event_Code、事件中文、Level、Action
+323,3cbbb2b36292311099e72eaa,2026-12-14,Cummins,Australia opt against Lyon recall after Cummins helps secure New Zealand draw,排除,已套用,更改：Event_Code、事件中文、Level、Action
+324,30f3f3f1d4f24f83a8c41b1e,2026-12-14,Amazon,5 arrested in nearly $1M retail theft ring involving hacked Amazon accounts - AB,排除,已套用,更改：Event_Code、事件中文、Level、Action
+325,1fe511a8de3eed64636b4f12,2026-12-14,Microsoft,List of Agencies Reportedly Hacked Via Microsoft Major Flaw,排除,已套用,更改：Event_Code、事件中文、Level、Action
+326,b809aae662820604d5e85083,2026-12-15,Nvidia,Nvidia faces custom chip competition as BofA cuts forecasts,排除,已套用,更改：Event_Code、事件中文、Level、Action
+327,1db9843a389fe9f7c5b33358,2026-12-15,Microsoft,Hackers breach Etherscan servers using Microsoft flaws,排除,已套用,更改：Event_Code、事件中文、Level、Action
+328,798f0cb84941092b99cf829d,2026-12-15,Microsoft,"Hackers use AI to exploit Microsoft flaw, breaching NASA and dozens of other age",排除,已套用,更改：Event_Code、事件中文、Level、Action
+329,e15e3e55e131e9d38dc853f2,2026-12-15,Microsoft,More than 80 government agencies targeted by hackers exploiting Microsoft flaw: ,排除,已套用,更改：Event_Code、事件中文、Level、Action
+330,e11193dd7c1ff17f3df09b2e,2026-12-15,Microsoft,"Hackers targeted over 80 federal, state, local government agencies through Micro",排除,已套用,更改：Event_Code、事件中文、Level、Action
+331,c0a376a3cb88a05592b0e583,2026-12-15,"Nike, Inc.","NIKE Q2 2027 Earnings Preview: Recent $NKE Insider Trading, Hedge Fund Activity,",排除,已套用,更改：Event_Code、事件中文、Level、Action
+332,88f9e59b909aff0abf73bc93,2026-12-15,Lennar,"LENNAR Q4 2026 Earnings Preview: Recent $LEN Insider Trading, Hedge Fund Activit",排除,已套用,更改：Event_Code、事件中文、Level、Action
+333,192ddf96d653fbee7d57ecdf,2026-12-15,Jabil,"JABIL Q1 2027 Earnings Preview: Recent $JBL Insider Trading, Hedge Fund Activity",排除,已套用,更改：Event_Code、事件中文、Level、Action
+334,bc8bff62396340cc8d878213,2026-12-12,Yum! Brands,A cybercriminal group claims it stole more than 3 terabytes of Yum! Brands' data,修改,已套用,更改：Event_Code、事件中文、Level、Action
+335,0c6666d4a3fed729ca023dd0,2026-11-04,Booking Holdings,"Booking Profit, Sales Fall as Global Conflicts Wear on Travel Demand",修改,已套用,更改：Event_Code、事件中文、Level、Action
+336,0c6666d4a3fed729ca023dd0,2026-11-06,Booking Holdings,"Booking Profit, Sales Fall as Global Conflicts Wear on Travel Demand",修改,已套用,更改：Event_Code、事件中文、Level、Action
+337,2fdf736e08cd05295445cf05,2026-11-12,Charter Communications,"Charter Communications Investigation Initiated: Kahn Swick & Foti, LLC Investiga",修改,已套用,更改：Event_Code、事件中文、Level、Action
+338,9f78e0bb9e64e10b826fea80,2026-11-21,Charter Communications,"Charter Communications Investigation Initiated: Kahn Swick & Foti, LLC Investiga",修改,已套用,更改：Event_Code、事件中文、Level、Action
+339,be0a85cdded52ffe80b83060,2026-11-04,Boeing,Dozens Of Boeing 787s Face Checks Over Fuel Tanks That Could Ignite When Hit By ,修改,已套用,更改：Event_Code、事件中文、Level、Action
+340,f784d2d60840ea8ce7aa6964,2026-11-06,Humana,Humana Profits Dip To $162 Million As Costs Rise From New Medicare Enrollees,修改,已套用,更改：Event_Code、事件中文、Level、Action
+341,2127df691b519581f8cce742,2026-11-07,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+342,85a03e5f74c4e3ad1a7f058e,2026-11-13,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+343,e39c61605f124ba433fb3335,2026-11-22,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+344,31965bb5bd9b8d76d8932b00,2026-11-25,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+345,92127f8dad096be58039582b,2026-12-02,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+346,0f5bd9f03a9adb847dbf90f6,2026-12-11,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+347,5bd8cb8c94edf34b969b373b,2026-12-14,J.B. Hunt,J.B. Hunt Investor News: If You Have Suffered Losses in,修改,已套用,更改：Event_Code、事件中文、Level、Action
+348,0c4bfd9ffe54322d015081e6,2026-10-31,Intel,Jim Cramer is ‘furious’ as Intel crashes nearly 30% — but Uncle Sam is the top s,修改,已套用,更改：Event_Code、事件中文、Level、Action
+349,5939028234ea4fda64078b15,2026-11-02,Boeing,"Nearly 2,000 Boeing 737s Must Get Tail Inspections After Jets Pitched Up And Dow",修改,已套用,更改：Event_Code、事件中文、Level、Action
+350,6941a2431776dfa78f843c08,2026-12-05,Nvidia,Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC ,修改,已套用,更改：Event_Code、事件中文、Level、Action
+351,6941a2431776dfa78f843c08,2026-12-08,Nvidia,Nvidia stock closes lower after company opens probe into CEO Jensen Huang - ABC ,修改,已套用,更改：Event_Code、事件中文、Level、Action
+352,4d2e2c7d2dfca4aeb31b76e9,2026-10-30,PTC Inc.,PTC India Financial Services Q2FY27 Results: Net profit down 50% to ₹44.04 crore,排除,已套用,更改：Event_Code、事件中文、Level、Action
+353,d812b8a4059153c849f52141,2026-11-16,Walmart,Pa. reaches $7.8M settlement with Walmart over child labor violations,修改,已套用,更改：Event_Code、事件中文、Level、Action
+354,6845513580b17b5fae851322,2026-11-07,Quest Diagnostics,Quest Diagnostics pays $13M to settle kickback allegations involving NY Giants t,修改,已套用,更改：Event_Code、事件中文、Level、Action
+355,44d8f0d14e09a07978b68d46,2026-11-17,Take-Two Interactive,Take-Two Interactive Software Reports Lower Revenue Ahead of ‘GTA VI’ Launch,修改,已套用,更改：Event_Code、事件中文、Level、Action
+356,a8fd8162b96ffbce38452cb4,2026-10-27,Humana,"UnitedHealthcare, Humana Medicare Advantage cancellations to affect 1 million",修改,已套用,更改：Event_Code、事件中文、Level、Action
+357,dc6e7684433ca4375dd29815,2026-10-26,Verizon,Why is Verizon stock sliding today?,修改,已套用,更改：Event_Code、事件中文、Level、Action
