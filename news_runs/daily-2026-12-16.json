@@ -1,11 +1,35 @@
 {
   "id": "daily-2026-12-16",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-15T08:20:00+08:00",
   "end": "2026-12-16T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-16T08:24:31.933874+08:00"
+  "started_at": "2026-12-16T08:24:31.933874+08:00",
+  "finished_at": "2026-12-16T09:05:25.554999+08:00",
+  "llm_calls": 98,
+  "cache_reused": 0,
+  "prefiltered": 1080,
+  "pending": 2901,
+  "review": 133,
+  "major": 24,
+  "selected_company_count": 503,
+  "collected": 4131,
+  "rows": 4078,
+  "errors": [
+    "Google News 批次 JKHY, J, JNJ, JCI, JPM：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22JKHY%22+OR+%22Jack+Henry+%26+Associates%22+OR+%22J%22+OR+%22Jacobs+Solutions%22+OR+%22JNJ%22+OR+%22Johnson+%26+Johnson%22+OR+%22JCI%22+OR+%22Johnson+Controls%22+OR+%22JPM%22+OR+%22JPMorgan+Chase%22%29+after%3A2026-12-15+before%3A2026-12-17&hl=en-US&gl=US&ceid=US%3Aen",
+    "Google News 批次 MRSH, MLM, MRVL, MAS, MA：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22MRSH%22+OR+%22Marsh+McLennan%22+OR+%22MLM%22+OR+%22Martin+Marietta+Materials%22+OR+%22MRVL%22+OR+%22Marvell+Technology%22+OR+%22MAS%22+OR+%22Masco%22+OR+%22MA%22+OR+%22Mastercard%22%29+after%3A2026-12-15+before%3A2026-12-17&hl=en-US&gl=US&ceid=US%3Aen",
+    "事件搜尋 6：HTTPError"
+  ],
+  "stages": [
+    "方法一 268 筆",
+    "方法二 3859 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 7 筆",
+    "FinBERT 完成 4131 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 4078,
+  "重複合併": 53
 }
