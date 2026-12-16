@@ -393,6 +393,13 @@ def execute(repository, request, repo=ROOT, api_key='', collector=None, analyzer
                     def read(self, path, revision=None):
                         return read(path)
                 frame = annotate_from_repository(frame, ParticipantSnapshot())
+                try:  # 風險新聞補中文標題；翻譯失敗不影響本次執行
+                    from .translate_zh import fill_title_zh
+                    frame, _filled = fill_title_zh(frame)
+                    if _filled:
+                        print(f'Title_ZH 補翻譯 {day}: {_filled} 筆', flush=True)
+                except Exception as error:
+                    print(f'WARN Title_ZH 翻譯略過：{error}', flush=True)
                 files[f'news_daily/{day}.csv'] = frame.to_csv(index=False).encode('utf-8-sig')
                 files[f'news_daily/{day}.xlsx'] = excel_bytes(frame, run_index['runs'])
         latest_cache = read_json(read(cache_path))

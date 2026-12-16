@@ -1,0 +1,62 @@
+name: 補翻譯中文標題
+
+# 把 news_daily 內有風險事件代碼、但 Title_ZH 空白的新聞補上中文標題。不呼叫 LLM。
+# 每日負面新聞排程之後也會自動補當天與前一天；本流程用來一次補歷史資料。
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: '從哪一天開始補（YYYY-MM-DD）'
+        default: '2026-10-23'
+      dry_run:
+        type: boolean
+        description: '只統計待翻譯筆數，不翻譯、不寫入'
+        default: true
+
+permissions:
+  contents: write
+
+# 與每日負面新聞排程共用同一組，避免同時寫入 news_daily
+concurrency:
+  group: unified-risk-news-main
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install minimal dependencies
+        run: pip install "pandas>=2.2,<3" openpyxl requests
+      - name: Backfill Title_ZH
+        env:
+          SINCE: ${{ inputs.since }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+        run: |
+          if [[ "$DRY_RUN" == "true" ]]; then
+            python -m pipeline.translate_zh --since "$SINCE" --dry-run
+          else
+            python -m pipeline.translate_zh --since "$SINCE"
+          fi
+      - name: Commit and push results
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "RMSecfb"
+          git config user.email "313385187+RMSecfb@users.noreply.github.com"
+          git add -A news_daily
+          if git diff --cached --quiet; then
+            echo "沒有需要提交的變更"
+            exit 0
+          fi
+          git commit -m "補翻譯中文標題 Title_ZH"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((attempt * 5))
+          done
+          echo "::error::推送失敗：news_daily 在補翻譯期間被他人修改，請重新執行本流程"
+          exit 1
