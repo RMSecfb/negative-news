@@ -1,11 +1,31 @@
 {
   "id": "daily-2026-12-17",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-16T08:20:00+08:00",
   "end": "2026-12-17T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-17T08:24:49.799036+08:00"
+  "started_at": "2026-12-17T08:24:49.799036+08:00",
+  "finished_at": "2026-12-17T09:10:03.192946+08:00",
+  "llm_calls": 99,
+  "cache_reused": 1,
+  "prefiltered": 1173,
+  "pending": 3559,
+  "review": 134,
+  "major": 24,
+  "selected_company_count": 503,
+  "collected": 4866,
+  "rows": 4830,
+  "errors": [],
+  "stages": [
+    "方法一 277 筆",
+    "方法二 4586 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 7 筆",
+    "FinBERT 完成 4866 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 4830,
+  "重複合併": 36
 }
