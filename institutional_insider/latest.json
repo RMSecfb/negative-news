@@ -4,26 +4,26 @@
       "status": "ready",
       "source_status": "available",
       "source_repo": "RMSecfb/negative-news",
-      "source_sha": "9fdc6d80d3fa78c71cd6fab17aeb79e1bda1f777",
+      "source_sha": "63b9e95bbb63e599441593214529012ebe185e59",
       "source_path": "institutional_13f/2026Q3/13F_2026Q3_Full_Universe.xlsx",
       "summary_path": "institutional_insider/13f/summary.csv",
       "workbook_path": "institutional_insider/13f/13F_2026Q3_Full_Universe.xlsx",
       "rows": 30,
-      "loaded_at": "2026-12-17T10:58:55.069896+08:00"
+      "loaded_at": "2026-12-18T09:12:34.701283+08:00"
     },
     "form4": {
       "status": "ready",
       "source_status": "available",
       "source_repo": "RMSecfb/negative-news",
-      "source_sha": "9fdc6d80d3fa78c71cd6fab17aeb79e1bda1f777",
-      "source_path": "insider_form4/2026-12-17/Form4_2026-12-17_30D_Full_Universe.xlsx",
+      "source_sha": "63b9e95bbb63e599441593214529012ebe185e59",
+      "source_path": "insider_form4/2026-12-18/Form4_2026-12-18_30D_Full_Universe.xlsx",
       "summary_path": "institutional_insider/form4/summary.csv",
-      "workbook_path": "institutional_insider/form4/Form4_2026-12-17_30D_Full_Universe.xlsx",
+      "workbook_path": "institutional_insider/form4/Form4_2026-12-18_30D_Full_Universe.xlsx",
       "rows": 30,
-      "loaded_at": "2026-12-17T10:58:55.069896+08:00"
+      "loaded_at": "2026-12-18T09:12:34.701283+08:00"
     }
   },
-  "synced_at": "2026-12-17T10:58:55.069896+08:00",
+  "synced_at": "2026-12-18T09:12:34.701283+08:00",
   "source_repo": "RMSecfb/negative-news",
-  "checked_source_sha": "9fdc6d80d3fa78c71cd6fab17aeb79e1bda1f777"
+  "checked_source_sha": "63b9e95bbb63e599441593214529012ebe185e59"
 }
