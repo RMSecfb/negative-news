@@ -1,11 +1,33 @@
 {
   "id": "daily-2026-12-21",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-20T08:20:00+08:00",
   "end": "2026-12-21T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-21T09:06:37.983882+08:00"
+  "started_at": "2026-12-21T09:06:37.983882+08:00",
+  "finished_at": "2026-12-21T09:45:25.951463+08:00",
+  "llm_calls": 100,
+  "cache_reused": 1,
+  "prefiltered": 286,
+  "pending": 1706,
+  "review": 102,
+  "major": 8,
+  "selected_company_count": 503,
+  "collected": 2118,
+  "rows": 2093,
+  "errors": [
+    "Google News 批次 INVH, IQV, IRM, JBHT, JBL：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22INVH%22+OR+%22Invitation+Homes%22+OR+%22IQV%22+OR+%22IQVIA%22+OR+%22IRM%22+OR+%22Iron+Mountain%22+OR+%22JBHT%22+OR+%22J.B.+Hunt%22+OR+%22JBL%22+OR+%22Jabil%22%29+after%3A2026-12-20+before%3A2026-12-22&hl=en-US&gl=US&ceid=US%3Aen"
+  ],
+  "stages": [
+    "方法一 27 筆",
+    "方法二 2091 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 1 筆",
+    "FinBERT 完成 2118 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 2093,
+  "重複合併": 25
 }
