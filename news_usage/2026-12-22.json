@@ -1,8 +1,8 @@
 {
   "reservations": {
     "daily-2026-12-22": {
-      "allocated": 100,
-      "used": 0
+      "allocated": 96,
+      "used": 96
     }
   }
 }
