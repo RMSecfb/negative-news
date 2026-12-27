@@ -31891,5 +31891,1205 @@
       "requires_review": false,
       "summary_zh": "Coinbase 近期遭遇資安攻擊，導致公司現金被盜，約 85.6 百萬美元被標記為可疑提款。"
     }
+  },
+  "c44508ddbaa96cf69a7f3bc4409904152bb288643eb7329e704312e82334cc47": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [
+        "BANKRUPTCY"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Costco 及 Nordstrom 供應商已申請第 11 章破產，表示公司正面臨財務困境。"
+    }
+  },
+  "dedf68a8cd1ccf9cce2731a85a5bbc176f1f613037ec636f9ac94ae0f6ff91e5": {
+    "answer": {
+      "company_mentioned": "",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "b0541d3af355ce7862395e6a9ffe71759811f2173c0a673c0ffb6667ff2c605c": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 股價從高點下跌 41%，顯示市場對其業績與未來前景的擔憂。"
+    }
+  },
+  "53ba868df7d912aabc701c254dcf42d4eab9015b1c4039c6d45e83bd0dfd8f44": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠證據顯示 Salesforce 之信用事件。"
+    }
+  },
+  "9e7c8cbfc583ac48df4afd970c7c717112305b45e715b87424b9835ea8692717": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Intuit",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "文章提及 Intuit 股價下跌，但未提及任何具體的信用風險事件或違約訊息。"
+    }
+  },
+  "1e59ca690a4dfecfefd8c999a78805600858980dae544b32f23106aad5968c03": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Cyberattack hits Coinbase as hackers loot money from cryptocurrency exchange.",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 遭受網路攻擊，駭客盜取資金，事件已被確認。"
+    }
+  },
+  "491cff803eb4652be6fa2b03d34ad0972cb622a9af572f94e4057be440620600": {
+    "answer": {
+      "company_mentioned": "Starbucks",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Turkey launches competition investigation into Starbucks, Burger King and 25 other companies",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "土耳其對星巴克、漢堡王及其他25家公司展開競爭調查，屬於監管調查事件。"
+    }
+  },
+  "7b0dcdeed53a78b02fa1c2a732f4f06c3bedda0d23dcf75d34ec764273243be2": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "1b2d0be727f4b3d22bdd773466ca14f906d1a06b904c76f953907ffd02ac75b9": {
+    "answer": {
+      "company_mentioned": "AT&T",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "加州擴大對 AT&T 的調查，前洛杉磯市長 Karen Bass 受到關注，顯示公司正面臨監管調查。"
+    }
+  },
+  "c363ed71857cefc0e7b200ae6b29a78a997bbbd3e172d5d8cacbdbcf439b3fe2": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Jabil",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞內容與Jabil的財務信用風險事件無關。",
+      "requires_review": true
+    }
+  },
+  "52c7227c5eb37749f35fa702160751ca70d112bca352684682246c4a1269558d": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "Coinbase 受到駭客攻擊，少量公司現金被盜，並未涉及債務違約或其他財務危機。"
+    }
+  },
+  "527487d0553b396d55f9e58d2f6763aeb407e032102d759cd32bc3f96d1825d8": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅為投資建議。"
+    }
+  },
+  "22095632c784e9f436021b6470057710b57aeb35cc9641c8cb1931c3952c96f4": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Berkshire Hathaway",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "a15f12258eaf3d50a4ec03d86a7acdd51bb066590332accc5a655304db0f644b": {
+    "answer": {
+      "company_mentioned": "RTX Corporation",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "RTX 公司的產品銷售資訊，未涉及任何信用風險事件。"
+    }
+  },
+  "0894dc10027ab9388f27040ec5862c98e720852d9760f4c79db58ad25d393c2f": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及顯示在沃爾瑪的 GeForce RTX 5070 價格變動，並未涉及任何信用風險或違約訊息。"
+    }
+  },
+  "d7c892738b4af4c739135802428a8ac630a37d0ca3059c53b6f7b01ea82a4299": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "IBM",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "IBM 股價下跌，但未有任何明確的違約或其他信用風險事件報導。"
+    }
+  },
+  "0f0c118467adcb48ef7274aa8cff579f7b22a45bb2fbaa59c6e171ef288cec7a": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認任何信用風險事件。"
+    }
+  },
+  "d79f22aaec2300e7aecdc35f7d3e5aca1d88ca2f3ab39b60d2e0745fda8fbd0a": {
+    "answer": {
+      "company_mentioned": "Vertiv",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於Vertiv公司債務違約、信用風險升高或其他財務危機的具體訊息，僅提及其在某基金持股比例及股價跌幅。"
+    }
+  },
+  "76301bcc2deb0968c1d11d0b2204700fb7619ec648295df5c7388e04bf0be3ed": {
+    "answer": {
+      "company_mentioned": "Intel",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示英特爾存在任何信用風險事件。"
+    }
+  },
+  "c5e35451b4e014ce696ab138da8220c3043999d75e15bbb1668cd4ac6e28835b": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Home Depot (The)",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及 Home Depot 股價下跌，未提及任何違約、破產或其他信用風險事件，故無法確定是否存在信用風險事件。"
+    }
+  },
+  "a5f874e9a8af33d0d1e3962614c5d942c02c2ff162634419a5c498604d3033c4": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Nvidia 可能發生違約或其他信用風險事件。"
+    }
+  },
+  "9a39b94eb06f1f26bb2f6f54a64a27fe40f7e7e065d21eb14b8602a785116ef7": {
+    "answer": {
+      "company_mentioned": "Intuit",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Intuit 股價在 2026 年下跌 57%，但未顯示任何違約或其他財務危機訊號。"
+    }
+  },
+  "f1841eeecd776fb15cb34737d2937f855daaf849e57deddb9c01a12044d14134": {
+    "answer": {
+      "company_mentioned": "Lam Research",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Lam Research 股價下跌，但未有任何信用風險或違約訊息。"
+    }
+  },
+  "6be01992d7a7eddbadbc0ad371ed00efb9d82865f29ff9f2671acc979df58370": {
+    "answer": {
+      "company_mentioned": "Ciena",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Ciena 股價於 12 月 23 日週內下跌 6.79%。"
+    }
+  },
+  "9a5ce3b64ebca7ac208a5a156d0d7bbe7275159a228e0d5aedf72137f4a7bede": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Synopsys",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 Synopsys 相關信用風險事件。"
+    }
+  },
+  "143a81822d656fdd8641ef3df6597ef9cd9367abfe112c76a0515af5a4d18990": {
+    "answer": {
+      "company_mentioned": "Lennar",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Lennar 進行了任何信用風險事件。"
+    }
+  },
+  "b91dc333b090b3bc77b855fcc9879f9b030fa8484744a6d8ee1a20d30f59d23d": {
+    "answer": {
+      "company_mentioned": "Ciena",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認Ciena是否發生債務違約或其他重大信用事件。"
+    }
+  },
+  "e1177d8901fa9e629212d169d2999357492a1db033d98758a25169bbb72e7d82": {
+    "answer": {
+      "company_mentioned": "Nike, Inc.",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "高盛以36%的比例減持Nike股份，交易涉及450萬股。"
+    }
+  },
+  "a13a3e89699115b7ce49e336571aeb1c7aaf8570183f88328c01f4872c84affb": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Amazon",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及亞馬遜的折扣促銷，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "886f65b5dde19e4f88833b366b4c0500a7f197756bed6638e1effdd508cf265e": {
+    "answer": {
+      "company_mentioned": "Meta Platforms",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Meta Platforms 的伺服器每日損失 5800 萬美元，股價上漲 48%，但未提及任何違約或信用風險事件。"
+    }
+  },
+  "819e579e16989f4c541e5aca19993520736131848dc8597ea0ff1ca5c5ad2785": {
+    "answer": {
+      "company_mentioned": "Boeing",
+      "confirmed_default": false,
+      "event_codes": [
+        "WORKFORCE_REDUCTION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Boeing to cut 835 jobs in Puget Sound as 737 MAX deliveries hit low",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "波音公司因737 MAX交付量下降，將在普吉特海灣裁減835個工作崗位。"
+    }
+  },
+  "dc456311cf9f4c504a68554cd7a44efceb790ca6558c5cfafc3b33e675ecc7b7": {
+    "answer": {
+      "company_mentioned": "Cadence Design Systems",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "097b82b7ccd38cade615647b9e75d40beecc46049c6286d061a9eb897543b25c": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Coinbase",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及Coinbase持股下跌，未顯示任何違約、信用風險升高或其他風險事件。"
+    }
+  },
+  "2f61fa3898c76b6e51944211560e48b5220ec3a9cfc479099e84a4c82c6fa152": {
+    "answer": {
+      "company_mentioned": "eBay Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與 eBay 相關的信用風險事件，僅談及消費者在 Vinted 與 eBay 上出售禮物的情況。"
+    }
+  },
+  "ed1e7223d6df01818399b82740b7cf9c99bae60d80ec909bb037139ffa8aedb3": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Coinbase loses $86 million, more than last quarter's operating income, to Christmas Day hack: onchain data",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 於聖誕節當天遭受網路攻擊，造成 8600 萬美元損失，超過上一季營業收入。"
+    }
+  },
+  "00a2badc857b9ec0a8ba6ff4afc7bbb49567cede22353b4e8a29aca5806f09cf": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示亞馬遜存在債務違約或其他信用風險事件。"
+    }
+  },
+  "bfbb737bd49cc063cd9fe845010f76c6e556b05b76adf6aaa1a214edef3963be": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Boeing",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "66d01e938575f27bffd2be55b212d56d28e3d1b909e9a3e81fa9bde86e9355a8": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Rival Bybit helps freeze Coinbase exploit funds, about 0.7% of estimated haul",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "比特幣交易所Bybit協助凍結Coinbase的漏洞資金，約佔估計收益的0.7%。"
+    }
+  },
+  "74fe1db1b276051251a9e078736c6c800884c4b1f4da0b2eca356361bb5f3768": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Coinbase",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與Coinbase相關的信用風險事件，僅提及Bybit凍結與該公司相關的資金。",
+      "requires_review": false
+    }
+  },
+  "6077aee54202705948ea0ecd6b36708fa9021ce9a9994eb7021973ea3496afe0": {
+    "answer": {
+      "company_mentioned": "Target Corporation",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與 Target Corporation 相關的信用風險事件，無法判斷是否存在違約、破產或其他信用相關事件。"
+    }
+  },
+  "0251463d765b1b122c63f7f0f0a019374af7b69598021c5d762dd93555f5d4dd": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Tesla, Inc.",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "JPMorgan 以減持 Tesla 股份為主，並未提及任何違約或信用風險事件。"
+    }
+  },
+  "ec7aba9abc2f2f6fef47f3eb870469eff9fa648b798a950f3b0f6b77da4b62c4": {
+    "answer": {
+      "company_mentioned": "Roper Technologies",
+      "confirmed_default": false,
+      "event_codes": [
+        "VALUATION_CONCERN"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Roper Technologies 股價可能低於公允價值，投資者對其估值表達關注。"
+    }
+  },
+  "97567e8929990d93c6d4b306fc2c9e1b082187ee06655bc5c5bafa2a2d0cd77c": {
+    "answer": {
+      "company_mentioned": "AbbVie",
+      "confirmed_default": false,
+      "event_codes": [
+        "WORKFORCE_REDUCTION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "AbbVie 公布裁員計畫，於加州發出 159 名員工裁員通知，另有 74 名自 2 月 2 日起生效。"
+    }
+  },
+  "8ee2b30af75cfe72be57b018ea7fb0f107aa1cdc56dc5095720cafac96f96a89": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Capital One",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅提到 Capital One 股價低於公平價值。"
+    }
+  },
+  "ea21fe542d75c4cc77609b48b76ff5f67f9c3674e98e300f0440fc49892dee57": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Best Buy",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及三星 Galaxy Book 4 Edge 在 Best Buy 的折扣資訊，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "c0130533f74be7766e17cceb2f2f2b7c53cb34eb49b4ee0d897a55f2cc4f9c7f": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Waste Management",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠資訊判斷是否有信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "ba7ab65127015ee07bcc410ef3b341bb3f1cd780cc2543c5d7716142f889dbf9": {
+    "answer": {
+      "company_mentioned": "Coherent Corp.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示Coherent Corp.發生任何信用風險事件。"
+    }
+  },
+  "c18444e184d63c9a9976c8e50a9f7805dc5fd81d35280ba04ac3eacd0221f9e9": {
+    "answer": {
+      "company_mentioned": "PayPal",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "PayPal 目前僅有調查凍結資金的訊息，並未顯示任何違約或其他信用風險事件。"
+    }
+  },
+  "ac6073613089c97f4a851dc31da81b6e190f408f776ce2ca38591f56dc24b9ce": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Boeing",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本新聞報導為飛行操作失誤事件，並未涉及任何公司債務違約或信用風險升高的訊息。"
+    }
+  },
+  "d6e4caa087871432de19f566809c07ac0d6236ed7fe949770fe6f3338a95bcf5": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Costco",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "21181100fe7e03ae43bb6f4aa961e9e899dd4aa5e73b2d0c84f36a479a1fb4b1": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Netflix",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "2f3af7d99b2ed6d6e2dde2d511e87d8886bbe54302174b6d104878b805f71a3a": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Invesco",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "無足夠資訊確認任何信用風險事件。"
+    }
+  },
+  "8edea0d8ffa8a8756bceebf086d795844b5b5ee02afeb56442d54eb33dcb1f63": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "GENERAL_INFORMATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 公布因軟體錯誤造成 8,000 萬美元的現金損失。"
+    }
+  },
+  "3cacd5cfc8d7701582ca5af55c5a117b933c83afac8b8a9e422576ce81aef1d0": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Amazon 近期發生帳戶被盜事件，未確認任何債務違約或信用風險升高的訊息。"
+    }
+  },
+  "15976612c0e4a03a16cb64f7ddd0b1f1ca6806ca32aada72779e3f10b4466ece": {
+    "answer": {
+      "company_mentioned": "PayPal",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 PayPal 相關的信用風險事件。"
+    }
+  },
+  "21026314f9010310443b17af07f2d25ad55bb6cf6ff051037700a91929a7960c": {
+    "answer": {
+      "company_mentioned": "Deere & Company",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示德爾公司存在違約或其他信用風險事件。"
+    }
+  },
+  "4aabe9d0bf7709ea61846636c22da826b346edbb166100bf4f7e953617c2898f": {
+    "answer": {
+      "company_mentioned": "Lumentum",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Lumentum 可能發生違約或其他信用風險事件。"
+    }
+  },
+  "ef4be1b08d96f985a6b67847d935c0097ce23c00bfae204e7f705e7a29617583": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "DATA_BREACH"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 已修補一個盜竊漏洞，並且 AU10TIX 的資料外洩事件暴露了 17,382 名德州居民的資料。"
+    }
+  },
+  "7e085acbc487648085227ff7deb1b9b8d32b17031dbd176bcb9cbe615db20ae8": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Meta Platforms",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "Meta Platforms 的持股比例被 Renaissance 下降至 1,577 股，並未涉及任何信用風險或違約訊息。"
+    }
+  },
+  "ddca973468a26d1164e74c462ae2547ae774baa3c1b16802d0d9c7eb57afb049": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Microsoft",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "8baa3928f409c99e976b1e4e7d2acd4d1420e2c002fec45bff55beb8ac813201": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "MetLife",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與MetLife信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "24e6c5d584226c77c24629ed52b8790aabdbaa4a6c223c6cf0d16deb7c562ec6": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Nvidia 進行了債務違約或其他信用風險事件。"
+    }
+  },
+  "083eeb6abbdfe77f31f7ccc42c4dcc804c26cc6bc04f023914dc0f7b868e19a1": {
+    "answer": {
+      "company_mentioned": "Netflix",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Netflix 取消多部節目，但未涉及任何信用風險事件。"
+    }
+  },
+  "6ace88e2e0e28ef8d77bdadf8b0ade779b8ce68db501a9d4041501b75a93d265": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Walmart",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及商品價格變動，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "36a993690208331dc6b748202e2f7db7935b21982e7f5e7831faf3f01dedd603": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示 Nvidia 近期發生任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "e04e07e69cd44fced641e9d56c3606fa1b0cd791e278b592ef6dde7888095015": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Moody's Corporation",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "00414972234fef6e54badd1e03b7708b7ab49a81c6b9a5635168013ebfbb7b9c": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Boeing",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞僅提及航空公司航線調整，未涉及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "0369152dead6366cbef98de736e1ebcf3d4b410f6d86bdcbde7e8e28762152a6": {
+    "answer": {
+      "company_mentioned": "Darden Restaurants",
+      "confirmed_default": false,
+      "event_codes": [
+        "ACCOUNTING_FRAUD",
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "INVESTIGATING",
+      "evidence": "DRI uncovers major export refund fraud at Mundra Port; 11 containers found almost empty, exposing suspected Rs. 65-crore IGST refund fraud",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Darden Restaurants（DRI）發現印度 Mundra 港口出口退稅詐騙，涉及 11 個幾乎空的集裝箱，疑似涉及 65 億盧比的 IGST 退稅欺詐。此事件表明公司可能存在會計舞弊，並已啟動監管調查。"
+    }
+  },
+  "69f3d3d10026683c7435c338f48f1b9070f0e84d70f38f720cd0332bc8643f71": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Verizon",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的違約或信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "92a85166731a5d57f060ea2944ce35fd54b1b2291008f2fe0704444696fabf34": {
+    "answer": {
+      "company_mentioned": "Netflix",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示Netflix存在任何信用風險事件。"
+    }
+  },
+  "b8fdd44b7156f00f7648707c38a503300ca2e8f5e76911129b80afe3134c4480": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示亞馬遜存在違約或其他信用風險事件。"
+    }
+  },
+  "8fae9f4c5b505bbe4e390b9a2fe98da7efb963393ed1a6e9d41b8f4921591ed8": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與Nvidia信用風險相關的事件，無法判斷是否存在違約、信用利差擴大或其他信用事件。"
+    }
+  },
+  "e1937f7783937ac93a12b567431a88ca39f13cada14b77f43e3d9ec653281561": {
+    "answer": {
+      "company_mentioned": "Broadcom",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示Broadcom存在違約或其他信用風險事件。"
+    }
+  },
+  "e07483ef034dc54c10d44216c9695aaad278de5fb2db0f4c0a9de10fea64a683": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Microsoft",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "e9c3ba169e8905bfbe6bba7ecce797300f8fce83d1b60ef3e4386a507d7710d1": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及華爾街分析師下調Nvidia的目標價，並未提及任何違約、信用風險升高或其他財務危機事件。"
+    }
+  },
+  "0d1e93c721eb2bde9ddddaac6675d48b4bccef849fbf91f61a08eaaff6042da4": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "Coinbase 近日遭遇駭客攻擊，導致公司資金被盜，事件已被確認。"
+    }
+  },
+  "d2a10a6f7c4b93a306b3b70093b30e2139a0486bb91a048d2b009278bc6678e5": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，僅描述工作人員對自助結帳顧客的指控，無法判斷是否涉及違約或其他信用事件。"
+    }
+  },
+  "87556b37620e6b381df20a83abe0e29cbae5e63cb1b6b27f6208c4c37be765ba": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "U.S. Bancorp",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞與 U.S. Bancorp 無關，無可辨識的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "c96b8c9e71d4f9daec3b3f62cb7efd2a141ebe40e8fd8a49edb3f66ed1fdda8e": {
+    "answer": {
+      "company_mentioned": "AutoZone",
+      "confirmed_default": false,
+      "event_codes": [
+        "MAJOR_LITIGATION"
+      ],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "AutoZone 於紐約的司機因未獲得工資而提起訴訟，並未涉及公司債務違約或信用風險升高的訊息。"
+    }
+  },
+  "83243ecd8eb031f3295942fcafc5ed607d7b385ce301549d134667a0c464b0c0": {
+    "answer": {
+      "company_mentioned": "Netflix",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Netflix 取消一部 25 集的《殺手》劇集，並未涉及任何信用風險事件。"
+    }
+  },
+  "04be67ee4a79d405d21a2d4ec68defca7c80fae5637dbd122ff288972dffbe0a": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及亞馬遜以最低價格出售 Anker 100W Max USB‑C 充電器，並未提及任何信用風險或債務違約訊息。"
+    }
+  },
+  "f34028f54e876ffceb4d5825875af43ec750b4610f020c09d7b94ce9b4adabbf": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Darden Restaurants",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞報導與信用風險事件無關。",
+      "requires_review": true
+    }
+  },
+  "1b9696a4f7943c9777aa62320773024b35575047a211b72adefef80c789839f2": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Intel",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠資訊顯示任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "88d6463b70228d700a506b361a4bbf9e74eb02beb261560ece24d131e7175b57": {
+    "answer": {
+      "company_mentioned": "Boeing",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞報導關於一架32年舊的波音757在降落前宣告飛行控制緊急情況，並未提及任何財務違約、債務問題或信用風險升高的訊息。"
+    }
+  },
+  "5ffc9aec478b8ee3d0b97f9adadea0974ced34c87c8f1df8c40833dfa1d34233": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK",
+        "DATA_BREACH"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 在聖誕節發生安全漏洞，導致資料外洩，並引發對其資訊披露政策的質疑。"
+    }
+  },
+  "1a2255c64016f38e9fe8bd414dfdffcf326ea133f86924c995c6b5ffb205888a": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "4e0376f7fd66af0364ea639f573bb8f113722dc1a82130fe3eb01c1e536249f1": {
+    "answer": {
+      "company_mentioned": "Kroger",
+      "confirmed_default": false,
+      "event_codes": [
+        "WORKFORCE_REDUCTION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Kroger 宣布將裁減 37% 的員工，並計畫進一步擴展至印度市場。"
+    }
+  },
+  "b09d5357d42aeef5ef37d16063c4a2a7c82edace3bc279815046ff21a2691330": {
+    "answer": {
+      "company_mentioned": "Salesforce",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Salesforce 股價因 SaaSpocalypse 擔憂而大幅下跌，但目前沒有任何證據顯示公司發生違約、破產或其他信用風險事件。"
+    }
+  },
+  "570f819565b337c912d20f1459d693123da576e8a68e81b7701a3e0a7e71f490": {
+    "answer": {
+      "company_mentioned": "Intuit",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "文章提及Intuit股價因SaaS恐慌而大幅下跌，但未提及任何違約、破產或其他信用風險事件。"
+    }
+  },
+  "7b245cf073e7359dd2f5600eedd808d322a588fbddd1d61f16de10b8b3831827": {
+    "answer": {
+      "company_mentioned": "UnitedHealth Group",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於聯合健康集團違約、破產或其他財務風險的具體訊息，僅提及股價表現與法庭勝訴。"
+    }
+  },
+  "26933490235d3bd11c62df40b3b99882b3b8b77c76e50f49d4f039e7176de0b1": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Amazon",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "001b22af4dd2002253f2e9c2b83c859ecd77fb8ab0ce6d1e3fdb88684d670239": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 遭受駭客攻擊，導致公司自身資金被盜。"
+    }
+  },
+  "fe27a9679fc4614dc09b5204a289f859c6c3e875d70b6d65b5c7bb178c5f6962": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "IBM",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "IBM 針對員工提出搬遷至印度或離職的最後通牒，並未涉及任何信用風險或債務違約訊息。",
+      "requires_review": true
+    }
+  },
+  "ed7c2e4f8254b9b2334288c48ce4ba8fb50b4b1099baa0c57da9c63bc3ec18b9": {
+    "answer": {
+      "company_mentioned": "PPL Corporation",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "PPL 公司的新聞報導僅提及部分客戶在聖誕節前夕停電，並未提及任何債務違約、信用事件或其他財務風險指標。"
+    }
+  },
+  "7ccfd56382e4e3fa2c2996b1751a003f6f5675d406015f5e93369ad3c8ab2945": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "Coinbase 在聖誕節期間遭遇 60 萬美元的盜竊事件，屬於資安攻擊類型。"
+    }
+  },
+  "04e79dd56ade508e8ecd520753fadfaba443d3066092563c7ec94cf422bbca87": {
+    "answer": {
+      "company_mentioned": "Trade Desk (The)",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 Trade Desk 相關信用風險事件。"
+    }
   }
 }
