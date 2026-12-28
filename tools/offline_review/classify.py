@@ -16,6 +16,10 @@ TARGET_CUT = re.compile(r'(price target|target|pt|price objective) (is |gets? )?
 CONSENSUS = re.compile(r'12.month price target cut|fair value cut', re.I)
 RAISED = re.compile(r'\bupgrad|\b(raises?|raised|lifts?|hikes?|boosts?)\b', re.I)
 AUDIT = re.compile(r"\b(ousts?|ousted|testif\w*|subpoena\w*|probe[sd]?|sued|sues?|suing|lawsuits?|verdict|fined?|fines|penalt\w*|suspend\w*|resign\w*|steps? down|breach\w*|hack\w*|outages?|investigat\w*|bankrupt\w*|default\w*|fraud\w*|indict\w*|charged|settle[sd]?|settlements?|shut(s|ting)? down|explosion|fire|spill|accus\w*|alleg\w*|scandal|strike|halts?|halted|grounded|crash(es|ed)?|plung\w*|slump\w*|plummet\w*|tumbl\w*|warns?|warned|warning|recall\w*|violat\w*|antitrust|ban(s|ned)?|delay(s|ed)?|smuggl\w*|widen\w*|cyber ?(attack|incident|breach)s?|cybersecurity incident|export[- ]control|credit risks?|slash(es)?|pessimistic|lowest since|growth cut|soft .{0,12}forecast|layoffs?|hiring freeze|cuts? .{0,30}(outlook|guidance|forecast|eps|jobs|staff|workforce|division)|(outlook|guidance|forecast) cut|cut (about )?\d+% .{0,20}(staff|jobs))\b|調查|起訴|訴訟|罰款|和解|辭職|召回|裁員|違約|破產|停產|暴跌|駭|外洩|制裁", re.I)
+# 律所徵求公告常被截斷，標題裡沒有 class action／lawsuit 字樣（例：CAT INVESTOR NOTICE: Caterpillar Inc. Investors with）。
+LAW_FIRM = re.compile(r'\bROSEN\b.{0,60}\bencourages\b|\binvestor (alert|notice|news)\b.{0,80}\b(investors with|losses)\b|\bdeadline:.{0,60}\b(investors with|encourages)\b', re.I)
+# 其他寫法的失竊、外洩、出口限制、信用保險與目標價調降：只列入稽核，由人逐筆判斷。
+AUDIT_MORE = re.compile(r"\b(theft|thefts|stole|stolen|heist|exploit(s|ed)?|leak(s|ed)?|expos(es|ed)|target cuts|curbs|toxic)\b|\binsure\b.{0,40}\bdebt\b|黑客|被盜|盜取|竊取|漏洞", re.I)
 AUDIT_NOISE = re.compile(r'Factset 最新調查|FactSet', re.I)
 
 
@@ -23,6 +27,9 @@ def mentions(title, company, ticker):
     low = title.lower()
     if ticker and re.search(r'(?<![A-Za-z])' + re.escape(ticker.split('.')[0].lower()) + r'(?![A-Za-z])', low):
         return True
+    cjk = len(re.findall(r'[\u4e00-\u9fff]', title))
+    if ticker and cjk > len(re.findall(r'[A-Za-z]', title)) and not re.search(r'[\u4e00-\u9fff]', str(company)):
+        return True  # 中文標題對不到英文公司名（雅培＝Abbott），交給人判斷
     tokens = [t for t in LEGAL.sub(' ', str(company)).split() if len(t) >= 3]
     return bool(tokens) and tokens[0].lower() in low
 
@@ -43,6 +50,8 @@ def classify(row):
         break
     if not code and TARGET_CUT.search(title) and not CONSENSUS.search(title) and not RAISED.search(title):
         code = 'ANALYST_DOWNGRADE'
+    if not code and LAW_FIRM.search(title):
+        code = 'MAJOR_LITIGATION'
     if not code:
         move = max([float(x) for x in PCT.findall(title)] or [0]) if MOVE.search(title) else 0
         move = max([move] + [float(m.group(2)) for m in SLIP.finditer(title)])
@@ -58,4 +67,4 @@ def classify(row):
 def guard(row):
     """被排除、但標題仍有風險字詞：列入漏判稽核。"""
     text = f"{row['Title']} {row['Title_ZH']}"
-    return bool(AUDIT.search(text)) and not AUDIT_NOISE.search(text)
+    return bool(AUDIT.search(text) or AUDIT_MORE.search(text)) and not AUDIT_NOISE.search(text)
