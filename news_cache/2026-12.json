@@ -34292,5 +34292,1232 @@
       "requires_review": true,
       "summary_zh": "此新聞報導關於一名Fort Worth餐廳工作人員因DoorDash訂單爭執被刺身亡，並未提及任何與DoorDash財務或信用風險相關的事件。"
     }
+  },
+  "ada53e0821a3e5a9c709781c5e54229d6f0eab43730c7e6271999d887ac25eaa": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於 Nvidia 可能違約、信用風險升高或其他財務事件的具體證據，僅提及新加坡對 Nvidia 芯片轉移的刑事指控。"
+    }
+  },
+  "e7b793c8c176191a42d92cf2ab5f6cf6a57749442c22eedc1fa31e455a8f6faf": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [
+        "BANKRUPTCY"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Costco supplier seeks bankruptcy protection after multimillion-dollar acquisition",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Costco 的供應商因多百萬美元收購而尋求破產保護，事件已確認。"
+    }
+  },
+  "da844cc80abc108aa08473884c873118d8383e8d25734dd0322d985be2a99400": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Bank of America",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞僅提及美國主要銀行的定存利率，未包含任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "4462caa93b79391710efa6d44118bee85a285f621e132a8d56c97cebcc5a951c": {
+    "answer": {
+      "company_mentioned": "甲骨文",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "甲骨文（Oracle）股價下跌逾3%，其信用違約掉期（CDS）利差創下歷史新高，顯示市場對其信用風險的擔憂升高。"
+    }
+  },
+  "a7d6317e097f9ef7bfc672536be0110f8add7682feab8511315534be6dfa828e": {
+    "answer": {
+      "company_mentioned": "Oracle Corporation",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "AI大廠CDS價格創歷史新高 市場擔憂舉債擴張風險",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Oracle 的 CDS 利差創下歷史新高，市場擔憂其債務擴張風險，並未確認實際違約。"
+    }
+  },
+  "674203564b871014fbab9b7877c3af33dfbbc6b7e9cc5afe0786f158ef648a57": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Coinbase Shares Fall More Than 4% Premarket After Christmas Day Cyberattack",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 於聖誕節後遭受網路攻擊，導致其股價在盤前下跌逾 4%。"
+    }
+  },
+  "f6d438a44e5408e65011d97b2b655224c73d58ff0ada8299f665fde40fa86fda": {
+    "answer": {
+      "company_mentioned": "Coinbase",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Coinbase 股價因比特幣走弱而大幅下跌，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "8b8b98ea30b100c44d64dc234970d883997003000cce4995cfd7d07e51de0068": {
+    "answer": {
+      "company_mentioned": "Ball Corporation",
+      "confirmed_default": false,
+      "event_codes": [
+        "SUPPLY_CHAIN_DISRUPTION",
+        "CYBER_ATTACK",
+        "FACTORY_SHUTDOWN"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Ball Corporation 供應鏈遭受網路攻擊，導致生產停擺。"
+    }
+  },
+  "bbcb64e823d5855f758b8f5ada421dc436c725abbc2a34c18c9000674e9b4ae1": {
+    "answer": {
+      "company_mentioned": "Asymchem",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "Asymchem's A-shares hit limit down, Hong Kong shares plunge; company says R&D and production normal, no word on guidance cut",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Asymchem 股價大幅下跌，市場情緒負面，但公司表示研發與生產正常，並未透露指引下調。"
+    }
+  },
+  "53c6866624ce73145022c9c11dc3c90f2bd2553700fb5f7c25148c3380f6be3c": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Singapore Charges Megaspeed in Nvidia Chip Investigation",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "新加坡對 Nvidia 的 Megaspeed 進行芯片調查，屬於監管調查事件。"
+    }
+  },
+  "e72a9c0e9f3d012a77cdf3707eae3529a80739cd1f5a26949eb40ae4da91db0b": {
+    "answer": {
+      "company_mentioned": "IBM",
+      "confirmed_default": false,
+      "event_codes": [
+        "CYBER_ATTACK"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Alleged cyberattack on IBM: the global IT giant in the crosshairs of hackers",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "IBM 遭遇網路攻擊，事件已被確認。"
+    }
+  },
+  "cf8db60e1e9368d586ebead2b0af2b33b1fccd3c556b97311a67a5a080b10f92": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞僅提及沃爾瑪的產品召回，並未涉及任何信用風險事件。"
+    }
+  },
+  "eb5ed90aa67f19cf76b1e312416cc9fee9db66605497d8587246797a417633e4": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "REGULATORY_INVESTIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "新加坡檢方對與 Nvidia 芯片相關的 Megaspeed 進行起訴，表明 Nvidia 正面臨監管調查。"
+    }
+  },
+  "eeb502ecbbef00696ecc9ad786bf0f00e8efc0efd556a22079ee9e191aaffdd0": {
+    "answer": {
+      "company_mentioned": "Walmart",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與信用風險相關的事件，無法判斷是否存在違約或其他信用事件。"
+    }
+  },
+  "f29494a48c74f40f0de5d2d8c430fa6cbe1e483894d12c125b27ea7a2bd827ce": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Digital Realty",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "fa8e50479cfeb977cbd8ee938c61f3d6257fec20a37cf0a5557cd0b113b4e73f": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示 Nvidia 相關信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "fbdbf29275448ae34179eb00b041eed2de6ec1cca0290b26852174b45b6d249a": {
+    "answer": {
+      "company_mentioned": "Uber",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及交易行為，未顯示任何違約、信用風險升高或其他財務危機訊號，故無法確定是否存在信用風險事件。"
+    }
+  },
+  "408e24d02ebbddaa4ec00225d6caceff28d26999fe9c19c0e77c446c8161d428": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "f589f4265fc13c294de59542d443746e3a1e75e4f04da906cf1aef13dbae40f1": {
+    "answer": {
+      "company_mentioned": "AbbVie",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認 AbbVie 是否有任何信用風險事件。"
+    }
+  },
+  "d66ef31207b5d31750b64b708f019098f87085ce13c939ef341b47fcbc5294e9": {
+    "answer": {
+      "company_mentioned": "Dollar Tree",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示Dollar Tree發生任何信用風險事件。"
+    }
+  },
+  "ba6adc07fa1c078c937fbd0b9f4bf49bd16edf792c23a08b904aa1abe8add93c": {
+    "answer": {
+      "company_mentioned": "SoftBank Group",
+      "confirmed_default": false,
+      "event_codes": [
+        "CDS_SPREAD_WIDENING"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "軟銀衝上2009年來最高",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "軟銀集團的信用違約掉期利差擴大，達到2009年以來最高水平，顯示市場對其信用風險的擔憂升高。"
+    }
+  },
+  "09ec4f0350b7ae0bec0dd80908be485ca490cdff9d6b15e6014a799f69565cc6": {
+    "answer": {
+      "company_mentioned": "SanDisk",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "文章提及美光與SanDisk存在下行風險，但未明確說明任何公司已違約、破產或其他具體信用事件，僅為市場風險警示。"
+    }
+  },
+  "e129d326ebc84bafdb93c3191c1b2a606da69e5f78d50414f2da30b98d94f418": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何關於 Nvidia 的債務違約、信用事件或市場信用風險升高的具體訊息。"
+    }
+  },
+  "a21f5f7c83313197552b49d3c50fa7a9ba93e4aa42a3540c01810e10c2ecc659": {
+    "answer": {
+      "company_mentioned": "Carvana",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "Carvana 近期股價下跌，但並未有任何明確的違約或信用風險升高訊息。"
+    }
+  },
+  "de27e747ead73bc996c7db3ed9ca0bb91e26593e318cdd88d29ecbd9b88c7d88": {
+    "answer": {
+      "company_mentioned": "Sandisk",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "Sandisk 股價自十月以來下跌 39%，但目前沒有明確證據顯示公司發生違約或其他財務危機。"
+    }
+  },
+  "9fbc88268c2a1f2daf857f6663f46a2ca015662e4895aaafb4b55ec51ffb7acf": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Qualcomm",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "無足夠證據顯示 Qualcomm 發生任何信用風險事件。"
+    }
+  },
+  "f6c5dbd0da6a4bbdc97a0c899a38f09e071dc3fb987f569d043f79d00d52ab83": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Sandisk",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何可確認的信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "d8c79e7a54fce63c077f3dab0384e6ae889796172fb193bbecf754c6d97e7ce4": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Nvidia",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "523ff3e80ca2127da848081951ed06d2a7216d9d30e7a1726166e2ed855c2181": {
+    "answer": {
+      "relevant": true,
+      "company_mentioned": "Ulta Beauty",
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "Ulta Beauty 股價因紐約交易活動減緩而下跌。",
+      "requires_review": false
+    }
+  },
+  "ed84314bf46616de51ae146725d44d9784c203c8b6801733bccb66a49c517d64": {
+    "answer": {
+      "company_mentioned": "Tesla, Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "b655b4b150dbe499e413154e7ab6a5ce35230d7f86c015fe13cb7105cbf9c99c": {
+    "answer": {
+      "company_mentioned": "Constellation Brands",
+      "confirmed_default": false,
+      "event_codes": [
+        "EARNINGS_WARNING"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Constellation Brands 可能報告第三季銷售與利潤下降，屬於財務預警事件。"
+    }
+  },
+  "0aa134c3032bb7b624cb418416ae77437047e76063a16a98d6e3082677b51244": {
+    "answer": {
+      "company_mentioned": "Lennar",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本篇報導僅提及 Lennar 2024 年第四季淨利下降及兩家公司下調目標，並未提及任何違約、破產或其他信用風險事件。"
+    }
+  },
+  "ae6777e691f558c9325140392c5786395b88de2c91c31993f83e9bf6a5d42a33": {
+    "answer": {
+      "company_mentioned": "Micron Technology",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT",
+        "SECTOR_MOVE"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美光科技股價下跌，屬於市場價格波動事件，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "8ff3cf2c3a03a9042e029b17483f3702e1b091d1bbbd4f66bc9a695337f5f678": {
+    "answer": {
+      "company_mentioned": "Sandisk",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何關於Sandisk的債務違約、信用事件或其他風險訊號，僅報導存儲概念股整體下挫。"
+    }
+  },
+  "2f70560ed5f862b81a37f71f020e08b37a3d5b5e339cb2c80273af7496950db6": {
+    "answer": {
+      "company_mentioned": "Robinhood Markets",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Robinhood Markets 相關的信用風險事件。"
+    }
+  },
+  "0f0f07a668421e02ff409297d66d0e49c49a957acfcaef1343060cb64586a968": {
+    "answer": {
+      "company_mentioned": "BlackRock",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 BlackRock 相關信用風險事件。"
+    }
+  },
+  "ecbb725989e984974a7fe7d5e518544cbd037c4aeb47808f3afad33ba0bbfaac": {
+    "answer": {
+      "company_mentioned": "Vertex Pharmaceuticals",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊判斷是否有信用風險事件。"
+    }
+  },
+  "281283984cf4c74e380376e6a62f8bcb6a5138bc775b575494006bf7a3e7ad7c": {
+    "answer": {
+      "company_mentioned": "Boeing",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "波音股價因市場對2027年前景的擔憂而略有下跌。"
+    }
+  },
+  "7b9b9ba07d97404fa956190d7a7b4524f83411c646ee42fd3b986b861bd566c2": {
+    "answer": {
+      "company_mentioned": "Micron Technology",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美股存儲板塊短線走低，閃迪跌超6%，但未顯示任何違約或信用風險升高的訊息。"
+    }
+  },
+  "521f21517b169ee291d27a244d10aea15f6cce4c9a83fb57cc0775782b5abf29": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "CBRE Group",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅提到短期持股量下降，無法判斷是否涉及違約或其他信用事件。",
+      "requires_review": true
+    }
+  },
+  "ca0d5a9d7f09a721cc648b733e991d3a454202897e48a211eb222865ef0cc1be": {
+    "answer": {
+      "company_mentioned": "Intuit",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Intuit 股價因市場情緒轉變而下跌。"
+    }
+  },
+  "e7e0d412f8be93d55f82a79664362e1712b2aafc9ac0605d3c75f564e6f44123": {
+    "answer": {
+      "company_mentioned": "Broadcom",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "shares fall up to 4%",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "本報告指出，Broadcom 股價因晶片市場擔憂而下跌至 4% 左右，並未提及任何違約或其他財務風險事件。"
+    }
+  },
+  "1f27c216e9b2ca468d392c54a0865f70244be80b4cf641afae63a997b2f3e1e7": {
+    "answer": {
+      "company_mentioned": "IBM",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本篇報導僅提及市場指數變動，未提及 IBM 之債務違約或其他信用風險事件，故無法確定是否存在信用風險事件。"
+    }
+  },
+  "e08b1bb0b6eb31cad4bbd0490bcf1ac4f0dd19235dbfdbd9e221f8f8081bc9e6": {
+    "answer": {
+      "company_mentioned": "Qualcomm",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "股價下跌，投資者關注手機市場敏感度，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "cfa056f9aeb4d4adcf434a916ca98f0b525fcc09d2149115e96409d7de7bdeea": {
+    "answer": {
+      "company_mentioned": "Expand Energy",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "aa1d326092b0bf9841bd0ada46d58ad24afc5947418f49d663d06a6020474d0a": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Merck & Co.",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅提到公司增長放緩。"
+    }
+  },
+  "8949d94e597255f69dcc537b7f201095949cfc15ef21beeae389d13351458680": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Accenture",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "Accenture 只提到貨幣因素降低了其利潤預測，並未提及任何違約、破產或其他信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "0e9ad01b08b54f9892a11a3e2c8e57c44b43d4871d2478bb890204adea478f69": {
+    "answer": {
+      "company_mentioned": "Costco",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅談及價格調整與退款資訊。"
+    }
+  },
+  "31d19df13f50f546e987b7bbfa65bd1c7d20492efb13ef48fa852293ee9d6674": {
+    "answer": {
+      "company_mentioned": "Sandisk",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Sandisk 股價因晶片行業風險情緒惡化而下跌。"
+    }
+  },
+  "83b669d2763a9cd4232284cb87d2efd13717f86d00a85b72fe28f5e3d8178c39": {
+    "answer": {
+      "company_mentioned": "ResMed",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 ResMed 進行了任何債務違約或其他重大信用事件。"
+    }
+  },
+  "9fd68b4ce6041ef9d0c0ee41d6819e70cd595e774b4604b49fe0dba91d6d59e7": {
+    "answer": {
+      "company_mentioned": "Supermicro",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊，無法判斷是否存在信用風險事件。"
+    }
+  },
+  "1f5590393aee7293f950971a13c2d94e2575b3f3e1ceea1c1d01f2d5236f34e7": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Tesla, Inc.",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "目前無足夠證據顯示特斯拉存在任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "9a1d4559b50de780b7e5c150794301dce7ac0a94e2d9699400af124d850fa0ba": {
+    "answer": {
+      "company_mentioned": "Goldman Sachs",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊來判斷是否存在任何信用風險事件。"
+    }
+  },
+  "eb70e3ccfe576bd1ea3862b05772eaa3fb78c669b04c1532298fd15deb2fa6ee": {
+    "answer": {
+      "company_mentioned": "Capital One",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠資訊顯示 Capital One 發生任何信用風險事件，需進一步調查。"
+    }
+  },
+  "fc4aa7c45ca12015ee4ecf751f42b312fba0f8299e8417d01f793a4dfac37ddf": {
+    "answer": {
+      "company_mentioned": "Tesla, Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 Tesla 相關信用風險事件。"
+    }
+  },
+  "7520dd2319805095ee8e7cb16a04030f4f2fcbb8327334d53ab2052d1a4c86ae": {
+    "answer": {
+      "company_mentioned": "Analog Devices",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Analog Devices 股價因半導體行業波動而下跌，並未顯示任何違約或其他財務風險事件。"
+    }
+  },
+  "704782d91355b83d140f58a8557ed9faf9cb99b10ca2419921f4b10e93d8ddb6": {
+    "answer": {
+      "company_mentioned": "Expedia Group",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Expedia Group 股價因目標減少而下跌，顯示市場對其業績前景的擔憂。"
+    }
+  },
+  "d48f3e7c10c14b6ed5c59c7552e1b61ca1254bf3dbbdbc20b27859f8a63e12a7": {
+    "answer": {
+      "company_mentioned": "Robinhood Markets",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 Robinhood 相關信用風險事件。"
+    }
+  },
+  "1ff6be79476252cc9e54d9de74f84299b60346bf820a7c5176fd181d079dbda5": {
+    "answer": {
+      "company_mentioned": "Supermicro",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "SMCI Shares Slide 4%",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Supermicro 股價因稀釋擔憂下跌 4%。"
+    }
+  },
+  "fb0602cc27abe87697822edbeae01ff87b873aebcca31bb056e8c11c4e1570af": {
+    "answer": {
+      "company_mentioned": "Uber",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Uber科技公司股價因市場調整而下跌，並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "a512447fbfc3426725d7ef2c5c7e2be84f6b338518aebf0eb85ad9cdc368dd52": {
+    "answer": {
+      "company_mentioned": "General Motors",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示通用汽車存在違約或其他信用風險事件。"
+    }
+  },
+  "4a925a2933ecd02026348fa5c418acce2ebb929b3bb54c86d2f6c1971c770d99": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Norwegian Cruise Line Holdings",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何關於挪威郵輪公司信用風險或違約的具體訊息，僅提及市場因美軍對古巴打擊而導致航空及郵輪板塊普遍下跌。",
+      "requires_review": false
+    }
+  },
+  "a0cfbd92ef5cee131d75d2fa72f28c68c76c8a4b8f7421a5060832e7f5dfcb9e": {
+    "answer": {
+      "company_mentioned": "Corning Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前缺乏足夠資訊來判斷是否存在任何信用風險事件。"
+    }
+  },
+  "6b5958a51b41f965c8d2699a8d39f4787a274405794025a994e24df6c4763980": {
+    "answer": {
+      "company_mentioned": "Uber",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 Uber 進行了債務違約或其他信用風險事件。"
+    }
+  },
+  "8669cfbf30a8f751795678227c4957dbc30fc5b1dc5b99e06eafe442c6279a0a": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Clorox",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "此新聞未提及任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "3d69d13a5fbc63465dabe1c442c52f8176dcdd397233c38019d6deedde96f2e2": {
+    "answer": {
+      "company_mentioned": "Zoetis",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與 Zoetis 相關的信用風險事件，僅討論競爭對手的價格競爭。"
+    }
+  },
+  "085f03ed5c792bd922e52b151dcd0ff88530ae144536291553e478cdc66088e7": {
+    "answer": {
+      "company_mentioned": "Thermo Fisher Scientific",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示 Thermo Fisher Scientific 之信用事件。"
+    }
+  },
+  "4f3d46e7bd246e550e18406bcd0e63cc07b933fee731a9f1750f373699ed020b": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Royal Caribbean Group",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": false,
+      "summary_zh": "本新聞未提及皇家加勒比集團的任何信用風險事件，僅報導美軍對古巴的打擊及航空與郵輪板塊股價走低。"
+    }
+  },
+  "90abdc505397980bef743135951a790c3f9df9a92226fa6257c2c564bf70f9f1": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "McDonald's",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件。",
+      "requires_review": true
+    }
+  },
+  "b4f5afbff8f89d5ad1a067e90817280ab674b90713424dee5d092c2dfad6bc4b": {
+    "answer": {
+      "company_mentioned": "Boeing",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "波音公司股價在平靜交易時段略有下跌，未顯示任何違約或其他重大風險訊號。"
+    }
+  },
+  "4fb7e409c51df230996f8c68487deba20d504df75cad6105aab4dc5363037dbb": {
+    "answer": {
+      "company_mentioned": "Delta Air Lines",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Delta Air Lines 股價在美國對古巴的制裁前夕出現下跌。"
+    }
+  },
+  "4c4d943c221342d285c4624095da7026b24d1099b2946c36ebe90e8bed52f752": {
+    "answer": {
+      "company_mentioned": "United Airlines Holdings",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美國航空股因美國對古巴的制裁而在盤前下跌。"
+    }
+  },
+  "c93f6516db98c8c9ce62c04bc774d70ad7e29a197c2b149417e721354a86d878": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Hewlett Packard Enterprise",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "HPE 股價因出口管制影響 AI 基礎設施情緒而下跌，但未提及任何違約或信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "7a84fba4e92f808cf50b16248fe3707cef7308d160dc8dd7354204c73d614dca": {
+    "answer": {
+      "company_mentioned": "Robinhood Markets",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊確認任何信用風險事件。"
+    }
+  },
+  "4ae2f14fe1edf07eaf3d422958a13818361e7d338d42b5bb42c890b3548ae404": {
+    "answer": {
+      "company_mentioned": "Amazon",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示亞馬遜存在違約或其他信用風險事件。"
+    }
+  },
+  "d9c39557c97ba3dc699a6e0f3f375010357228031266aa858f25ed5e8126335f": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Take‑Two Interactive",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "無足夠證據顯示公司發生任何信用風險事件。",
+      "requires_review": true
+    }
+  },
+  "daf5f157b03470131d3041effa6109d3f4086fbe3801d430ed82e159b1ee0cd7": {
+    "answer": {
+      "company_mentioned": "HP Inc.",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "HP Inc. 股價略有下跌，主要因市場對利潤回吐的擔憂。"
+    }
+  },
+  "c76b86fcebde36dab2bc6bb6811911f657acacc5d2d80c86aa2a6090f9beabc0": {
+    "answer": {
+      "company_mentioned": "Qualcomm",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及未來市場預測，未提及任何公司債務違約或信用事件。"
+    }
+  },
+  "6c422dc2f80e6e5e02cbb7ddc41640b56765f15aecf572ab35d1c991f83a323f": {
+    "answer": {
+      "company_mentioned": "Advanced Micro Devices",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "美國半導體股因芯片出口管制法案擔憂下跌，AMD 股價亦受影響，但並未顯示任何違約或信用風險升高的訊號。"
+    }
+  },
+  "240f18a4ea089ada6d1303f3a20e655e9056f45d09afedce77b671b5a77f3dd8": {
+    "answer": {
+      "company_mentioned": "IBM",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與 IBM 相關的信用風險事件，無法判斷是否存在違約、破產或其他信用相關訊號。"
+    }
+  },
+  "e8b1b7fea97ec7c541fbae3cd3d7374625afb74f9992b576b5b7eb1cc11a1c95": {
+    "answer": {
+      "company_mentioned": "Qualcomm",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供足夠資訊以確認任何信用風險事件。"
+    }
+  },
+  "44c175c5da4aac24a4491eab07a5075f1ae26124ef2018ab66f0ff6667ec474d": {
+    "answer": {
+      "company_mentioned": "Netflix",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提及任何與Netflix信用風險相關的事件，僅關於其犯罪驚悚劇集的評分變化。"
+    }
+  },
+  "4d8ef717e7adf8cee4ff431f2a024c9f2d54d09606f765a1478e5907d301801c": {
+    "answer": {
+      "company_mentioned": "Nike, Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及耐克的任何信用風險事件，僅討論其市場表現。"
+    }
+  },
+  "dcc5be26246f658567f38368748e0ef222b7a0dcf8d7682110681cf65cb01787": {
+    "answer": {
+      "company_mentioned": "Nvidia",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Nvidia 股價因古巴攻擊事件下跌，主要風險來自中國市場。"
+    }
+  },
+  "ea281ab783674bdda960db2e925626c5ec071c2e06885304588253ef62dfa825": {
+    "answer": {
+      "company_mentioned": "CVS Health",
+      "confirmed_default": false,
+      "event_codes": [
+        "MAJOR_LITIGATION"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "CVS class action lawsuit alleges unpaid off-the-clock work, overtime violations",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "CVS Health 被起訴涉及未支付加班工資及違法加班問題，屬重大訴訟事件。"
+    }
+  },
+  "e88148707c462d1b5b0cd9bb6d48001bf51263c5c9ae87243e7d876361cc00de": {
+    "answer": {
+      "company_mentioned": "Procter & Gamble",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提及任何與信用風險相關的事件，僅報導公司股價下跌。"
+    }
+  },
+  "bc0bb8fe84e92f27d7413c7f8643baf96804539e85916cca67edd8134dd35e4b": {
+    "answer": {
+      "company_mentioned": "Palantir Technologies",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "MARKET_IMPLIED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Palantir Technologies 股價下跌，未有明確違約或其他重大風險事件報導。"
+    }
+  },
+  "440044ba3c99506cdf7fefa88cb018bbaf9e7e779945ff61f6ab722cf13c2c0e": {
+    "answer": {
+      "company_mentioned": "Supermicro",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Supermicro 股價因授權計畫引發稀釋擔憂而下跌 6%。"
+    }
+  },
+  "1324ebe6a615b1a802703a71ef0e5cd93598a9e1434796274e1e807b96d17659": {
+    "answer": {
+      "company_mentioned": "CVS Health",
+      "confirmed_default": false,
+      "event_codes": [
+        "MAJOR_LITIGATION"
+      ],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": true,
+      "summary_zh": "CVS Health 被指控讓倉庫員工進行未付工時，涉及重大訴訟，但目前尚無確定違約或破產訊息。"
+    }
+  },
+  "32cae9fe3c1676e229ab64f0b76cec296c777061c75093b6ee2f2d7594a92b75": {
+    "answer": {
+      "company_mentioned": "Constellation Energy",
+      "confirmed_default": false,
+      "event_codes": [
+        "PRICE_MOVEMENT"
+      ],
+      "event_status": "CONFIRMED",
+      "evidence": "",
+      "relevant": true,
+      "requires_review": false,
+      "summary_zh": "Constellation Energy 股價於週一下跌，表現不及市場。"
+    }
+  },
+  "1eef63e794f6f7e853295614b8a9608ad89ea1ece0e73cfd111e6c56dcb26d62": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Coinbase",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "requires_review": true,
+      "summary_zh": "本新聞僅提及費迪南德的比特幣基金從Coinbase提取BTC，並未涉及任何違約、信用風險升高或其他財務風險事件。"
+    }
+  },
+  "83e62cfdf051a13c71594268654199e1a95eca24db6d7096e75902e8d8098510": {
+    "answer": {
+      "company_mentioned": "Equifax",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "此新聞未提供足夠證據顯示Equifax已發生債務違約或其他信用風險事件，需進一步調查。"
+    }
+  },
+  "708a99a80a2cdabdbb182aab2cef469ff1be726004f0c676c1cf0adec4ac2479": {
+    "answer": {
+      "company_mentioned": "Dow Inc.",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "本新聞未提供任何關於 Dow Inc. 破產、違約、流動性危機或其他信用風險事件的具體訊息，僅提及股價下跌。"
+    }
+  },
+  "e940302b9138475d9f17dc932d0b42cdcd656b9f93b78639391f680673b4a7df": {
+    "answer": {
+      "company_mentioned": "PayPal",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前沒有足夠證據顯示 PayPal 發生任何信用風險事件。"
+    }
+  },
+  "c8b0b94b9aab5ccbaf168a134571341b7c85e5db0f9603c9a2f5089b61f21c29": {
+    "answer": {
+      "company_mentioned": "Ciena",
+      "confirmed_default": false,
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "evidence": "",
+      "relevant": false,
+      "requires_review": true,
+      "summary_zh": "目前無足夠資訊顯示Ciena發生任何信用風險事件。"
+    }
+  },
+  "41a78904bcbaa8866729c650667ff0d860904abfbb5ad2bd15010bf9806f8f23": {
+    "answer": {
+      "relevant": false,
+      "company_mentioned": "Robinhood Markets",
+      "event_codes": [],
+      "event_status": "UNCLEAR",
+      "confirmed_default": false,
+      "evidence": "",
+      "summary_zh": "目前無足夠證據顯示 Robinhood Markets 具體發生任何信用風險事件。",
+      "requires_review": true
+    }
   }
 }
