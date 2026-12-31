@@ -7,7 +7,7 @@ PRICE_WORD = re.compile(r'stock|shares?|股價|股|etf|\bplunge|\bslips?\b|\bsli
 NOT_PRICE = re.compile(r'% off\b|\boff\b.{0,12}%|revenue|sales|profit|earnings|income|margin|growth|yield|rate\b|tax|discount|unemployment|inflation|s&p 500|\bsees? \d+% (drop|fall|decline)|forecast|expects?|could|may fall|would', re.I)
 RECALL_FEATURE = re.compile(r'(windows|microsoft|ai|copilot) recall|recall (alternative|feature)|recall$|\brecall\b.{0,15}(feature|memory)', re.I)
 MIXED_EARNINGS = re.compile(r'\b(beat|beats|tops|topped|top|exceed|exceeds|surpass|raises?)\b', re.I)
-PRICE_NOISE = re.compile(r'should you|buy,? sell|sell or hold|price at which|since (june|jan|last|the)|\bupgrade|in a month|year-to-date|\bytd\b|over the past|this year|past (week|month|year)', re.I)
+PRICE_NOISE = re.compile(r'should you|buy,? sell|sell or hold|price at which|since (june|jan|last|the)|\bupgrade|in a month|year-to-date|\bytd\b|over the past|this year|past (week|month|year)|\d%? in 20\d\d\b|from (its|their|a) .{0,12}(peak|high)', re.I)
 BOND = re.compile(r'notes? due|bonds? due|debentures?|preferred|depositary', re.I)
 SLIP = re.compile(r'\b(slips?|slides?|slid|sheds?)\b[^%]{0,25}(\d+(\.\d+)?)\s?%', re.I)
 MOVE_THRESHOLD = 8.0
@@ -17,9 +17,11 @@ CONSENSUS = re.compile(r'12.month price target cut|fair value cut', re.I)
 RAISED = re.compile(r'\bupgrad|\b(raises?|raised|lifts?|hikes?|boosts?)\b', re.I)
 AUDIT = re.compile(r"\b(ousts?|ousted|testif\w*|subpoena\w*|probe[sd]?|sued|sues?|suing|lawsuits?|verdict|fined?|fines|penalt\w*|suspend\w*|resign\w*|steps? down|breach\w*|hack\w*|outages?|investigat\w*|bankrupt\w*|default\w*|fraud\w*|indict\w*|charged|settle[sd]?|settlements?|shut(s|ting)? down|explosion|fire|spill|accus\w*|alleg\w*|scandal|strike|halts?|halted|grounded|crash(es|ed)?|plung\w*|slump\w*|plummet\w*|tumbl\w*|warns?|warned|warning|recall\w*|violat\w*|antitrust|ban(s|ned)?|delay(s|ed)?|smuggl\w*|widen\w*|cyber ?(attack|incident|breach)s?|cybersecurity incident|export[- ]control|credit risks?|slash(es)?|pessimistic|lowest since|growth cut|soft .{0,12}forecast|layoffs?|hiring freeze|cuts? .{0,30}(outlook|guidance|forecast|eps|jobs|staff|workforce|division)|(outlook|guidance|forecast) cut|cut (about )?\d+% .{0,20}(staff|jobs))\b|調查|起訴|訴訟|罰款|和解|辭職|召回|裁員|違約|破產|停產|暴跌|駭|外洩|制裁", re.I)
 # 律所徵求公告常被截斷，標題裡沒有 class action／lawsuit 字樣（例：CAT INVESTOR NOTICE: Caterpillar Inc. Investors with）。
-LAW_FIRM = re.compile(r'\bROSEN\b.{0,60}\bencourages\b|\binvestor (alert|notice|news)\b.{0,80}\b(investors with|losses)\b|\bdeadline:.{0,60}\b(investors with|encourages)\b', re.I)
-# 其他寫法的失竊、外洩、出口限制、信用保險與目標價調降：只列入稽核，由人逐筆判斷。
-AUDIT_MORE = re.compile(r"\b(theft|thefts|stole|stolen|heist|exploit(s|ed)?|leak(s|ed)?|expos(es|ed)|target cuts|curbs|toxic)\b|\binsure\b.{0,40}\bdebt\b|黑客|被盜|盜取|竊取|漏洞", re.I)
+LAW_FIRM = re.compile(r'\bROSEN\b.{0,60}\bencourages\b|\binvestor (alert|notice|news)\b.{0,80}\b(investors with|losses)\b|\bdeadline:.{0,60}\b(investors with|encourages)\b|\bdeadline alert\b.{0,60}\b(investors|corporation|inc|company)\b|\b(investor deadline reminder|shareholder (alert|notification|notice))\b', re.I)
+# 內部人持股變動彙整頁（Insider Trading Activity），不是內線交易案件。
+INSIDER_PAGE = re.compile(r'insider trading activity|mixed insider trading', re.I)
+# 其他寫法的失竊、外洩、出口限制、信用保險、目標價調降、法院禁令、主管機關指令、高層離任與股權稀釋：只列入稽核，由人逐筆判斷。
+AUDIT_MORE = re.compile(r"\b(theft|thefts|stole|stolen|heist|exploit(s|ed)?|leak(s|ed)?|expos(es|ed)|target cuts|curbs|toxic)\b|\binsure\b.{0,40}\bdebt\b|黑客|被盜|盜取|竊取|漏洞|\b(judge|jury|court)\b.{0,60}\b(block|freez|award|order|reject|restrain)\w*|\b(FAA|FDA|NHTSA|FTC)\b.{0,40}\b(alert|orders?|mandates?|engineering analysis)\b|\btrims? .{0,30}\btargets?\b|\bco-?(ceo|cfo)\b|\bto depart\b|\bdilution\b|\bcorporate cuts\b|\b(million|billion) loss\b|\bCFTC\b|\bcancellations\b|\bindustrial incidents?\b|跌[超近逾]?\s?\d{2,}|下調評級", re.I)
 AUDIT_NOISE = re.compile(r'Factset 最新調查|FactSet', re.I)
 
 
@@ -44,7 +46,8 @@ def classify(row):
         if c == 'ANALYST_DOWNGRADE' and VETO_ANALYST.search(title) and not re.search(r'downgrad\w*\b.{0,90}\bfrom\b', title, re.I):
             continue
         if (c == 'DELISTING' and BOND.search(title)) or (c == 'PRODUCT_RECALL' and RECALL_FEATURE.search(title)) \
-                or (c == 'EARNINGS_MISS' and MIXED_EARNINGS.search(title)):
+                or (c == 'EARNINGS_MISS' and MIXED_EARNINGS.search(title)) \
+                or (c == 'INSIDER_TRADING' and INSIDER_PAGE.search(title)):
             continue
         code = c
         break
