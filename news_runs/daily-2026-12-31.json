@@ -1,11 +1,35 @@
 {
   "id": "daily-2026-12-31",
   "type": "schedule",
-  "status": "running",
+  "status": "success",
   "start": "2026-12-30T08:20:00+08:00",
   "end": "2026-12-31T08:20:00+08:00",
   "market": "US",
   "methods": "方法一|方法二",
   "ai": true,
-  "started_at": "2026-12-31T08:25:00.477753+08:00"
+  "started_at": "2026-12-31T08:25:00.477753+08:00",
+  "finished_at": "2026-12-31T09:04:52.246686+08:00",
+  "llm_calls": 98,
+  "cache_reused": 0,
+  "prefiltered": 678,
+  "pending": 2262,
+  "review": 116,
+  "major": 6,
+  "selected_company_count": 503,
+  "collected": 3067,
+  "rows": 3036,
+  "errors": [
+    "Google News 批次 ADBE, AMD, AES, AFL, A：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22ADBE%22+OR+%22Adobe+Inc.%22+OR+%22AMD%22+OR+%22Advanced+Micro+Devices%22+OR+%22AES%22+OR+%22AES+Corporation%22+OR+%22AFL%22+OR+%22Aflac%22+OR+%22A%22+OR+%22Agilent+Technologies%22%29+after%3A2026-12-30+before%3A2027-01-01&hl=en-US&gl=US&ceid=US%3Aen",
+    "Google News 批次 AON, APA, APO, AAPL, AMAT：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22AON%22+OR+%22Aon+plc%22+OR+%22APA%22+OR+%22APA+Corporation%22+OR+%22APO%22+OR+%22Apollo+Global+Management%22+OR+%22AAPL%22+OR+%22Apple+Inc.%22+OR+%22AMAT%22+OR+%22Applied+Materials%22%29+after%3A2026-12-30+before%3A2027-01-01&hl=en-US&gl=US&ceid=US%3Aen",
+    "Google News 批次 HONA, HON, HRL, HST, HWM：429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=intitle%3A%28%22HONA%22+OR+%22Honeywell+Aerospace%22+OR+%22HON%22+OR+%22Honeywell+Technologies%22+OR+%22HRL%22+OR+%22Hormel+Foods%22+OR+%22HST%22+OR+%22Host+Hotels+%26+Resorts%22+OR+%22HWM%22+OR+%22Howmet+Aerospace%22%29+after%3A2026-12-30+before%3A2027-01-01&hl=en-US&gl=US&ceid=US%3Aen"
+  ],
+  "stages": [
+    "方法一 100 筆",
+    "方法二 2964 筆；公司 503 家（非輪替）",
+    "市場事件搜尋 3 筆",
+    "FinBERT 完成 3067 筆"
+  ],
+  "quota_reserved": 100,
+  "新增": 3036,
+  "重複合併": 31
 }
