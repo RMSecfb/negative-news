@@ -1,31 +1,31 @@
 ﻿As of Date,Ticker,Company,Lookback,Analysis Start,Analysis End,Buy Count,Sell Count,Buy Insider Count,Sell Insider Count,Buy Shares,Sell Shares,Buy Amount,Sell Amount,Net Amount,NPR,Signal,內部人交易動向,10b5-1 P/S Count,資料品質
-2026-12-31,AAPL,Apple Inc.,30D,2026-12-02,2026-12-31,0,5,0,2,0,9870.0,0,3383981.78,-3383981.78,-1.0,Net Selling,近期淨賣出,5,OK
-2026-12-31,MSFT,Microsoft Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,NVDA,NVIDIA Corporation,30D,2026-12-02,2026-12-31,0,7,0,3,0,38353.0,0,4953226.902899999,-4953226.902899999,-1.0,Net Selling,近期淨賣出,7,OK
-2026-12-31,AMZN,"Amazon.com, Inc.",30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,GOOGL,Alphabet Inc. Class A,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,META,"Meta Platforms, Inc.",30D,2026-12-02,2026-12-31,0,16,0,1,0,5536.0,0,3842080.88,-3842080.88,-1.0,Net Selling,近期淨賣出,16,OK
-2026-12-31,TSLA,"Tesla, Inc.",30D,2026-12-02,2026-12-31,0,3,0,2,0,35867.5,0,13079827.965,-13079827.965,-1.0,Net Selling,近期淨賣出,0,OK
-2026-12-31,AVGO,Broadcom Inc.,30D,2026-12-02,2026-12-31,0,38,0,5,0,768276.0,0,276211996.108,-276211996.108,-1.0,Net Selling,近期淨賣出,34,OK
-2026-12-31,AMD,"Advanced Micro Devices, Inc.",30D,2026-12-02,2026-12-31,0,12,0,3,0,57500.0,0,23771271.6,-23771271.6,-1.0,Net Selling,近期淨賣出,11,OK
-2026-12-31,INTC,Intel Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,JPM,JPMorgan Chase & Co.,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,BAC,Bank of America Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,有修正版待核對
-2026-12-31,GS,"The Goldman Sachs Group, Inc.",30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,MS,Morgan Stanley,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,V,Visa Inc.,30D,2026-12-02,2026-12-31,0,4,0,2,0,26141.0,0,11105561.38,-11105561.38,-1.0,Net Selling,近期淨賣出,4,OK
-2026-12-31,MA,Mastercard Incorporated,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,WMT,Walmart Inc.,30D,2026-12-02,2026-12-31,0,2,0,2,0,16025.0,0,1900027.37,-1900027.37,-1.0,Net Selling,近期淨賣出,2,OK
-2026-12-31,COST,Costco Wholesale Corporation,30D,2026-12-02,2026-12-31,0,5,0,5,0,10354.486,0,10737298.39676,-10737298.39676,-1.0,Net Selling,近期淨賣出,0,OK
-2026-12-31,JNJ,Johnson & Johnson,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,PFE,Pfizer Inc.,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,XOM,Exxon Mobil Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,CVX,Chevron Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,BA,The Boeing Company,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,CAT,Caterpillar Inc.,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,NFLX,"Netflix, Inc.",30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,CRM,"Salesforce, Inc.",30D,2026-12-02,2026-12-31,0,8,0,2,0,139551.0,0,25509390.8484,-25509390.8484,-1.0,Net Selling,近期淨賣出,8,OK
-2026-12-31,ORCL,Oracle Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,KO,The Coca-Cola Company,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,PEP,"PepsiCo, Inc.",30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
-2026-12-31,IBM,International Business Machines Corporation,30D,2026-12-02,2026-12-31,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,AAPL,Apple Inc.,30D,2026-12-03,2027-01-01,0,5,0,2,0,9870.0,0,3383981.78,-3383981.78,-1.0,Net Selling,近期淨賣出,5,OK
+2027-01-01,MSFT,Microsoft Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,NVDA,NVIDIA Corporation,30D,2026-12-03,2027-01-01,0,7,0,3,0,38353.0,0,4953226.902899999,-4953226.902899999,-1.0,Net Selling,近期淨賣出,7,OK
+2027-01-01,AMZN,"Amazon.com, Inc.",30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,GOOGL,Alphabet Inc. Class A,30D,2026-12-03,2027-01-01,0,1,0,1,0,82.0,0,22733.68,-22733.68,-1.0,Net Selling,近期淨賣出,1,OK
+2027-01-01,META,"Meta Platforms, Inc.",30D,2026-12-03,2027-01-01,0,16,0,1,0,5536.0,0,3842080.88,-3842080.88,-1.0,Net Selling,近期淨賣出,16,OK
+2027-01-01,TSLA,"Tesla, Inc.",30D,2026-12-03,2027-01-01,0,3,0,2,0,35867.5,0,13079827.965,-13079827.965,-1.0,Net Selling,近期淨賣出,0,OK
+2027-01-01,AVGO,Broadcom Inc.,30D,2026-12-03,2027-01-01,0,38,0,5,0,768276.0,0,276211996.108,-276211996.108,-1.0,Net Selling,近期淨賣出,34,OK
+2027-01-01,AMD,"Advanced Micro Devices, Inc.",30D,2026-12-03,2027-01-01,0,12,0,3,0,57500.0,0,23771271.6,-23771271.6,-1.0,Net Selling,近期淨賣出,11,OK
+2027-01-01,INTC,Intel Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,JPM,JPMorgan Chase & Co.,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,BAC,Bank of America Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,有修正版待核對
+2027-01-01,GS,"The Goldman Sachs Group, Inc.",30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,MS,Morgan Stanley,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,V,Visa Inc.,30D,2026-12-03,2027-01-01,0,4,0,2,0,26141.0,0,11105561.38,-11105561.38,-1.0,Net Selling,近期淨賣出,4,OK
+2027-01-01,MA,Mastercard Incorporated,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,WMT,Walmart Inc.,30D,2026-12-03,2027-01-01,0,2,0,2,0,16025.0,0,1900027.37,-1900027.37,-1.0,Net Selling,近期淨賣出,2,OK
+2027-01-01,COST,Costco Wholesale Corporation,30D,2026-12-03,2027-01-01,0,5,0,5,0,10354.486,0,10737298.39676,-10737298.39676,-1.0,Net Selling,近期淨賣出,0,OK
+2027-01-01,JNJ,Johnson & Johnson,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,PFE,Pfizer Inc.,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,XOM,Exxon Mobil Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,CVX,Chevron Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,BA,The Boeing Company,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,CAT,Caterpillar Inc.,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,NFLX,"Netflix, Inc.",30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,CRM,"Salesforce, Inc.",30D,2026-12-03,2027-01-01,0,8,0,2,0,139551.0,0,25509390.8484,-25509390.8484,-1.0,Net Selling,近期淨賣出,8,OK
+2027-01-01,ORCL,Oracle Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,KO,The Coca-Cola Company,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,PEP,"PepsiCo, Inc.",30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
+2027-01-01,IBM,International Business Machines Corporation,30D,2026-12-03,2027-01-01,0,0,0,0,0,0.0,0,0.0,0.0,,No P/S Activity,無P/S交易,0,OK
